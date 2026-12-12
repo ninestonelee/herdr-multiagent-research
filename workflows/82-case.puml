@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 82　 Heeseon · 작업 중 칸 배치 바꾸는 플러그인 제작
+end title
+start
+:작성자\n칸 이동 플러그인 제작; <<#EAF1FC>>
+:사용자\n작업 중 터미널 칸 이동; <<#EAF1FC>>
+:공개 저장소\n칸 이동 플러그인 공개; <<#CEF1E4>>
+stop
+caption D91 · 도구 · 개발 / 운영
+@enduml

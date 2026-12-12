@@ -1,0 +1,40 @@
+@startuml
+!include theme.iuml
+' 근거: RESEARCH.md · Reddit과 현장에서 드러난 실제 실패 사례
+' 조사 원장 번호 D101
+title <b>사례 9　지시는 입력됐는데 왜 시작하지 않았을까?</b>\n<size:17><color:#465E78>Reddit 실패 기록 1건　·　작업 시작과 결과를 확인하는 2단계</color></size>
+
+start
+group 01　공개 실패 기록　|　Reddit 작성자 경험 · D101 {
+  :Claude가 담당 AI의 입력 칸에\n작업 지시문을 적는다; <<#EAF1FC>>
+  :Enter를 누르지 않아\n지시문이 입력 칸에 남는다; <<#FFE9BD>>
+  :담당 AI는 시작하지 않았는데\nClaude는 ‘실행 중’이라고 반복 보고한다; <<#FFE9BD>>
+  note right
+    작성자가 남긴 경험담이다.
+    발생 횟수와 실행 로그는 미공개다.
+  end note
+}
+
+group 02　개선 절차 제안　|　같은 작업을 두 번 보내지 않기 {
+  :작업 번호와 지시문을 입력한다; <<#EAF1FC>>
+  repeat
+    :Enter를 눌러 지시문을 전송한다; <<#EAF1FC>>
+    if (같은 번호의 시작 응답이 왔나?) then (예)
+      break
+    else (아직)
+      :재전송 전에 접수 기록·진행 내역·결과에서\n같은 작업 번호를 찾는다; <<#EAF1FC>>
+    endif
+  repeat while (미접수가 확인됐나?) is (예 · 다시 전송) not (아니요)
+  if (시작 응답이나 실제 작업 흔적이 있나?) then (예)
+    :같은 작업의 결과물을 열어\n요청한 내용과 대조한다; <<#EAF1FC>>
+    if (완료 기준을 충족했나?) then (예)
+      :작업 번호와 결과물 위치를\n완료 보고에 남긴다; <<#CEF1E4>>
+    else (아직)
+      :미완료 항목을 기록하고\n기존 작업을 계속 확인한다; <<#FFE9BD>>
+    endif
+  else (불분명)
+    :재전송을 보류하고\n담당자에게 상태를 확인한다; <<#FFE9BD>>
+  endif
+}
+stop
+@enduml

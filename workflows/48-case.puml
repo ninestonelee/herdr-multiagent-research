@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 48　Pi 워커 재기동과 비동기 인계 개선 기록
+end title
+start
+:Pi 작업자 관리\n재기동·원격 생성 개선; <<#EAF1FC>>
+:Pi 인계 기능\n비동기 인계 개선; <<#EAF1FC>>
+:변경 기록\npi-shepherdr 1.0.7; <<#CEF1E4>>
+stop
+caption D54 · 도구 · 개발 / 운영 / 원격 협업
+@enduml

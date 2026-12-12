@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 24　맞춤 교차 리뷰가 업데이트에 덮인 고민
+end title
+start
+:사용자\n로컬에 계획 승인 절차 추가; <<#EAF1FC>>
+:검토 모델\n다른 모델의 작업을 리뷰; <<#EAF1FC>>
+:사용자\n업그레이드 때 수정 유실 보고; <<#EAF1FC>>
+:저장소 이슈\n정식 반영 요청이 열린 상태; <<#CEF1E4>>
+stop
+caption D16 · 실행 · 개발 / 품질 검증
+@enduml

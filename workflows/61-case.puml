@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 61　 smarzban · 프로젝트별 워커와 PR 검토
+end title
+start
+:총괄 에이전트\n프로젝트 생성; <<#EAF1FC>>
+:프로젝트 담당자\n별도 폴더의 작업자 실행; <<#EAF1FC>>
+:사람·메인\n코드 변경안(PR) 검토; <<#CEF1E4>>
+stop
+caption D69 · 실행 · 개발 / 품질 검증
+@enduml

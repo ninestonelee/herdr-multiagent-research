@@ -1,0 +1,41 @@
+@startuml
+!include theme.iuml
+
+title <b>사례 14　고객별로 실행 환경을 나누다</b>\n<size:17><color:#465E78>작업은 고객별로 격리하고 상태는 한 화면에서 보는 제안</color></size>
+caption [[https://github.com/herdrdev/herdr/discussions/2068 사례 원장 D06 · GitHub 토론 #2068 본문]]
+
+start
+group 01　작성자가 설명한 운영 제약 {
+  :<b>고객별로 AI에 빌드와 테스트 맡기기</b>\n작업 파일·인증 정보·CPU와 메모리 분리 필요; <<#EAF1FC>>
+  if (실행 환경을 분리했나?) then (컨테이너·가상 머신별)
+    :<b>환경마다 Herdr 서버에 따로 접속</b>\n고객 작업은 분리되고 상태 화면도 나뉨; <<#EAF1FC>>
+  else (한 환경 공유)
+    :<b>한 화면에서 상태 확인</b>\n과도한 빌드가 다른 고객 작업을 늦출 수 있음; <<#FFE9BD>>
+  endif
+}
+
+group 02　작성자 제안 · 원격 작업 칸 {
+  fork
+    :<b>고객 A 전용 환경</b>\n현지 보조 프로그램이 AI·터미널·상태 감지 담당; <<#EAF1FC>>
+  fork again
+    :<b>고객 B 전용 환경</b>\n현지 보조 프로그램이 같은 역할을 따로 수행; <<#EAF1FC>>
+  end fork
+  :<b>중앙 Herdr에 작업 칸 표시</b>\n상태·출력을 받고 터미널 입력을 전달\n작업 폴더·인증 정보는 고객별 환경에 보관; <<#EAF1FC>>
+  note right
+    <b>확인 범위</b>
+    운영 제약은 작성자 경험담
+    원격 칸과 연결 API는 설계 제안
+    통합 동작 실측 자료는 본문에 없음
+  end note
+}
+
+group 03　연습안 · 미실행 {
+  :<b>가상 고객 A·B 작업부터 분리</b>\n환경별 화면에서 파일·상태를 따로 확인; <<#EAF1FC>>
+  if (중계 모형에 상태가 도착했나?) then (예)
+    :<b>A·B 상태가 자기 칸에만 표시되는지 확인</b>; <<#CEF1E4>>
+  else (연결 끊김)
+    :<b>해당 칸이 상태 미확인인지 확인</b>; <<#FFE9BD>>
+  endif
+}
+stop
+@enduml

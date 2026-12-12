@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 55　왼쪽 현황판으로 한 달간 프로젝트 추적
+end title
+start
+:사용자\n여러 프로젝트 관리; <<#EAF1FC>>
+:사이드바\n작업·대기·완료 표시; <<#EAF1FC>>
+:사용자\n약 한 달 사용 경험 공유; <<#CEF1E4>>
+stop
+caption D61 · 병렬 · 운영
+@enduml

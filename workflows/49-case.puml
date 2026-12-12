@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 49　워커 보고를 우체통처럼 기억에 저장하기
+end title
+start
+:작업자\n조율자에게 메시지 전송; <<#EAF1FC>>
+:Letterbox\n메시지를 기억으로 저장; <<#EAF1FC>>
+:공개 기록\nHerdr 에디션 소개; <<#CEF1E4>>
+stop
+caption D55 · 도구 · 개발 / 운영
+@enduml

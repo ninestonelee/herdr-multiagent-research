@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 96　gebeer · 공통 core.ts로 Claude와 Pi 양방향 연결
+end title
+start
+:Pi·Claude Code\n공통 코드로 기동 요청; <<#EAF1FC>>
+:부모\nPi 또는 Claude 자식 기동; <<#EAF1FC>>
+:자식\nhc로 최종 답 전달; <<#EAF1FC>>
+:공개 코드\nClaude→Pi 경로 확인; <<#CEF1E4>>
+stop
+caption D116 · 구현 확인 · 개발 / 운영
+@enduml

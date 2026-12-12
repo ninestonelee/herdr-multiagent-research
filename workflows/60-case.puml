@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 60　노트북 재시작 뒤 세션이 사라져 복귀한 실패
+end title
+start
+:사용자\n데스크톱판 사용 후 재시작; <<#EAF1FC>>
+:사용자\n세션 유실 보고; <<#EAF1FC>>
+:사용자\nOrca로 복귀; <<#CEF1E4>>
+stop
+caption D68 · 실패 · 운영
+@enduml

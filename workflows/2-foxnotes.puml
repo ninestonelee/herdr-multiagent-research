@@ -1,0 +1,42 @@
+@startuml
+!include theme.iuml
+
+skinparam ArrowThickness 1.5
+skinparam ActivityPadding 16
+skinparam NoteFontSize 15
+
+title
+<color:#245899><size:16><b>사례 02 · FoxNotes</b></size></color>
+<size:32><b>문서 2개를 동시에 만들기</b></size>
+<color:#465E78><size:17>FAQ 6문답 · 문제 해결 6항목 · 작업 겹침 7.956초</size></color>
+end title
+
+start
+:<b>기본 Herdr · Pi로 작업 나누기</b>\n총괄 1명이 작성 담당 2명에게 바로 위임; <<#E7F0FD>>
+note right
+  <b>공개 영상에서 본 범위 · 3초</b>
+  총괄이 리드 2명에게 위임하고
+  작업 갈래 2개가 화면에 표시됨
+end note
+
+fork
+  :<b>FAQ 작업 폴더 열기</b>\nfeat/faq; <<#E7F0FD>>
+  :<b>FAQ 6문답 작성하기</b>\n제품 명세 F1~F6 반영;
+  :<b>FAQ 파일 1개만 커밋</b>\ndocs/faq.md · 3e5bb42; <<#DCF4EB>>
+fork again
+  :<b>문제 해결 작업 폴더 열기</b>\nfeat/troubleshooting; <<#E7F0FD>>
+  :<b>문제 해결 6항목 작성하기</b>\n제품 명세 F1~F6 반영;
+  :<b>문제 해결 파일 1개만 커밋</b>\ndocs/troubleshooting.md · 58507f9; <<#DCF4EB>>
+end fork
+
+:<b>두 기록과 원본 갈래 검사하기</b>\n파일 1개씩 · 항목 6개씩 · main 보존; <<#E7F0FD>>
+:<b>로컬 검증 통과 · PASS</b>\nmain 변경 0건 · 연결된 원격 0개; <<#DCF4EB>>
+stop
+
+floating note right #FFF0D3
+  <b>확장판 연습 계획 · 로컬 미실행</b>
+  pi-herdsman 가이드(e933705) 기준
+  총괄 → 리드 2명 → 각 작성 담당
+  리드가 따로 검토하고 커밋
+end note
+@enduml

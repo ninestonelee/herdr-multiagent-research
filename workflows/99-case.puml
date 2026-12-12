@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 99　Jackliu-miaozi · 파일로 인계하는 4단계 승인 커밋
+end title
+start
+:계획자·검토자\n계획 작성 후 검토; <<#EAF1FC>>
+:구현 담당\n단계별 구현·파일 인계; <<#EAF1FC>>
+:변경 검토자\n변경 사항 검토; <<#EAF1FC>>
+:Pi 지휘자\n승인된 단계만 커밋하는 구성; <<#CEF1E4>>
+stop
+caption D119 · 구현 확인 · 개발 / 품질 검증
+@enduml

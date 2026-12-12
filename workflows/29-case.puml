@@ -1,0 +1,17 @@
+@startuml
+!include theme.iuml
+title
+사례 29　편집자만 작업방을 떼어 쓰는 리뷰 흐름
+end title
+start
+:메인\nClaude·Codex에 역할 배정; <<#EAF1FC>>
+:편집자\n분리 작업 폴더에서 작성; <<#EAF1FC>>
+:검토 담당\n리뷰 응답 전달; <<#EAF1FC>>
+:메인\n응답을 기다린 뒤 후속 지시; <<#CEF1E4>>
+note right
+교육용 확인 단계
+기준이 어긋난 지점을 찾아 다시 확인합니다.
+end note
+stop
+caption D31 · 실행 · 품질 검증 / 운영
+@enduml

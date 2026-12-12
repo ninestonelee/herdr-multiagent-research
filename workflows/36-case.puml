@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 36　부모·자식·손자 3단계 위임 트리
+end title
+start
+:부모\n계획을 세워 Pi 자식에 위임; <<#EAF1FC>>
+:Pi 자식\n구현을 맡도록 지시받음; <<#EAF1FC>>
+:손자 에이전트\n리뷰를 맡도록 지시받음; <<#EAF1FC>>
+:공개 예시\n역할 트리와 프롬프트 제시; <<#CEF1E4>>
+stop
+caption D40 · 실행 · 개발 / 품질 검증
+@enduml

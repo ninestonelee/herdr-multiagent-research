@@ -1,0 +1,140 @@
+{
+  "captured_utc": "2026-12-08T14:29:21.651465+00:00",
+  "github_observed_utc": "2026-12-08T14:28:34.526954+00:00",
+  "github_selection": "GitHub Trending weekly 화면의 15개 중 stage/evidence.json에서 검토·선정한 10개. 표기 순위와 다를 수 있음.",
+  "x_selection": "2026-12-02~2026-12-08 UTC. 기존 Herdr 조사 원장의 공개 AI·개발 게시물 편의표본 10개. FxTwitter에서 ID, 작성시각, 원문 대조. X 검색 랭킹 및 분야 전체 대표성 미측정. 발췌 및 원문 SHA256(앞뒤 공백 제거).",
+  "github": [
+    {
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "title": "VoltAgent/awesome-design-md",
+      "excerpt": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matchi"
+    },
+    {
+      "url": "https://github.com/jesdga95/basalt",
+      "title": "jesdga95/basalt",
+      "excerpt": "Local inference engine optimized for NVIDIA Blackwell"
+    },
+    {
+      "url": "https://github.com/stablyai/orca",
+      "title": "stablyai/orca",
+      "excerpt": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote r"
+    },
+    {
+      "url": "https://github.com/magnitudedev/magnitude",
+      "title": "magnitudedev/magnitude",
+      "excerpt": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon,"
+    },
+    {
+      "url": "https://github.com/jundot/omlx",
+      "title": "jundot/omlx",
+      "excerpt": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+    },
+    {
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "title": "mvanhorn/last30days-skill",
+      "excerpt": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ source"
+    },
+    {
+      "url": "https://github.com/cursor/plugins",
+      "title": "cursor/plugins",
+      "excerpt": "Cursor plugin specification and official plugins"
+    },
+    {
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "title": "cathrynlavery/diagram-design",
+      "excerpt": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML"
+    },
+    {
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "title": "zhouxiaoka/autoclip",
+      "excerpt": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程"
+    },
+    {
+      "url": "https://github.com/andrewyng/openworker",
+      "title": "andrewyng/openworker",
+      "excerpt": ""
+    }
+  ],
+  "x": [
+    {
+      "id": "2128545550387540337",
+      "url": "https://x.com/__uiux__/status/2128545550387540337",
+      "created_utc": "2026-12-03T17:43:00+00:00",
+      "author": "__uiux__",
+      "excerpt": "فيه ناس كثير يدورون طريقة يخلون فيها Claude يكلم Hermes أو أي وكيل ثاني، ويكون فيه وكيل مشرف يراجع شغل الباقين ويدقق وراهم 🫣",
+      "body_sha256": "45bbf9d491a3b9645e2741f66623e1ee95414450abb051ce8cc9349d36ec19a2"
+    },
+    {
+      "id": "2128818500307419300",
+      "url": "https://x.com/christosemmanou/status/2128818500307419300",
+      "created_utc": "2026-12-04T11:47:36+00:00",
+      "author": "christosemmanou",
+      "excerpt": "There is nothing quite like the feeling of watching a true multi-agent symphony come alive in real time. 🎶🚀 Instead of juggling disconnected browser",
+      "body_sha256": "2b39e6f04aef5711492cc660aea50509a4bc4421e53a5a7b1ba78336154acf4e"
+    },
+    {
+      "id": "2129452162644394085",
+      "url": "https://x.com/OldBigBuddha/status/2129452162644394085",
+      "created_utc": "2026-12-06T05:45:33+00:00",
+      "author": "OldBigBuddha",
+      "excerpt": "Hyper-V で管理している VM 内で Pi Agent を好き放題させつつ、ホスト側から協力が必要な場合は Codex Desktop から ssh して herdr-core 経由で Codex と Pi Agent を会話させる、みたいなことをしているが快適",
+      "body_sha256": "9c1159225bb1c2597ef9cec1e0f3fffcc2ea99b8fabfddede76d0b1c490e15e9"
+    },
+    {
+      "id": "2129924980817457385",
+      "url": "https://x.com/0xAncientTwo/status/2129924980817457385",
+      "created_utc": "2026-12-07T13:04:22+00:00",
+      "author": "0xAncientTwo",
+      "excerpt": "@mylifcc 我之前一直用来开发项目当项目经理，配置云端环境就好了。直到我被灰度到了新版本的Claude Projects～我只能说无敌～你感受一下 在本地机制开一个 Claude remote contral，接入herdr，它就可以调用所有其他agent做worker了",
+      "body_sha256": "604775bd99a96b023c2ad34ce5ab182feb347123f5ab0feb525e0b70c39c5b5c"
+    },
+    {
+      "id": "2129760259875189126",
+      "url": "https://x.com/keitheis/status/2129760259875189126",
+      "created_utc": "2026-12-07T02:09:49+00:00",
+      "author": "keitheis",
+      "excerpt": "Rex 就是美。但把日常工作流搬過去，十幾個子孫 agent 變成一排 tab，就有點難知道誰是誰生的。這也是我留在 Herdr＋Pi 的原因。 Herdr vs Rex https://yang.keitheis.org/blog/herdr-vs-rex-and-one-sentence-for-other-tools/",
+      "body_sha256": "39e27e09eaf5b6f5cb6e78727cebd60eaf0510d35f706157e76272ed00a50097"
+    },
+    {
+      "id": "2129930680650146215",
+      "url": "https://x.com/i__t/status/2129930680650146215",
+      "created_utc": "2026-12-07T13:27:01+00:00",
+      "author": "i__t",
+      "excerpt": "@liris 作業が競合するから別スレッドにいるエージェントに声をかけてタイミング調整してとか、tmux/herdrのこのペインにいるエージェントに声かけて協力しながらやって、とかやってもらうことはままあります",
+      "body_sha256": "1ca3cb7350edecfa18a20bdef1f584229edadb54e66ae26e1d080f1386148909"
+    },
+    {
+      "id": "2129954084606140846",
+      "url": "https://x.com/vibecoderoliver/status/2129954084606140846",
+      "created_utc": "2026-12-07T15:00:01+00:00",
+      "author": "vibecoderoliver",
+      "excerpt": "Claude Code + Herdr has been my latest game-changing stack. Here’s how I’ve been using it: - Having one agent review another’s work -",
+      "body_sha256": "5f7ceb8e4df46681cd927a3b773c85a57b5abe4e69329701245a2b205b511834"
+    },
+    {
+      "id": "2130200748835090574",
+      "url": "https://x.com/ScultJ55613/status/2130200748835090574",
+      "created_utc": "2026-12-08T07:20:10+00:00",
+      "author": "ScultJ55613",
+      "excerpt": "跑多 Agent 并行开发，最耗人的往往不是写代码，而是系统摩擦。 我翻了 1,871 条 PreToolUse 审批日志，挖出一组反直觉数字： - L1 快模型自动放行了 551 次灰区安全命令，非常值； - L2 强模型 80 次调用里，89%（71 次）耗时 10~24 秒后，最后还是弹了人工确认——纯属负优化。 顺着日志数据，把 Windows 下的",
+      "body_sha256": "db48336e152d22fa73620c7356a60c64c100e357d67f99d53de1356dac085313"
+    },
+    {
+      "id": "2128603373230592429",
+      "url": "https://x.com/bytaesu/status/2128603373230592429",
+      "created_utc": "2026-12-03T21:32:46+00:00",
+      "author": "bytaesu",
+      "excerpt": "The way herdr-core deterministically manages parent-child agent relationships fits my workflow really well, making it easier to track and delegate tasks. I also prefer",
+      "body_sha256": "3d83823f838d563a73210e35bc9af4f179bf5853eee88e9ca1b1c53e58220278"
+    },
+    {
+      "id": "2128688471338549594",
+      "url": "https://x.com/tortle1228/status/2128688471338549594",
+      "created_utc": "2026-12-04T03:10:55+00:00",
+      "author": "tortle1228",
+      "excerpt": "@coding_bot__ paseo는 기억이 잘 안 나는데 orca, herdr에는 오케스트레이션 스킬이 같이 있죠 셋 다 무료인데 직접 써보고 결정하셔도 될꺼 같아요. 저는 herdr + pi",
+      "body_sha256": "a2fc67d441b9ff9ec0fa8df5046a67b2b7bba13ffb3441dde854321a33c6c0cd"
+    }
+  ]
+}

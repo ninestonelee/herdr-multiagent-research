@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 28　역할별 AI 다섯 팀과 Obsidian 기록
+end title
+start
+:Artu·Grok\n분배·검수와 조사 담당; <<#EAF1FC>>
+:Bunny·Codex\nTraceHound 구현; <<#EAF1FC>>
+:Devin\n코드 변경 요청 검토; <<#EAF1FC>>
+:Obsidian\nTraceHound 개발 기록 축적; <<#CEF1E4>>
+stop
+caption D30 · 실행 · 개발 / 리서치 / 품질 검증
+@enduml

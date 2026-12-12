@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 76　 Tocyuki · Herdr에서 T3 Code로 이동한 기록
+end title
+start
+:사용자\nHerdr를 사용; <<#EAF1FC>>
+:사용자\nT3 Code로 이동; <<#EAF1FC>>
+:공개 기록\n도구 이동 이력 공개; <<#CEF1E4>>
+stop
+caption D85 · 병렬 · 운영
+@enduml

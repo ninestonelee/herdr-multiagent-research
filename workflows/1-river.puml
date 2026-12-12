@@ -1,0 +1,38 @@
+@startuml
+!include theme.iuml
+title <b>사례 1　두 출처에 조사를 나눠 맡기다</b>\n<size:17>원본 영상 30.47초　·　실시간 조사와 고정 자료 실습</size>
+
+start
+group 공개 영상　|　지난 1주 · 출처별 목표 10건 {
+  :메인 Pi가 조사할 주제를 정하고\n두 담당자에게 방을 하나씩 배정; <<#EAF1FC>>
+  fork
+    :GitHub 담당자가\n주간 인기 저장소를 조사; <<#EAF1FC>>
+  fork again
+    :X 담당자가\n관련 게시물을 검색; <<#EAF1FC>>
+  end fork
+  note right
+    영상은 X 검색 화면에서 끝난다.
+    결과 회수는 후속 게시물의 지시다.
+  end note
+}
+
+group 재현 기록　|　입력에 따른 두 실행 {
+  if (어떤 자료를 조사했나?) then (실시간 웹)
+    fork
+      :GitHub 저장소 15건을 보고\n보고서에 10건을 선정; <<#EAF1FC>>
+    fork again
+      :X가 로그인 화면을 띄워\n게시물 0건으로 기록; <<#FFE9BD>>
+    end fork
+    :부분 결과를 검토해 1회 수정\n선정 목록에서 저장소 2건 교체; <<#FFE9BD>>
+    :선정한 GitHub 링크로만\n추세 3개를 뒷받침; <<#CEF1E4>>
+  else (고정 자료)
+    :저장해 둔 자료 20건을 배분\nGitHub 10건 · X 10건; <<#EAF1FC>>
+    :출처마다 추세 3개를 뽑아\n총 6개를 원문과 대조; <<#CEF1E4>>
+    note right
+      고정 표본으로 검증한 결과다.
+      두 담당자는 4.332초간 동시에 작업했다.
+    end note
+  endif
+}
+stop
+@enduml

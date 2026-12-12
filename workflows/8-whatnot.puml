@@ -1,0 +1,41 @@
+@startuml
+!include theme.iuml
+
+skinparam ArrowThickness 1.5
+skinparam ActivityPadding 13
+skinparam NoteFontSize 14
+
+title
+<color:#245899><size:16><b>사례 08 · Whatnot</b></size></color>
+<size:29><b>두 작업공간에 일을 나누고 사람이 검토한다</b></size>
+<color:#465E78><size:17>작업공간 2개 · 공간마다 첫 탭 Pi 1개와 에이전트 9개</size></color>
+end title
+
+start
+fork
+  group 작업공간 1 {
+    :<b>첫 탭 Pi가 계획 세우기</b>\n다른 9개 에이전트에 배정; <<#EAF1FC>>
+    :<b>각 탭에서 맡은 일 진행</b>; <<#EAF1FC>>
+  }
+fork again
+  group 작업공간 2 {
+    :<b>첫 탭 Pi가 계획 세우기</b>\n다른 9개 에이전트에 배정; <<#EAF1FC>>
+    :<b>각 탭에서 맡은 일 진행</b>; <<#EAF1FC>>
+  }
+end merge
+
+if (사람이 직접 지시할까?) then (개입)
+  :<b>해당 작업 탭 열기</b>\n사람이 추가 지시; <<#FFF0D3>>
+else (위임 유지)
+endif
+
+:<b>작업별 결과 남기기</b>\n연구·문서·코드 작업별 기록; <<#DCF4EB>>
+:<b>수정안과 코드 변경 초안 남기기</b>\nGoogle Docs 수정안 · 초안 PR; <<#DCF4EB>>
+:<b>사람이 결과 검토하기</b>\n해당 줄에 검토 의견 남기기; <<#EAF1FC>>
+note right
+  <b>D112 · 당사자 운영 기록</b>
+  Tullie Murrell이 약 20개 세션을 운영했다고 보고
+  로컬 재현·성과 실측 미확인
+end note
+stop
+@enduml

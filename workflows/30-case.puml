@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 30　읽기 전용 검토와 무역서류 검산 분리
+end title
+start
+:Claude\n읽기 전용 자식에 규칙 검토 요청; <<#EAF1FC>>
+:읽기 전용 자식\n규칙 검토 제안 5개 반환; <<#EAF1FC>>
+:평가 기록\n제안 3개 채택 가능 평가; <<#EAF1FC>>
+:별도 검산 담당\n무역서류 수량·단가·주소 점검; <<#CEF1E4>>
+stop
+caption D32 · 시험 · 품질 검증 / 문서화
+@enduml

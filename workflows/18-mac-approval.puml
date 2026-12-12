@@ -1,0 +1,36 @@
+@startuml
+!include theme.iuml
+' 조사 원장 번호 D23
+title <b>사례 18　Mac 알림에서 담당 AI에 답한다</b>\n<size:17><color:#465E78>FDE Toolkit　·　병렬 작업 중 사람의 판단이 필요한 순간</color></size>
+
+start
+group 01　작성자 사용기　|　입력 요청과 응답 {
+  :고객사별 일을 Herdr에서\nClaude·Codex에 나눠 맡긴다; <<#EAF1FC>>
+  :담당 AI가 사람의 입력을 요청하면\nHook Me Up이 Mac 알림을 띄운다; <<#EAF1FC>>
+  :사람이 알림에서 바로 답하고\n답변은 요청한 AI로 돌아간다; <<#EAF1FC>>
+  note right
+    [[https://www.reddit.com/r/herdr/comments/1y6vr4d/multi_agent_workflow_setup_with_herdr/ Reddit 사용기 · D23]]  /  [[https://github.com/robertodf99/fde-toolkit 공개 저장소]]
+    공개 문서와 작성자 설명 기준
+    알림 지연 미측정 · 고객 결과물 미공개
+  end note
+}
+
+group 02　연습안　|　가상 작업 두 건으로 응답 경로 확인 {
+  :두 작업을 열고 한쪽에서만\n가상의 승인 요청을 띄운다; <<#EAF1FC>>
+  if (알림에서 요청한 작업이 확인되나?) then (확인)
+    if (요청을 승인할까?) then (승인)
+      :알림에서 승인하고\n요청한 AI가 이어 가는지 본다; <<#EAF1FC>>
+    else (거절)
+      :알림에서 거절하고\n요청한 작업이 보류되는지 본다; <<#FFE9BD>>
+    endif
+    if (의도한 작업에만 답이 전달됐나?) then (확인)
+      :요청·답변·작업 상태를\n연습 기록에 남긴다; <<#CEF1E4>>
+    else (불분명)
+      :해당 작업 창에서 접수 여부를 확인한다; <<#FFE9BD>>
+    endif
+  else (알림 누락 · 작업 불명)
+    :알림 응답을 보류하고\n해당 작업 창에서 직접 확인한다; <<#FFE9BD>>
+  endif
+}
+stop
+@enduml

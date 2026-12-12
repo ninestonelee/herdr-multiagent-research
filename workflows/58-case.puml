@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 58　네이티브 앱 출시 전 써 보고 다른 터미널로
+end title
+start
+:사용자\n앱 출시 전 Herdr 사용; <<#EAF1FC>>
+:사용자\n다른 터미널로 이동; <<#EAF1FC>>
+:사용자\n도구 비교·불편 공유; <<#CEF1E4>>
+stop
+caption D66 · 병렬 · 운영
+@enduml

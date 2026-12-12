@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 38　구현 Claude와 테스트·리뷰 칸 분리
+end title
+start
+:Claude 담당들\n기능·버그를 나눠 구현; <<#EAF1FC>>
+:검수 담당\n테스트·변경분·코드 검토; <<#EAF1FC>>
+:공개 기록\n변경분 링크 미공개; <<#CEF1E4>>
+stop
+caption D42 · 실행 · 개발 / 품질 검증
+@enduml

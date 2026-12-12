@@ -1,0 +1,70 @@
+{
+  "run": "foxnotes-2khne3y9",
+  "status": "PASS",
+  "initial": "9f8ef88935aa8908f4cfc2a9f9f3e67d9436654e",
+  "role_topology": "Pi lead → two Pi document workers",
+  "implementation": "native Herdr tabs, native Pi; Python creates worktrees, renders Pi-authored sections, commits and verifies Git",
+  "herdsman_extension_used": false,
+  "original_additional_agent_tier_reproduced": false,
+  "summary": "FAQ와 문제 해결 문서가 두 워커에서 성공적으로 생성되었습니다.",
+  "worker_overlap_seconds": 7.956,
+  "reports": [
+    {
+      "role": "faq",
+      "branch": "feat/faq",
+      "commit": "3e5bb42b5be7d846d11f2a2e35d2412ce2de81ef",
+      "changed_files": [
+        "docs/faq.md"
+      ],
+      "sections": 6,
+      "source_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "content": "# FoxNotes FAQ\n\n## 노트는 어디에 저장되나요?\n\n노트는 사용자가 선택한 로컬 폴더에 UTF-8 Markdown 파일로 저장되며, 선택한 폴더의 쓰기 권한을 확인할 수 있습니다.\n\n근거 [F1]\n\n## 본문 검색은 어느 범위에서 이루어지나요?\n\n본문 검색은 현재 열린 폴더만 대상으로 하며, 결과가 비어 있으면 노트가 열린 폴더 아래 있는지 확인하세요.\n\n근거 [F2]\n\n## 자동 저장은 언제 이루어지나요?\n\n편집이 끝난 뒤 3초 후 자동 저장되며, 쓰기가 성공했을 때 저장 확인 표시가 나타납니다.\n\n근거 [F3]\n\n## 클라우드 동기화를 지원하나요?\n\n클라우드 동기화 기능은 없으며, 다른 기기로 옮기려면 노트 폴더를 직접 복사해야 합니다.\n\n근거 [F4]\n\n## 노트 제목은 어떻게 결정되나요?\n\n파일의 첫 번째 수준 1 Markdown 제목을 노트 제목으로 표시하며, 해당 제목이 없으면 파일명을 표시합니다.\n\n근거 [F5]\n\n## 삭제한 노트는 어떻게 복구하나요?\n\n삭제한 노트는 폴더 안 .trash로 옮겨지며, 복구하려면 노트 파일을 원래 폴더로 옮기면 됩니다.\n\n근거 [F6]"
+    },
+    {
+      "role": "troubleshooting",
+      "branch": "feat/troubleshooting",
+      "commit": "58507f95b28de7f118c9f04b96a4105cbdcce5ec",
+      "changed_files": [
+        "docs/troubleshooting.md"
+      ],
+      "sections": 6,
+      "source_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "content": "# FoxNotes 문제 해결\n\n## 노트가 저장되지 않는 경우\n\n노트는 사용자가 선택한 로컬 폴더에 UTF-8 Markdown 파일로 저장되므로, 선택한 폴더에 쓰기 권한이 있는지 확인하세요.\n\n근거 [F1]\n\n## 검색 결과가 비어 있는 경우\n\n본문 검색은 현재 열린 폴더만 대상으로 하므로, 찾으려는 노트가 열린 폴더 아래에 있는지 확인하세요.\n\n근거 [F2]\n\n## 저장 확인 표시가 보이지 않는 경우\n\n편집이 끝난 뒤 3초 후 자동 저장되며 쓰기가 성공했을 때 저장 확인 표시가 나타나므로, 3초 이상 기다려 주세요.\n\n근거 [F3]\n\n## 다른 기기에서 노트가 보이지 않는 경우\n\n클라우드 동기화 기능은 없으므로, 다른 기기로 옮기려면 노트 폴더를 직접 복사하세요.\n\n근거 [F4]\n\n## 노트 제목이 파일명으로 표시되는 경우\n\n파일의 첫 번째 수준 1 Markdown 제목을 노트 제목으로 표시하며 해당 제목이 없으면 파일명을 표시하므로, 본문 맨 위에 # 제목을 추가하세요.\n\n근거 [F5]\n\n## 삭제한 노트를 복구하려는 경우\n\n삭제한 노트는 폴더 안 .trash로 이동되므로, 복구하려면 해당 노트 파일을 원래 폴더로 옮기세요.\n\n근거 [F6]"
+    }
+  ],
+  "tabs": {
+    "lead": {
+      "tab": "w1F:tV",
+      "pane": "w1F:pZ"
+    },
+    "faq": {
+      "tab": "w1F:tX",
+      "pane": "w1F:p11"
+    },
+    "troubleshooting": {
+      "tab": "w1F:tW",
+      "pane": "w1F:p0"
+    }
+  },
+  "verified_at_utc": "2026-12-08T14:32:44.556070+00:00",
+  "original": "https://www.reddit.com/r/PiCodingAgent/comments/1x1jrjq/",
+  "isolated_repository": "<임시 폴더>/foxnotes-2khne3y9/repo",
+  "git_remotes": [],
+  "pi_package_inventory": "No packages installed.",
+  "herdr_version": "0.9.5",
+  "pi_version": "0.73.0"
+}

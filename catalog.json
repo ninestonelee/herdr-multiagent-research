@@ -1,0 +1,2961 @@
+{
+  "schema_version": "1.0",
+  "checked_on": "2026-12-08",
+  "counts": {
+    "ledger_posts": 138,
+    "additional_grok_posts": 12,
+    "queried_posts": 150,
+    "unique_x_media": 33,
+    "x_video": 31,
+    "x_gif": 2,
+    "herdr_related_x_media": 30,
+    "unrelated_quoted_x_media": 3,
+    "external_video_records": 21,
+    "context_only_quoted_media_outside_catalog": 1
+  },
+  "sources": {
+    "ledger": "(비공개 조사 장부)",
+    "x_metadata": "FxTwitter API",
+    "deduplication_ko": "X는 원 게시물에 첨부된 미디어 ID당 한 건이다. 인용 경로는 source_posts에 보존했다. 외부 영상은 서로 다른 편집본일 수 있어 X와 합산한 고유 사례 수는 산정하지 않았다.",
+    "grok_x_round_2": {
+      "original_posts": 3,
+      "new_x_media": 2,
+      "existing_tweet_ids": [
+        "2115701609774698746"
+      ],
+      "cross_platform_demo_matches": 1,
+      "notes_ko": "OnewKonew는 기존 트윗·미디어 ID가 모두 일치한다. Joel의 9월 시연은 기존 YouTube 편과 묶고 7월 장편과 구별한다. Michael의 8월 원본은 중첩 Herdr 시연이다. 9월 machine add 게시물은 이를 인용한 별도 녹화다. 같은 X 미디어의 해상도·비트레이트별 MP4는 mp4_variants에 묶었다.",
+      "related_quote_url": "https://x.com/Michaelzsguo/status/2097469744370663483"
+    }
+  },
+  "scenarios": {
+    "A": "병렬조사",
+    "B": "구현리뷰",
+    "C": "운영인계",
+    "관람": "참관 전용"
+  },
+  "interpretation_ko": "roles_ko와 pi_status는 게시자 설명이나 자막이 명시한 범위다. X 표본에서 직접 본 내용은 verification.observation_ko에 기록했다. 재연 입력은 방문자용 예시다.",
+  "queried_posts": [
+    {
+      "tweet_id": "2121598676028227790",
+      "post_url": "https://x.com/sunny_b11/status/2121598676028227790",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2121597106679132160"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2086059460502417772",
+      "post_url": "https://x.com/Voxyz_ai/status/2086059460502417772",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097070213250372025",
+      "post_url": "https://x.com/Voxyz_ai/status/2097070213250372025",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2097048015303229936",
+      "quoted_media_ids": [
+        "2097038215244824576"
+      ]
+    },
+    {
+      "tweet_id": "2086483535829884975",
+      "post_url": "https://x.com/Voxyz_ai/status/2086483535829884975",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2086059460502417772",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2119728584348598364",
+      "post_url": "https://x.com/yuanzhouYZ/status/2119728584348598364",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2119458741355508119",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2123274075178951104",
+      "post_url": "https://x.com/the_nagne/status/2123274075178951104",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2123330983424352391",
+      "post_url": "https://x.com/the_nagne/status/2123330983424352391",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2123389979158339951",
+      "post_url": "https://x.com/the_nagne/status/2123389979158339951",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2127913181146390640",
+      "post_url": "https://x.com/siabarrier69/status/2127913181146390640",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2127912298467807232"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128545550387540337",
+      "post_url": "https://x.com/__uiux__/status/2128545550387540337",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128818500307419300",
+      "post_url": "https://x.com/christosemmanou/status/2128818500307419300",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129452162644394085",
+      "post_url": "https://x.com/OldBigBuddha/status/2129452162644394085",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2083329048038813735",
+      "post_url": "https://x.com/devevangelist/status/2083329048038813735",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130004259693596950",
+      "post_url": "https://x.com/devevangelist/status/2130004259693596950",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129924980817457385",
+      "post_url": "https://x.com/0xAncientTwo/status/2129924980817457385",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130186706813174000",
+      "post_url": "https://x.com/0xAncientTwo/status/2130186706813174000",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130295271179653618",
+      "post_url": "https://x.com/0xAncientTwo/status/2130295271179653618",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129760259875189126",
+      "post_url": "https://x.com/keitheis/status/2129760259875189126",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129948039758672374",
+      "post_url": "https://x.com/keitheis/status/2129948039758672374",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129930680650146215",
+      "post_url": "https://x.com/i__t/status/2129930680650146215",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129954084606140846",
+      "post_url": "https://x.com/vibecoderoliver/status/2129954084606140846",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130200748835090574",
+      "post_url": "https://x.com/ScultJ55613/status/2130200748835090574",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128603373230592429",
+      "post_url": "https://x.com/bytaesu/status/2128603373230592429",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128603370227380522",
+      "post_url": "https://x.com/bytaesu/status/2128603370227380522",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2126666619770613905",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2126945771983618477",
+      "post_url": "https://x.com/bytaesu/status/2126945771983618477",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128688471338549594",
+      "post_url": "https://x.com/tortle1228/status/2128688471338549594",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128985357417099678",
+      "post_url": "https://x.com/alexcahiz/status/2128985357417099678",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129202456165060808",
+      "post_url": "https://x.com/nicksainato/status/2129202456165060808",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129227997375025169",
+      "post_url": "https://x.com/wilbeibi/status/2129227997375025169",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129389070250131638",
+      "post_url": "https://x.com/facesOfEth/status/2129389070250131638",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129981410278859056",
+      "post_url": "https://x.com/Friday_023/status/2129981410278859056",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129217382233342311",
+      "post_url": "https://x.com/victor_wu/status/2129217382233342311",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129821442930036766",
+      "post_url": "https://x.com/victor_wu/status/2129821442930036766",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2129217382233342311",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130242674926223817",
+      "post_url": "https://x.com/VegetablesReidy/status/2130242674926223817",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2110815273305682291",
+      "post_url": "https://x.com/eliasstravik/status/2110815273305682291",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2110813220969558016"
+      ],
+      "quoted_tweet_id": "2109777235687202876",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2115561860879777807",
+      "post_url": "https://x.com/eliasstravik/status/2115561860879777807",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2115561692788584451"
+      ],
+      "quoted_tweet_id": "2110815273305682291",
+      "quoted_media_ids": [
+        "2110813220969558016"
+      ]
+    },
+    {
+      "tweet_id": "2129253941481246734",
+      "post_url": "https://x.com/Howaboua/status/2129253941481246734",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128523427917299933",
+      "post_url": "https://x.com/thelaserdoctor/status/2128523427917299933",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130067254498750617",
+      "post_url": "https://x.com/thelaserdoctor/status/2130067254498750617",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2121177646314787317",
+      "post_url": "https://x.com/SteveEdson/status/2121177646314787317",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2121177536453320704"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2126111262207860997",
+      "post_url": "https://x.com/azrulrhm/status/2126111262207860997",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2071659646222303332",
+      "post_url": "https://x.com/Jilles/status/2071659646222303332",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2071659372233592833"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129479316132262185",
+      "post_url": "https://x.com/komakichidev/status/2129479316132262185",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129974729348104333",
+      "post_url": "https://x.com/shishi4tw/status/2129974729348104333",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130164931668722055",
+      "post_url": "https://x.com/AndreDev33/status/2130164931668722055",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130235853301588237",
+      "post_url": "https://x.com/insync717/status/2130235853301588237",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130032856512803310",
+      "post_url": "https://x.com/logantucker/status/2130032856512803310",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130164511265235442",
+      "post_url": "https://x.com/lovyan03/status/2130164511265235442",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2130164424824770560"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130173498169737284",
+      "post_url": "https://x.com/zezenta0x128/status/2130173498169737284",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2130173390279356416"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128441453454168192",
+      "post_url": "https://x.com/chamdom/status/2128441453454168192",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128703208143118643",
+      "post_url": "https://x.com/chamdom/status/2128703208143118643",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2125800474750443779",
+      "post_url": "https://x.com/williamdotai/status/2125800474750443779",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130115392068849871",
+      "post_url": "https://x.com/williamdotai/status/2130115392068849871",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130115699410719053",
+      "post_url": "https://x.com/williamdotai/status/2130115699410719053",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2125800474750443779",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128916926290382862",
+      "post_url": "https://x.com/solanky/status/2128916926290382862",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2103518173601411204",
+      "post_url": "https://x.com/smarzban/status/2103518173601411204",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2103525545351024669",
+      "post_url": "https://x.com/smarzban/status/2103525545351024669",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2115165685957501340",
+      "post_url": "https://x.com/smarzban/status/2115165685957501340",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2115520770164056458",
+      "post_url": "https://x.com/smarzban/status/2115520770164056458",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097949459921481746",
+      "post_url": "https://x.com/pasmichal_/status/2097949459921481746",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2097239130568643029",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2098361603594788999",
+      "post_url": "https://x.com/pasmichal_/status/2098361603594788999",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2087050999064121656",
+      "post_url": "https://x.com/felipeval/status/2087050999064121656",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2087051305084653722",
+      "post_url": "https://x.com/felipeval/status/2087051305084653722",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2102168121977049551",
+      "post_url": "https://x.com/felipeval/status/2102168121977049551",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097266850602061897",
+      "post_url": "https://x.com/ondrej_sh/status/2097266850602061897",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097252366374285736",
+      "post_url": "https://x.com/PreslavMihaylov/status/2097252366374285736",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097372730848903301",
+      "post_url": "https://x.com/antonioc_cl/status/2097372730848903301",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097265886377791659",
+      "post_url": "https://x.com/WhinerVikram/status/2097265886377791659",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129979930725220636",
+      "post_url": "https://x.com/cortesja/status/2129979930725220636",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2127741932252373472",
+      "post_url": "https://x.com/theSpecialtyNew/status/2127741932252373472",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2127851870727381218",
+      "post_url": "https://x.com/maxdotvue/status/2127851870727381218",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2127851851525525504"
+      ],
+      "quoted_tweet_id": "2127794478387970056",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2095423739253112901",
+      "post_url": "https://x.com/RiverAi7z/status/2095423739253112901",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2095423340681072640"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2095423744273744203",
+      "post_url": "https://x.com/RiverAi7z/status/2095423744273744203",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2095423747452998108",
+      "post_url": "https://x.com/RiverAi7z/status/2095423747452998108",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2092925979094405506",
+      "post_url": "https://x.com/RiverAi7z/status/2092925979094405506",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2092925082264027136"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2113515792948158772",
+      "post_url": "https://x.com/miyagawa/status/2113515792948158772",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2113515360762875904"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2113516017976766846",
+      "post_url": "https://x.com/miyagawa/status/2113516017976766846",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2113525566951629016",
+      "post_url": "https://x.com/miyagawa/status/2113525566951629016",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2123937148974055464",
+      "post_url": "https://x.com/miyagawa/status/2123937148974055464",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2123936771574734848"
+      ],
+      "quoted_tweet_id": "2123750021552132516",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129033581775499484",
+      "post_url": "https://x.com/miyagawa/status/2129033581775499484",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129791614658973783",
+      "post_url": "https://x.com/miyagawa/status/2129791614658973783",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2113081416955355278",
+      "post_url": "https://x.com/kazuph/status/2113081416955355278",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2114612951848276182",
+      "post_url": "https://x.com/kazuph/status/2114612951848276182",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2122541287786381486",
+      "post_url": "https://x.com/kazuph/status/2122541287786381486",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129572529694220430",
+      "post_url": "https://x.com/kazuph/status/2129572529694220430",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2118517265020985687",
+      "post_url": "https://x.com/Tocyuki/status/2118517265020985687",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2072629955884904591",
+      "post_url": "https://x.com/seri_k/status/2072629955884904591",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2123796464073896146",
+      "post_url": "https://x.com/seri_k/status/2123796464073896146",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2121764827152711736",
+      "post_url": "https://x.com/nwiizo/status/2121764827152711736",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2103429597496778899",
+      "post_url": "https://x.com/iannuttall/status/2103429597496778899",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128716317373202436",
+      "post_url": "https://x.com/leesy4231/status/2128716317373202436",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2118711255636869501",
+      "post_url": "https://x.com/Heeseon/status/2118711255636869501",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2118708791349039372",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2123025169526694297",
+      "post_url": "https://x.com/Heeseon/status/2123025169526694297",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2115701609774698746",
+      "post_url": "https://x.com/OnewKonew/status/2115701609774698746",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2115701576442748928"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2079117339283571148",
+      "post_url": "https://x.com/asbubam/status/2079117339283571148",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2078741221674275149",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2087343565781467238",
+      "post_url": "https://x.com/lucas_flatwhite/status/2087343565781467238",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2087134601110274215",
+      "quoted_media_ids": [
+        "2087134528632668160"
+      ]
+    },
+    {
+      "tweet_id": "2127529270373490701",
+      "post_url": "https://x.com/_orangepillkr/status/2127529270373490701",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2127470300136964424",
+      "quoted_media_ids": [
+        "2127455302085758976"
+      ]
+    },
+    {
+      "tweet_id": "2098124497727476073",
+      "post_url": "https://x.com/danielbergholz/status/2098124497727476073",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128386852868804873",
+      "post_url": "https://x.com/dennis_huangbei/status/2128386852868804873",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2124656838465704180",
+      "post_url": "https://x.com/uehaj/status/2124656838465704180",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128879201000280458",
+      "post_url": "https://x.com/rubs_murga/status/2128879201000280458",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2109687046709117266",
+      "post_url": "https://x.com/paulmanley/status/2109687046709117266",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2125499044843925786",
+      "post_url": "https://x.com/jexchan/status/2125499044843925786",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129894658574823594",
+      "post_url": "https://x.com/Leon920717/status/2129894658574823594",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129682999339803014",
+      "post_url": "https://x.com/kingkev1_/status/2129682999339803014",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129823691521626119",
+      "post_url": "https://x.com/MindfulReturn/status/2129823691521626119",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2129617104819404984",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130057735840629115",
+      "post_url": "https://x.com/Root_Logic_0/status/2130057735840629115",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130234551188484477",
+      "post_url": "https://x.com/imtim2/status/2130234551188484477",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097354385588109370",
+      "post_url": "https://x.com/jonaspettersson/status/2097354385588109370",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097327588033102239",
+      "post_url": "https://x.com/dustinhlyons/status/2097327588033102239",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097466976490926112",
+      "post_url": "https://x.com/tebuev/status/2097466976490926112",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128734998639652951",
+      "post_url": "https://x.com/coding_bot__/status/2128734998639652951",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2121574958803632518",
+      "post_url": "https://x.com/GPTaku/status/2121574958803632518",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2121574854428389376"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2114053707604365351",
+      "post_url": "https://x.com/honeydealhub/status/2114053707604365351",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2126341998965907627",
+      "post_url": "https://x.com/bylixing/status/2126341998965907627",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128400277464051893",
+      "post_url": "https://x.com/sameer_netcode/status/2128400277464051893",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129506247217123338",
+      "post_url": "https://x.com/deshiou0604/status/2129506247217123338",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2115841188661952978",
+      "post_url": "https://x.com/herdrdev/status/2115841188661952978",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2115841102905253888"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2119458741355508119",
+      "post_url": "https://x.com/herdrdev/status/2119458741355508119",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2119112609223827547",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128275626553393447",
+      "post_url": "https://x.com/cancelik/status/2128275626553393447",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2128264539456278960",
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2109881742089941348",
+      "post_url": "https://x.com/fabienpenso/status/2109881742089941348",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2126061183929368676",
+      "post_url": "https://x.com/riba2534/status/2126061183929368676",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2130146742545060185",
+      "post_url": "https://x.com/OLDPANN/status/2130146742545060185",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2130145747291230208"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129320951322144789",
+      "post_url": "https://x.com/s0ulmachine/status/2129320951322144789",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2129863728070070363",
+      "post_url": "https://x.com/ecmoment/status/2129863728070070363",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2127019527888388467",
+      "post_url": "https://x.com/JamesDa55049936/status/2127019527888388467",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2125444840574042147",
+      "post_url": "https://x.com/0xjeffai/status/2125444840574042147",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097239130568643029",
+      "post_url": "https://x.com/iannuttall/status/2097239130568643029",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097325944717590637",
+      "post_url": "https://x.com/samuellawrentz/status/2097325944717590637",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097280532547539094",
+      "post_url": "https://x.com/Algorant/status/2097280532547539094",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097252297910915172",
+      "post_url": "https://x.com/BeLikeBumblebee/status/2097252297910915172",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097254434141270263",
+      "post_url": "https://x.com/hungv47/status/2097254434141270263",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097427915805687895",
+      "post_url": "https://x.com/matt_msh/status/2097427915805687895",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097317973073477904",
+      "post_url": "https://x.com/yesh/status/2097317973073477904",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2093066144685113635",
+      "quoted_media_ids": [
+        "2093062622803546112"
+      ]
+    },
+    {
+      "tweet_id": "2097267422956765431",
+      "post_url": "https://x.com/lightfidreams/status/2097267422956765431",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2104608381797290163",
+      "post_url": "https://x.com/iannuttall/status/2104608381797290163",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2116214488315674685",
+      "post_url": "https://x.com/WWVY/status/2116214488315674685",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2097333098513826032",
+      "post_url": "https://x.com/danielbergholz/status/2097333098513826032",
+      "scope": "ledger",
+      "lookup_status": "ok",
+      "direct_media_ids": [],
+      "quoted_tweet_id": "2097048015303229936",
+      "quoted_media_ids": [
+        "2097038215244824576"
+      ]
+    },
+    {
+      "tweet_id": "2075776811787505672",
+      "post_url": "https://x.com/Jilles/status/2075776811787505672",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2075776443242496000"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2087232392209531166",
+      "post_url": "https://x.com/Howaboua/status/2087232392209531166",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2087231628737171456"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2088284804982710344",
+      "post_url": "https://x.com/Howaboua/status/2088284804982710344",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2088283434066059264"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2076903279536259372",
+      "post_url": "https://x.com/joelhooks/status/2076903279536259372",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2076885610309332992"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2119921810267636201",
+      "post_url": "https://x.com/ivanfioravanti/status/2119921810267636201",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2119921619263012864"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2076783677552652456",
+      "post_url": "https://x.com/oscabriel/status/2076783677552652456",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2076782589537550336"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2111804695807230037",
+      "post_url": "https://x.com/dgalarza/status/2111804695807230037",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2111804625451966464"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2109427651027083373",
+      "post_url": "https://x.com/max_grev/status/2109427651027083373",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2109427438870798336"
+      ],
+      "quoted_tweet_id": "2109088460082684310",
+      "quoted_media_ids": [
+        "2109085555208470528"
+      ]
+    },
+    {
+      "tweet_id": "2109088460082684310",
+      "post_url": "https://x.com/max_grev/status/2109088460082684310",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2109085555208470528"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2128206160331477025",
+      "post_url": "https://x.com/rubs_murga/status/2128206160331477025",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2128206143910477824"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2102111971172855998",
+      "post_url": "https://x.com/joelhooks/status/2102111971172855998",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2102108846189891584"
+      ],
+      "quoted_tweet_id": null,
+      "quoted_media_ids": []
+    },
+    {
+      "tweet_id": "2093445508236820786",
+      "post_url": "https://x.com/Michaelzsguo/status/2093445508236820786",
+      "scope": "grok",
+      "lookup_status": "ok",
+      "direct_media_ids": [
+        "2093442672413351936"
+      ],
+      "quoted_tweet_id": "2093316160229978141",
+      "quoted_media_ids": [
+        "2093315469260247040"
+      ],
+      "quoted_context_only": [
+        {
+          "media_id": "2093315469260247040",
+          "post_url": "https://x.com/Michaelzsguo/status/2093316160229978141",
+          "duration_seconds": 745.01,
+          "reason_ko": "별도 DHH 인터뷰 인용. 이번 Pi 원본 시연 수에서 제외."
+        }
+      ]
+    }
+  ],
+  "x_videos": [
+    {
+      "tweet_id": "2121598676028227790",
+      "post_url": "https://x.com/sunny_b11/status/2121598676028227790",
+      "author": "sunny_b11",
+      "media_id": "2121597106679132160",
+      "media_type": "gif",
+      "duration_seconds": 4,
+      "duration_source": "ffprobe",
+      "width": 1920,
+      "height": 1012,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2121598676028227790",
+          "post_url": "https://x.com/sunny_b11/status/2121598676028227790",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "B",
+      "pi_status": "미명시",
+      "roles_ko": "Artu가 작업을 나누고 Bunny·Codex가 구현, Devin이 PR 검토, Grok이 조사한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          0.72,
+          2.88
+        ],
+        "observation_ko": "Herdr와 모델 로고를 이은 역할 배치도. 실제 작업 화면은 두 표본에 없다."
+      },
+      "replay_input_ko": "PR 요약기의 요구사항 하나를 구현자와 리뷰어에게 나누고 리더가 두 보고를 모아 줘.",
+      "observation_point_ko": "구현 diff와 리뷰 의견이 서로 다른 작성자로 돌아오는지 확인한다."
+    },
+    {
+      "tweet_id": "2097048015303229936",
+      "post_url": "https://x.com/herdrdev/status/2097048015303229936",
+      "author": "herdrdev",
+      "media_id": "2097038215244824576",
+      "media_type": "video",
+      "duration_seconds": 30.366,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2097070213250372025",
+          "post_url": "https://x.com/Voxyz_ai/status/2097070213250372025",
+          "attachment": "quoted"
+        },
+        {
+          "tweet_id": "2097333098513826032",
+          "post_url": "https://x.com/danielbergholz/status/2097333098513826032",
+          "attachment": "quoted"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "미명시",
+      "roles_ko": "공식 0.9.0 소개. 하나의 클라이언트가 여러 머신의 에이전트·프로젝트를 표시한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          5.47,
+          21.86
+        ],
+        "observation_ko": "기능 목록과 데스크톱 앱 화면. 개별 에이전트 간 메시지는 판독하지 못했다."
+      },
+      "replay_input_ko": "두 가상 머신 A·B의 작업 상태를 한 목록에 모아 줘.",
+      "observation_point_ko": "같은 작업 이름에도 머신과 세션을 구분할 수 있는지 본다."
+    },
+    {
+      "tweet_id": "2127913181146390640",
+      "post_url": "https://x.com/siabarrier69/status/2127913181146390640",
+      "author": "siabarrier69",
+      "media_id": "2127912298467807232",
+      "media_type": "video",
+      "duration_seconds": 34,
+      "duration_source": "FxTwitter",
+      "width": 1080,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2127913181146390640",
+          "post_url": "https://x.com/siabarrier69/status/2127913181146390640",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "미명시",
+      "roles_ko": "사내 조사·보고서의 다섯 모델 순차 연결을 줄이고 리더는 마일스톤에서 검토한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          6.12,
+          24.48
+        ],
+        "observation_ko": "단계별 연결과 Grok Bot 역할을 설명하는 한국어 슬라이드."
+      },
+      "replay_input_ko": "자료 조사와 PPT 초안을 분리하고 조사 완료 시점에만 사람에게 검토를 요청해 줘.",
+      "observation_point_ko": "중간 승인 횟수와 어느 결과가 다음 단계로 전달됐는지 센다."
+    },
+    {
+      "tweet_id": "2110815273305682291",
+      "post_url": "https://x.com/eliasstravik/status/2110815273305682291",
+      "author": "eliasstravik",
+      "media_id": "2110813220969558016",
+      "media_type": "video",
+      "duration_seconds": 15,
+      "duration_source": "FxTwitter",
+      "width": 1080,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2110815273305682291",
+          "post_url": "https://x.com/eliasstravik/status/2110815273305682291",
+          "attachment": "direct"
+        },
+        {
+          "tweet_id": "2115561860879777807",
+          "post_url": "https://x.com/eliasstravik/status/2115561860879777807",
+          "attachment": "quoted"
+        }
+      ],
+      "scenario": "B",
+      "pi_status": "선택 지원",
+      "roles_ko": "보드의 작업을 worktree별 워커에 배정하고 두 번째 에이전트가 변경을 검토한다. Pi는 워커 선택지다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          2.7,
+          10.8
+        ],
+        "observation_ko": "보드 소개와 승인 화면을 포함한 짧은 제품 시연."
+      },
+      "replay_input_ko": "버튼 문구 변경 카드를 만들어 구현자와 별도 리뷰어를 붙여 줘.",
+      "observation_point_ko": "리뷰가 통과될 때까지 카드가 병합 대기 상태인지 본다."
+    },
+    {
+      "tweet_id": "2115561860879777807",
+      "post_url": "https://x.com/eliasstravik/status/2115561860879777807",
+      "author": "eliasstravik",
+      "media_id": "2115561692788584451",
+      "media_type": "video",
+      "duration_seconds": 18.6,
+      "duration_source": "FxTwitter",
+      "width": 1080,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2115561860879777807",
+          "post_url": "https://x.com/eliasstravik/status/2115561860879777807",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "B",
+      "pi_status": "선택 지원",
+      "roles_ko": "shepherdr v2의 프로젝트별 조율자가 작업을 만들고 워커와 검토자를 배정한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          3.35,
+          13.39
+        ],
+        "observation_ko": "컴퓨터·휴대폰 UI와 대화 입력을 소개하는 화면."
+      },
+      "replay_input_ko": "모바일 요청으로 오탈자 카드 하나를 만들고 승인 대기까지 보내 줘.",
+      "observation_point_ko": "카드의 worktree와 검토 결과가 같은 작업에 연결되는지 본다."
+    },
+    {
+      "tweet_id": "2121177646314787317",
+      "post_url": "https://x.com/SteveEdson/status/2121177646314787317",
+      "author": "SteveEdson",
+      "media_id": "2121177536453320704",
+      "media_type": "gif",
+      "duration_seconds": 6,
+      "duration_source": "ffprobe",
+      "width": 960,
+      "height": 540,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2121177646314787317",
+          "post_url": "https://x.com/SteveEdson/status/2121177646314787317",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "미명시",
+      "roles_ko": "Fable로 Herdr 데스크톱 에이전트 조작용 3D 화면을 만들었다고 설명한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          1.08,
+          4.32
+        ],
+        "observation_ko": "3D 사막과 차량이 보인다. 워커 배정이나 메시지는 확인되지 않는다."
+      },
+      "replay_input_ko": "첨부 GIF를 열고 차량 화면과 에이전트 상태 표식을 찾아본다.",
+      "observation_point_ko": "조작 UI와 실제 작업 완료를 구별한다."
+    },
+    {
+      "tweet_id": "2071659646222303332",
+      "post_url": "https://x.com/Jilles/status/2071659646222303332",
+      "author": "Jilles",
+      "media_id": "2071659372233592833",
+      "media_type": "video",
+      "duration_seconds": 396.564,
+      "duration_source": "FxTwitter",
+      "width": 3840,
+      "height": 2160,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2071659646222303332",
+          "post_url": "https://x.com/Jilles/status/2071659646222303332",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "언급만",
+      "roles_ko": "Codex·Claude Code·Pi 병렬 운영자를 위한 Herdr 소개. Pi에 배정한 과제는 명시되지 않는다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          71.38,
+          285.53
+        ],
+        "observation_ko": "사이드바가 있는 터미널과 세션 화면이 보인다."
+      },
+      "replay_input_ko": "작업 중·대기 중 상태를 구분해 표시하는 위치를 찾아본다.",
+      "observation_point_ko": "동시 표시와 에이전트 간 위임의 증거를 구별한다."
+    },
+    {
+      "tweet_id": "2130164511265235442",
+      "post_url": "https://x.com/lovyan03/status/2130164511265235442",
+      "author": "lovyan03",
+      "media_id": "2130164424824770560",
+      "media_type": "video",
+      "duration_seconds": 38.396,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2130164511265235442",
+          "post_url": "https://x.com/lovyan03/status/2130164511265235442",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "미명시",
+      "roles_ko": "외부 노트북에서 집 Mac의 Herdr에 SSH 접속하고 외부 장치의 USB를 사용한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          6.91,
+          27.65
+        ],
+        "observation_ko": "터미널을 띄운 노트북과 연결된 장치가 보인다."
+      },
+      "replay_input_ko": "영상에서 개발 호스트와 장치를 연결한 쪽을 각각 표시한다.",
+      "observation_point_ko": "원격 화면 접속과 워커 간 인계를 구별한다."
+    },
+    {
+      "tweet_id": "2130173498169737284",
+      "post_url": "https://x.com/zezenta0x128/status/2130173498169737284",
+      "author": "zezenta0x128",
+      "media_id": "2130173390279356416",
+      "media_type": "video",
+      "duration_seconds": 56,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2130173498169737284",
+          "post_url": "https://x.com/zezenta0x128/status/2130173498169737284",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "미명시",
+      "roles_ko": "WhatsApp으로 개인 데스크톱과 회사 VPS의 Herdr 에이전트를 조작한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          10.08,
+          40.32
+        ],
+        "observation_ko": "에이전트별 채팅과 질문 응답 UI가 보인다."
+      },
+      "replay_input_ko": "데스크톱·VPS 작업 중 하나만 골라 결정 요청에 답해 줘.",
+      "observation_point_ko": "답변이 요청을 낸 세션으로만 돌아가는지 본다."
+    },
+    {
+      "tweet_id": "2127851870727381218",
+      "post_url": "https://x.com/maxdotvue/status/2127851870727381218",
+      "author": "maxdotvue",
+      "media_id": "2127851851525525504",
+      "media_type": "video",
+      "duration_seconds": 7.375,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2127851870727381218",
+          "post_url": "https://x.com/maxdotvue/status/2127851870727381218",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "미명시",
+      "roles_ko": "herdr-core로 에이전트를 띄운다는 짧은 본인 보고. 과제는 미기재.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          1.33,
+          5.31
+        ],
+        "observation_ko": "왼쪽 목록과 나란히 열린 에이전트 창이 보인다."
+      },
+      "replay_input_ko": "두 창의 이름과 현재 표시 상태를 읽는다.",
+      "observation_point_ko": "두 세션의 존재와 실제 인계 여부를 따로 판단한다."
+    },
+    {
+      "tweet_id": "2095423739253112901",
+      "post_url": "https://x.com/RiverAi7z/status/2095423739253112901",
+      "author": "RiverAi7z",
+      "media_id": "2095423340681072640",
+      "media_type": "video",
+      "duration_seconds": 30.466,
+      "duration_source": "FxTwitter",
+      "width": 3840,
+      "height": 2160,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2095423739253112901",
+          "post_url": "https://x.com/RiverAi7z/status/2095423739253112901",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "A",
+      "pi_status": "지휘·워커 명시",
+      "roles_ko": "메인 Pi가 독립 백그라운드 탭의 Pi 워커에 GitHub·X 자료 수집을 나눈다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          5.48,
+          21.94
+        ],
+        "observation_ko": "서로 다른 터미널 출력과 텍스트 진행을 확인했다. 수집처와 하네스 종류는 게시물·후속 설정에서 확인했다."
+      },
+      "replay_input_ko": "GitHub 문서와 X 사용기를 각자 읽고 링크·주장을 하나씩 가져와 줘.",
+      "observation_point_ko": "메인이 응답 가능한 동안 독립 탭이 동작하고 출처 두 개가 합쳐지는지 본다."
+    },
+    {
+      "tweet_id": "2092925979094405506",
+      "post_url": "https://x.com/RiverAi7z/status/2092925979094405506",
+      "author": "RiverAi7z",
+      "media_id": "2092925082264027136",
+      "media_type": "video",
+      "duration_seconds": 22.4,
+      "duration_source": "FxTwitter",
+      "width": 3840,
+      "height": 2156,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2092925979094405506",
+          "post_url": "https://x.com/RiverAi7z/status/2092925979094405506",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "B",
+      "pi_status": "미명시",
+      "roles_ko": "Grok·Claude Opus·Codex가 각자 안을 작성하고 상호 검토한 뒤 메인이 종합한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          4.03,
+          16.13
+        ],
+        "observation_ko": "작업 공간이 여러 출력 칸으로 바뀐다. 모델별 판단 내용은 본문 근거다."
+      },
+      "replay_input_ko": "입력 검증 함수의 구현안 두 개를 서로 리뷰하고 한 안을 골라 줘.",
+      "observation_point_ko": "초안·교차 검토·최종 선택의 작성자를 구별한다."
+    },
+    {
+      "tweet_id": "2113515792948158772",
+      "post_url": "https://x.com/miyagawa/status/2113515792948158772",
+      "author": "miyagawa",
+      "media_id": "2113515360762875904",
+      "media_type": "video",
+      "duration_seconds": 29,
+      "duration_source": "FxTwitter",
+      "width": 1080,
+      "height": 1920,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2113515792948158772",
+          "post_url": "https://x.com/miyagawa/status/2113515792948158772",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "미명시",
+      "roles_ko": "상주 참모가 다른 Herdr 에이전트를 기동하고 진행 상황을 추적한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          5.22,
+          20.88
+        ],
+        "observation_ko": "음성 파형과 일본어 자막이 있는 오디오 클립. 터미널 실행 장면은 표본에 없다."
+      },
+      "replay_input_ko": "회의 메모 한 줄로 작업 지시문을 만들어 새 담당자에게 넘겨 줘.",
+      "observation_point_ko": "참모가 전달한 지시와 돌아온 결과에 같은 작업명이 있는지 본다."
+    },
+    {
+      "tweet_id": "2123937148974055464",
+      "post_url": "https://x.com/miyagawa/status/2123937148974055464",
+      "author": "miyagawa",
+      "media_id": "2123936771574734848",
+      "media_type": "video",
+      "duration_seconds": 64.816,
+      "duration_source": "FxTwitter",
+      "width": 3562,
+      "height": 2022,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2123937148974055464",
+          "post_url": "https://x.com/miyagawa/status/2123937148974055464",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "미명시",
+      "roles_ko": "참모가 비대화형 호출에 실패하면 에이전트를 직접 띄워 프롬프트를 전달한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          11.67,
+          46.67
+        ],
+        "observation_ko": "한 작업 화면과 나뉜 터미널 화면을 확인했다."
+      },
+      "replay_input_ko": "비대화형 실행을 실패로 가정하고 체크포인트에서 대화형 워커에게 넘겨 줘.",
+      "observation_point_ko": "같은 과제가 두 번 실행되지 않는지 본다."
+    },
+    {
+      "tweet_id": "2115701609774698746",
+      "post_url": "https://x.com/OnewKonew/status/2115701609774698746",
+      "author": "OnewKonew",
+      "media_id": "2115701576442748928",
+      "media_type": "video",
+      "duration_seconds": 30,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2115701609774698746",
+          "post_url": "https://x.com/OnewKonew/status/2115701609774698746",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "워커 명시",
+      "roles_ko": "Grok Bot이 지시 후 턴을 끝내고 상주 Pi가 완료 훅으로 봇을 깨워 REPORT.md를 전달한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          5.4,
+          21.6
+        ],
+        "observation_ko": "봇의 턴 종료와 연관 작업의 세션 유지를 설명하는 슬라이드."
+      },
+      "replay_input_ko": "Pi에 한 문장 요약을 맡기고 완료 보고가 도착할 때만 리더를 깨워 줘.",
+      "observation_point_ko": "폴링 없이 작업당 한 번 알림이 생기고 결과가 남는지 본다."
+    },
+    {
+      "tweet_id": "2087134601110274215",
+      "post_url": "https://x.com/lucas_flatwhite/status/2087134601110274215",
+      "author": "lucas_flatwhite",
+      "media_id": "2087134528632668160",
+      "media_type": "video",
+      "duration_seconds": 64.661,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": false,
+      "source_posts": [
+        {
+          "tweet_id": "2087343565781467238",
+          "post_url": "https://x.com/lucas_flatwhite/status/2087343565781467238",
+          "attachment": "quoted"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "미명시",
+      "roles_ko": "인용된 원본은 Spotify Xirp 소개다. 인용자의 Herdr 설명과 제품이 다르다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          11.64,
+          46.56
+        ],
+        "observation_ko": "도구 로고와 공유 문맥 소개 자막이 보인다."
+      },
+      "replay_input_ko": "인용 글과 영상 원 게시자의 제품명을 대조한다.",
+      "observation_point_ko": "Xirp 영상을 Herdr 시연으로 인용하지 않는다."
+    },
+    {
+      "tweet_id": "2127470300136964424",
+      "post_url": "https://x.com/build/status/2127470300136964424",
+      "author": "build",
+      "media_id": "2127455302085758976",
+      "media_type": "video",
+      "duration_seconds": 170.879,
+      "duration_source": "FxTwitter",
+      "width": 2400,
+      "height": 1260,
+      "is_herdr_related": false,
+      "source_posts": [
+        {
+          "tweet_id": "2127529270373490701",
+          "post_url": "https://x.com/_orangepillkr/status/2127529270373490701",
+          "attachment": "quoted"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "미명시",
+      "roles_ko": "인용된 원본은 Cursor의 Grok Build 전환 발표다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          30.76,
+          123.03
+        ],
+        "observation_ko": "Grok Build 실행 화면과 발표자가 보인다."
+      },
+      "replay_input_ko": "원본 게시물의 제품명을 확인한다.",
+      "observation_point_ko": "인용자의 Herdr 사용 경험과 이 발표 영상을 분리한다."
+    },
+    {
+      "tweet_id": "2121574958803632518",
+      "post_url": "https://x.com/GPTaku/status/2121574958803632518",
+      "author": "GPTaku",
+      "media_id": "2121574854428389376",
+      "media_type": "video",
+      "duration_seconds": 77.3,
+      "duration_source": "FxTwitter",
+      "width": 1080,
+      "height": 1440,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2121574958803632518",
+          "post_url": "https://x.com/GPTaku/status/2121574958803632518",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "미명시",
+      "roles_ko": "Grok Bot과 Mac Studio Claude Code가 Herdr용 Whosup의 Windows 지원 수정을 진행했다는 사용기다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          13.91,
+          55.66
+        ],
+        "observation_ko": "한국어 설명이 붙은 화면 녹화. 본문이 말하는 커밋은 판독하지 못했다."
+      },
+      "replay_input_ko": "영상에서 수정 대상과 지시를 보낸 도구 이름을 찾아본다.",
+      "observation_point_ko": "Herdr용 도구를 고친 사실과 Herdr가 수정 작업을 지휘했다는 주장을 구별한다."
+    },
+    {
+      "tweet_id": "2115841188661952978",
+      "post_url": "https://x.com/herdrdev/status/2115841188661952978",
+      "author": "herdrdev",
+      "media_id": "2115841102905253888",
+      "media_type": "video",
+      "duration_seconds": 70.166,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2115841188661952978",
+          "post_url": "https://x.com/herdrdev/status/2115841188661952978",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "미명시",
+      "roles_ko": "공식 herdr-core 소개. 에이전트 기동·상호 통신과 외부 앱에서의 터미널 연결을 설명한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          12.63,
+          50.52
+        ],
+        "observation_ko": "터미널 목록과 서로 통신한다는 자막, 입력·출력이 보인다."
+      },
+      "replay_input_ko": "두 세션에 서로 다른 이름을 주고 한쪽 질문에 다른 쪽이 답하게 해 줘.",
+      "observation_point_ko": "답변이 최초 요청 세션에 돌아오는지 본다."
+    },
+    {
+      "tweet_id": "2130146742545060185",
+      "post_url": "https://x.com/OLDPANN/status/2130146742545060185",
+      "author": "OLDPANN",
+      "media_id": "2130145747291230208",
+      "media_type": "video",
+      "duration_seconds": 301.909,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2130146742545060185",
+          "post_url": "https://x.com/OLDPANN/status/2130146742545060185",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "미명시",
+      "roles_ko": "Herdr·T3 Code·Orca·Paseo의 상태 관리·원격·협업 기능 비교다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          54.34,
+          217.37
+        ],
+        "observation_ko": "T3 Code 화면과 네 제품의 공통점 슬라이드가 보인다."
+      },
+      "replay_input_ko": "네 도구 가운데 Herdr를 설명하는 구간을 찾는다.",
+      "observation_point_ko": "다른 도구 화면을 Herdr 기능의 증거로 쓰지 않는다."
+    },
+    {
+      "tweet_id": "2093066144685113635",
+      "post_url": "https://x.com/lukeed05/status/2093066144685113635",
+      "author": "lukeed05",
+      "media_id": "2093062622803546112",
+      "media_type": "video",
+      "duration_seconds": 38.2,
+      "duration_source": "FxTwitter",
+      "width": 1171,
+      "height": 1080,
+      "is_herdr_related": false,
+      "source_posts": [
+        {
+          "tweet_id": "2097317973073477904",
+          "post_url": "https://x.com/yesh/status/2097317973073477904",
+          "attachment": "quoted"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "미명시",
+      "roles_ko": "인용된 원본은 lane의 worktree·메모리 CLI 소개다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          6.88,
+          27.5
+        ],
+        "observation_ko": "터미널 여러 칸과 작업 출력이 보인다."
+      },
+      "replay_input_ko": "게시자가 이름 붙인 CLI와 worktree 기능을 읽는다.",
+      "observation_point_ko": "Herdr에서 해당 작업을 수행했다는 근거가 있는지 살핀다."
+    },
+    {
+      "tweet_id": "2075776811787505672",
+      "post_url": "https://x.com/Jilles/status/2075776811787505672",
+      "author": "Jilles",
+      "media_id": "2075776443242496000",
+      "media_type": "video",
+      "duration_seconds": 32.02,
+      "duration_source": "FxTwitter",
+      "width": 3840,
+      "height": 2160,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2075776811787505672",
+          "post_url": "https://x.com/Jilles/status/2075776811787505672",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "A",
+      "pi_status": "지휘 명시",
+      "roles_ko": "pi-herdr-squad의 메인 Pi가 읽기 전용 조사자를 새 Herdr 탭에 띄워 상태를 회수한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          5.76,
+          23.05
+        ],
+        "observation_ko": "서로 다른 터미널 출력과 조사 텍스트를 확인했다. 읽기 전용 권한은 본문 설명이다."
+      },
+      "replay_input_ko": "파일을 변경하지 말고 입력 자료에서 요구사항 한 개와 근거 문장을 찾아 줘.",
+      "observation_point_ko": "조사자의 보고가 메인에 돌아오고 입력 파일 변경이 없는지 본다."
+    },
+    {
+      "tweet_id": "2087232392209531166",
+      "post_url": "https://x.com/Howaboua/status/2087232392209531166",
+      "author": "Howaboua",
+      "media_id": "2087231628737171456",
+      "media_type": "video",
+      "duration_seconds": 674.316,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2087232392209531166",
+          "post_url": "https://x.com/Howaboua/status/2087232392209531166",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "지휘 명시",
+      "roles_ko": "마스터 Pi가 워커 배치 위치와 이름을 정하고 완료 답변이나 차단 알림을 받는다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          121.38,
+          485.51
+        ],
+        "observation_ko": "발표자와 터미널이 보이고 뒤쪽 표본에는 여러 칸이 열린다."
+      },
+      "replay_input_ko": "기존 칸을 관찰 대상으로 등록하고 새 탭 워커에게 요약을 맡겨 줘.",
+      "observation_point_ko": "마스터가 워커 위치와 최초 지시, 완료 답변을 함께 식별하는지 본다."
+    },
+    {
+      "tweet_id": "2088284804982710344",
+      "post_url": "https://x.com/Howaboua/status/2088284804982710344",
+      "author": "Howaboua",
+      "media_id": "2088283434066059264",
+      "media_type": "video",
+      "duration_seconds": 2521.05,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2088284804982710344",
+          "post_url": "https://x.com/Howaboua/status/2088284804982710344",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "지휘 명시",
+      "roles_ko": "같은 작성자의 음성 제어·Shepherdr·LAN 원격 UI 후속 녹화다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          453.79,
+          1815.16
+        ],
+        "observation_ko": "터미널 옆에 음성 UI와 파형이 나타난다."
+      },
+      "replay_input_ko": "두 워커 중 이름을 지정한 한 세션에만 음성 지시를 보낸다고 가정해 줘.",
+      "observation_point_ko": "대상 세션과 회신이 섞이지 않는지 본다."
+    },
+    {
+      "tweet_id": "2076903279536259372",
+      "post_url": "https://x.com/joelhooks/status/2076903279536259372",
+      "author": "joelhooks",
+      "media_id": "2076885610309332992",
+      "media_type": "video",
+      "duration_seconds": 5628.89,
+      "duration_source": "FxTwitter",
+      "width": 2048,
+      "height": 1152,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2076903279536259372",
+          "post_url": "https://x.com/joelhooks/status/2076903279536259372",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "지휘·워커 명시",
+      "roles_ko": "한 Pi가 이슈를 읽고 다른 Pi 칸에 다음 지시를 보낸다. 작성자 챕터는 55분 38초다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          3338,
+          3346
+        ],
+        "observation_ko": "55:38과 55:46에서 터미널 한 칸이 좌우로 나뉜 화면을 확인했다. 전달 방향은 챕터·본문 근거다."
+      },
+      "replay_input_ko": "열린 이슈 하나를 워커에 맡기고 완료 상태를 받은 뒤 다음 이슈를 골라 줘.",
+      "observation_point_ko": "다음 지시가 첫 작업의 종료 이후 나오는지 본다."
+    },
+    {
+      "tweet_id": "2119921810267636201",
+      "post_url": "https://x.com/ivanfioravanti/status/2119921810267636201",
+      "author": "ivanfioravanti",
+      "media_id": "2119921619263012864",
+      "media_type": "video",
+      "duration_seconds": 15,
+      "duration_source": "FxTwitter",
+      "width": 4096,
+      "height": 2334,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2119921810267636201",
+          "post_url": "https://x.com/ivanfioravanti/status/2119921810267636201",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "B",
+      "pi_status": "워커 명시",
+      "roles_ko": "Fable이 계획하고 네 Pi·DeepSeek 워커가 구현한다. Claude Code·Opus가 PR을 검토한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          2.7,
+          10.8
+        ],
+        "observation_ko": "여러 출력 창과 오른쪽 격자 배치를 확인했다. 모델과 세부 역할은 작성자가 밝혔다."
+      },
+      "replay_input_ko": "독립된 네 함수에 워커를 배정하고 별도 검토자가 변경 목록을 확인하게 해 줘.",
+      "observation_point_ko": "구현자와 검토자가 분리되고 파일 담당이 겹치지 않는지 본다."
+    },
+    {
+      "tweet_id": "2076783677552652456",
+      "post_url": "https://x.com/oscabriel/status/2076783677552652456",
+      "author": "oscabriel",
+      "media_id": "2076782589537550336",
+      "media_type": "video",
+      "duration_seconds": 60.03,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2076783677552652456",
+          "post_url": "https://x.com/oscabriel/status/2076783677552652456",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "B",
+      "pi_status": "워커 명시",
+      "roles_ko": "Claude Code의 Fable이 worktree별 Pi·GPT-5.6-Sol 워커를 띄우고 회신을 받아 리뷰한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          10.81,
+          43.22
+        ],
+        "observation_ko": "여러 칸의 출력과 뒤쪽의 결과 텍스트가 보인다."
+      },
+      "replay_input_ko": "기능과 테스트에 다른 worktree를 주고 Fable 역할의 리더에게 각각 보고해 줘.",
+      "observation_point_ko": "리더가 두 diff를 읽고 승인·반려 근거를 남기는지 본다."
+    },
+    {
+      "tweet_id": "2111804695807230037",
+      "post_url": "https://x.com/dgalarza/status/2111804695807230037",
+      "author": "dgalarza",
+      "media_id": "2111804625451966464",
+      "media_type": "video",
+      "duration_seconds": 83.904,
+      "duration_source": "FxTwitter",
+      "width": 1920,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2111804695807230037",
+          "post_url": "https://x.com/dgalarza/status/2111804695807230037",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "참여 명시",
+      "roles_ko": "worktree와 작업공간을 함께 만든 뒤 Codex·Claude Code·Pi가 같은 터미널에서 서로 지시한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          15.1,
+          60.41
+        ],
+        "observation_ko": "‘Worktree and workspace in one step’에서 세 에이전트 창으로 전환된 표본을 확인했다."
+      },
+      "replay_input_ko": "새 worktree 이름을 담은 짧은 작업서를 만들고 다음 세션에 전달해 줘.",
+      "observation_point_ko": "작업명·worktree·회신 대상이 끝까지 일치하는지 본다."
+    },
+    {
+      "tweet_id": "2109427651027083373",
+      "post_url": "https://x.com/max_grev/status/2109427651027083373",
+      "author": "max_grev",
+      "media_id": "2109427438870798336",
+      "media_type": "video",
+      "duration_seconds": 36,
+      "duration_source": "FxTwitter",
+      "width": 1440,
+      "height": 2560,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2109427651027083373",
+          "post_url": "https://x.com/max_grev/status/2109427651027083373",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "참여 명시",
+      "roles_ko": "Maestro에서 Codex·Claude Code·Pi 세션을 Herdr가 관리한다. Pi의 개별 수행 과제는 미기재.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          6.48,
+          25.92
+        ],
+        "observation_ko": "휴대 장치의 원형 화면에서 아이콘과 텍스트 응답을 확인했다."
+      },
+      "replay_input_ko": "Maestro의 세션 선택과 응답 표시를 따라 본다.",
+      "observation_point_ko": "세션 관리를 확인한 것과 Pi가 작업을 위임한 것을 구별한다."
+    },
+    {
+      "tweet_id": "2109088460082684310",
+      "post_url": "https://x.com/max_grev/status/2109088460082684310",
+      "author": "max_grev",
+      "media_id": "2109085555208470528",
+      "media_type": "video",
+      "duration_seconds": 32.866,
+      "duration_source": "FxTwitter",
+      "width": 2560,
+      "height": 1440,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2109427651027083373",
+          "post_url": "https://x.com/max_grev/status/2109427651027083373",
+          "attachment": "quoted"
+        },
+        {
+          "tweet_id": "2109088460082684310",
+          "post_url": "https://x.com/max_grev/status/2109088460082684310",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "참여 명시",
+      "roles_ko": "Maestro에서 대화를 선택하고 버튼을 눌러 에이전트에 말하는 초기 기기 시연이다. Herdr 연결 설명은 후속 글에 있다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          5.92,
+          23.66
+        ],
+        "observation_ko": "실외에서 손에 든 원형 장치의 화면이 바뀐다."
+      },
+      "replay_input_ko": "기기 선택 화면을 후속 연결 설명과 함께 본다.",
+      "observation_point_ko": "어떤 프로토콜 설명이 Pi에 명시적으로 적용되는지 본다."
+    },
+    {
+      "tweet_id": "2128206160331477025",
+      "post_url": "https://x.com/rubs_murga/status/2128206160331477025",
+      "author": "rubs_murga",
+      "media_id": "2128206143910477824",
+      "media_type": "video",
+      "duration_seconds": 3.233,
+      "duration_source": "FxTwitter",
+      "width": 1080,
+      "height": 1920,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2128206160331477025",
+          "post_url": "https://x.com/rubs_murga/status/2128206160331477025",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "관람",
+      "pi_status": "참여 명시",
+      "roles_ko": "Tailscale로 연결한 두 컴퓨터에서 Herdr와 Pi를 구동하고 개인 노트북으로 감시한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          0.58,
+          2.33
+        ],
+        "observation_ko": "노트북·모니터 화면을 비춘 매우 짧은 영상이다."
+      },
+      "replay_input_ko": "두 컴퓨터와 감시 장치를 찾아본다.",
+      "observation_point_ko": "작성자가 장래 계획으로 적은 자동 조사와 현재 모니터링을 구별한다."
+    },
+    {
+      "tweet_id": "2102111971172855998",
+      "post_url": "https://x.com/joelhooks/status/2102111971172855998",
+      "author": "joelhooks",
+      "media_id": "2102108846189891584",
+      "media_type": "video",
+      "duration_seconds": 549.033,
+      "duration_source": "FxTwitter",
+      "width": 3840,
+      "height": 2160,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2102111971172855998",
+          "post_url": "https://x.com/joelhooks/status/2102111971172855998",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "지휘·워커 명시",
+      "roles_ko": "작성자 설명에서 Pi 세션은 장기 작업을 이어 간다. pi-bellwether가 패인과 작업공간을 관리하고 pi-until이 반복과 감시를 맡는다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          99,
+          395
+        ],
+        "observation_ko": "99초에 여러 칸에 Intercom 메시지와 UNTIL 점검이 보인다. 395초에는 왼쪽 검증 출력과 오른쪽 시간 초과 메시지·후속 점검이 보인다."
+      },
+      "replay_input_ko": "검토 워커에게 PR 상태를 확인시킨 뒤 대기 중이면 한 번만 재확인해 줘.",
+      "observation_point_ko": "워커 회신, 다음 점검 조건, 시간 초과 표시를 확인한다.",
+      "related_media": [
+        {
+          "kind": "same_demo_cross_platform",
+          "evidence_url": "https://x.com/joelhooks/status/2102112875104145467",
+          "encoding_identity": "unverified",
+          "basis_ko": "작성자가 같은 시연의 YouTube 링크를 제시했다. X 549.033초와 YouTube 표시 549초가 일치한다. 플랫폼 간 동일 파일 또는 재인코딩 여부는 미확인이다.",
+          "url": "https://www.youtube.com/watch?v=u2sbzYgREtQ"
+        }
+      ],
+      "supporting_urls": [
+        "https://x.com/joelhooks/status/2102112875104145467",
+        "https://github.com/joelhooks/pi-bellwether",
+        "https://github.com/joelhooks/pi-until"
+      ]
+    },
+    {
+      "tweet_id": "2093445508236820786",
+      "post_url": "https://x.com/Michaelzsguo/status/2093445508236820786",
+      "author": "Michaelzsguo",
+      "media_id": "2093442672413351936",
+      "media_type": "video",
+      "duration_seconds": 32.933,
+      "duration_source": "FxTwitter",
+      "width": 1866,
+      "height": 1080,
+      "is_herdr_related": true,
+      "source_posts": [
+        {
+          "tweet_id": "2093445508236820786",
+          "post_url": "https://x.com/Michaelzsguo/status/2093445508236820786",
+          "attachment": "direct"
+        }
+      ],
+      "scenario": "C",
+      "pi_status": "워커 명시",
+      "roles_ko": "작성자 설명에서 MacBook Pro의 Claude Code가 지휘한다. Oracle VPS의 Codex는 GitHub 저장소를, Raspberry Pi 5의 Codex는 OpenClaw·Hermes를 관리한다. Omarchy의 중첩 Herdr에서는 Codex가 Qwen 모델을 쓰는 Pi Agent를 감독한다.",
+      "verification": {
+        "level": "X 게시물·미디어 메타데이터·표본 프레임 2장",
+        "sampled_seconds": [
+          6,
+          24
+        ],
+        "observation_ko": "6초와 24초 모두 터미널 네 칸이 보인다. 6초의 사양 요청에 이어 24초에는 여러 칸에 CPU·메모리·운영체제 출력이 보인다. 원격 연결 경로와 감독 관계는 게시자 설명에 근거한다."
+      },
+      "replay_input_ko": "두 호스트에서 사양을 조회하고 한 호스트에서는 감독자가 Pi 워커의 결과를 받아 전달하게 해 줘.",
+      "observation_point_ko": "보고마다 호스트와 실행자를 확인한다. Raspberry Pi 기기와 Pi 코딩 에이전트를 구분한다."
+    }
+  ],
+  "external_videos": [
+    {
+      "source_url": "https://www.youtube.com/watch?v=y1TXjYlRjBU",
+      "media_url": null,
+      "supporting_urls": [],
+      "duration_seconds": 1878,
+      "title_or_container": "Pi Agent 多智能体实战：用 pi-herdr-agents 搭建 AI 团队｜subagent 自定义 + workflow 工作流编排｜旅行规划与 3D 赛车开发全流程教程｜附可复用开源配置 - YouTube",
+      "scenario": "B",
+      "pi_status": "지휘·워커 명시",
+      "roles_ko": "역할별 Pi 팀이 밴쿠버 일정 HTML과 레이싱 예제를 만들고 부모가 자식 상태를 추적한다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "밴쿠버 하루 일정 HTML과 검토를 별도 워커에게 맡겨 줘.",
+      "observation_point_ko": "HTML 산출물과 검토 회신이 분리되는지 본다."
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=6PFpWLLilHs",
+      "media_url": null,
+      "supporting_urls": [],
+      "duration_seconds": 924,
+      "title_or_container": "HERDR Tuto: Orchestration d&#39;Agents Autonomes - YouTube",
+      "scenario": "A",
+      "pi_status": "지휘·워커 명시",
+      "roles_ko": "Onevex가 Pi 지휘자로 Pi 칸 세 개에 도시별 시각을 묻는 예제를 소개한다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "기준 시각을 09:00 UTC로 고정하고 서울·도쿄·파리의 해당 시각을 각각 조사해 줘.",
+      "observation_point_ko": "부모가 세 도시와 날짜·시간대를 한 표에 모으는지 본다."
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=u2sbzYgREtQ",
+      "media_url": null,
+      "supporting_urls": [
+        "https://github.com/joelhooks/pi-bellwether"
+      ],
+      "duration_seconds": 549,
+      "title_or_container": "Pi Coding Agent + Herdr: Long-Running AI Agent Loops - YouTube",
+      "scenario": "C",
+      "pi_status": "지휘·워커 명시",
+      "roles_ko": "Joel Hooks가 Pi Bellwether로 칸을 다루고 Pi Intercom·Pi Until로 통지와 반복 작업을 연결한다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "후속 워커에 작은 작업을 보내고 완료 메시지로 다음 턴을 시작해 줘.",
+      "observation_point_ko": "실행 종료와 다음 지시가 연결되는지 본다.",
+      "related_media": [
+        {
+          "kind": "same_demo_cross_platform",
+          "evidence_url": "https://x.com/joelhooks/status/2102112875104145467",
+          "encoding_identity": "unverified",
+          "basis_ko": "작성자가 같은 시연의 YouTube 링크를 제시했다. X 549.033초와 YouTube 표시 549초가 일치한다. 플랫폼 간 동일 파일 또는 재인코딩 여부는 미확인이다.",
+          "url": "https://x.com/joelhooks/status/2102111971172855998"
+        }
+      ]
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=Va9KIu2dGBI",
+      "media_url": null,
+      "supporting_urls": [],
+      "duration_seconds": 1299,
+      "title_or_container": "Herdr App 最强可定制多智能体协作平台｜你的Herdr它不一样？！｜Herdr App 使用方法详解｜Herdr App 管理多工作站智能体团队｜Herdr App 定制专属工作台 - YouTube",
+      "scenario": "C",
+      "pi_status": "워커 기동 명시",
+      "roles_ko": "Herdr App에서 오른쪽 칸에 Pi Agent를 띄우고 trip-coordinator 정의를 읽는다고 설명한다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "여행 조율자 정의를 읽은 세션에 일정 초안을 인계해 줘.",
+      "observation_point_ko": "세션 이름과 역할 정의, 인계받은 작업이 일치하는지 본다."
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=Ct-mtWqV3Ro",
+      "media_url": null,
+      "supporting_urls": [],
+      "duration_seconds": 1003,
+      "title_or_container": "Herdr Crash Course — Step-by-Step Setup - YouTube",
+      "scenario": "C",
+      "pi_status": "워커 명시",
+      "roles_ko": "tau가 Herdr 안에 Pi 세션을 만들고 hello world 작업을 지시하는 과정이 자막에 나온다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "새 Pi 세션에 hello world 한 줄을 요청하고 회신을 받아 줘.",
+      "observation_point_ko": "부모와 Pi 작업자의 출력 위치를 비교한다."
+    },
+    {
+      "source_url": "https://cdn.jsdelivr.net/npm/@maxiaochao/pi-toolkit@0.10.11/packages/herdr-subagents/docs/demo.webm",
+      "media_url": "https://cdn.jsdelivr.net/npm/@maxiaochao/pi-toolkit@0.10.11/packages/herdr-subagents/docs/demo.webm",
+      "supporting_urls": [],
+      "duration_seconds": 59.989464,
+      "title_or_container": "matroska,webm",
+      "scenario": "A",
+      "pi_status": "지휘·워커 명시",
+      "roles_ko": "부모 Pi가 읽기 전용 세 과제를 개별 칸에 나누고 Fleet에 상태·요약을 모으는 데모라고 패키지 문서가 설명한다.",
+      "verification": {
+        "level": "미디어 파일 형식·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "요구사항·제약·남은 질문을 세 조사자에게 따로 맡겨 줘.",
+      "observation_point_ko": "세 상태가 완료된 뒤 각 근거가 같은 요약에 모이는지 본다."
+    },
+    {
+      "source_url": "https://github.com/user-attachments/assets/a016390a-4d6a-4a74-ad72-293f0d1b5c2f",
+      "media_url": "https://github.com/user-attachments/assets/a016390a-4d6a-4a74-ad72-293f0d1b5c2f",
+      "supporting_urls": [
+        "https://github.com/modem-dev/pi-herdr-subagents"
+      ],
+      "duration_seconds": 62.3,
+      "title_or_container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "scenario": "C",
+      "pi_status": "부모·자식 설계",
+      "roles_ko": "modem-dev의 Pi 서브에이전트 데모. 저장소는 자식이 완료되면 부모를 깨우는 방식을 설명한다. 영상의 구체적인 과제는 미확인이다.",
+      "verification": {
+        "level": "미디어 파일 형식·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "명명한 자식에게 한 줄 결과를 요청한 뒤 부모의 완료 알림을 확인해 줘.",
+      "observation_point_ko": "결과 전달과 단순 idle 표시를 구별한다."
+    },
+    {
+      "source_url": "https://github.com/user-attachments/assets/e1355ace-aaba-418e-a1d0-1246f1840fc6",
+      "media_url": "https://github.com/user-attachments/assets/e1355ace-aaba-418e-a1d0-1246f1840fc6",
+      "supporting_urls": [
+        "https://github.com/boadij/pi-herdsman"
+      ],
+      "duration_seconds": 3,
+      "title_or_container": "gif",
+      "scenario": "B",
+      "pi_status": "계층 명시",
+      "roles_ko": "Pi Herdsman 저장소가 Manager→Lead→Agent 실시간 데모로 소개하는 GIF다. Reddit 녹화는 노트 앱 기능 두 개의 분배를 설명한다.",
+      "verification": {
+        "level": "미디어 파일 형식·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "노트 검색과 정렬을 서로 다른 Lead에 맡기고 각각 구현·검증 보고를 받아 줘.",
+      "observation_point_ko": "기능별 worktree와 Lead의 확인 결과가 유지되는지 본다."
+    },
+    {
+      "source_url": "https://github.com/boadij/pi-herdsman/raw/main/docs/assets/demo.gif",
+      "media_url": "https://github.com/boadij/pi-herdsman/raw/main/docs/assets/demo.gif",
+      "supporting_urls": [
+        "https://github.com/boadij/pi-herdsman"
+      ],
+      "duration_seconds": 7,
+      "title_or_container": "gif",
+      "scenario": "C",
+      "pi_status": "지휘·워커 명시",
+      "roles_ko": "초기 Herdsman GIF는 리드 Pi가 비동기 워커에 코딩을 맡기는 그림으로 소개된다.",
+      "verification": {
+        "level": "미디어 파일 형식·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "리드는 대화를 유지하고 워커가 끝나면 한 줄 결과를 받게 해 줘.",
+      "observation_point_ko": "상주 리드에 완료 알림이 돌아오는지 본다."
+    },
+    {
+      "source_url": "https://github.com/alexhooi/herdr-orchestrate/raw/main/demo-pi.gif",
+      "media_url": "https://github.com/alexhooi/herdr-orchestrate/raw/main/demo-pi.gif",
+      "supporting_urls": [
+        "https://github.com/alexhooi/herdr-orchestrate"
+      ],
+      "duration_seconds": 50,
+      "title_or_container": "gif",
+      "scenario": "B",
+      "pi_status": "Pi 워커 명시",
+      "roles_ko": "alexhooi가 Sol 백엔드·Kimi UI의 Pi 레인과 교차 검토·브라우저 검증·병합을 26분 무인 실행의 편집본으로 공개했다.",
+      "verification": {
+        "level": "미디어 파일 형식·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "데이터 함수와 화면을 별도 레인에서 구현한 뒤 제3자가 브라우저로 검토하게 해 줘.",
+      "observation_point_ko": "두 구현 결과와 리뷰 의견이 모인 다음 병합되는지 본다."
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=WTmCkYMelIU",
+      "media_url": null,
+      "supporting_urls": [],
+      "duration_seconds": 944,
+      "title_or_container": "Herdr: Beginner To Advanced in 15 min (Basics, Multi-Agent, Remote Machines…) - YouTube",
+      "scenario": "B",
+      "pi_status": "미확인",
+      "roles_ko": "Opus 5.5 리드와 워커 넷, Codex 및 컴퓨터 사용 에이전트를 설명하는 강좌다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "구현자와 화면 검토자를 나눠 버튼 한 개의 동작을 검증해 줘.",
+      "observation_point_ko": "리더가 워커 결과와 검토 결과를 각각 받는지 본다."
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=b85ThZsJFrE",
+      "media_url": null,
+      "supporting_urls": [],
+      "duration_seconds": 459,
+      "title_or_container": "Kullandığım En İyi AI Orkestrasyon Aracı: Herdr Desktop - YouTube",
+      "scenario": "C",
+      "pi_status": "미확인",
+      "roles_ko": "터키어 Herdr Desktop 강좌에서 Claude에 Codex 인계를 요청한다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "Claude 역할에 미완료 항목을 정리시켜 Codex 역할에게 전달해 줘.",
+      "observation_point_ko": "다음 세션에서 원래 요청의 조건이 유지되는지 본다."
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=ZMehQM2sEjI",
+      "media_url": null,
+      "supporting_urls": [],
+      "duration_seconds": 697,
+      "title_or_container": "Herdr Gives You Full Control Over Multiple AI Agents - YouTube",
+      "scenario": "B",
+      "pi_status": "선택 지원",
+      "roles_ko": "Owain Lewis의 /ticket이 이슈별 탭·브랜치·worktree를 만들고 워커에 구현을 맡긴다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "예제 이슈 번호 하나에 독립 브랜치와 워커를 배정해 줘.",
+      "observation_point_ko": "구현 보고에 같은 이슈와 브랜치가 남는지 본다."
+    },
+    {
+      "source_url": "https://static.zenn.studio/user-upload/deployed-images/afa7ca8fe1de11639f7bc395.gif",
+      "media_url": "https://static.zenn.studio/user-upload/deployed-images/afa7ca8fe1de11639f7bc395.gif",
+      "supporting_urls": [
+        "https://zenn.dev/shunk031/articles/herdr-orchestrate-workers-skill"
+      ],
+      "duration_seconds": 60.33,
+      "title_or_container": "gif",
+      "scenario": "B",
+      "pi_status": "미명시",
+      "roles_ko": "Zenn의 첫 GIF는 다른 탭의 Codex 워커가 hello.txt를 만들고 탭을 정리하는 사례다.",
+      "verification": {
+        "level": "미디어 파일 형식·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "워커에게 hello.txt 생성을 요청하고 결과 확인 뒤 탭을 정리해 줘.",
+      "observation_point_ko": "실제 파일 확인이 탭 정리보다 먼저인지 본다."
+    },
+    {
+      "source_url": "https://static.zenn.studio/user-upload/deployed-images/b77fac3bd37ba16e42663130.gif",
+      "media_url": "https://static.zenn.studio/user-upload/deployed-images/b77fac3bd37ba16e42663130.gif",
+      "supporting_urls": [
+        "https://zenn.dev/shunk031/articles/herdr-orchestrate-workers-skill"
+      ],
+      "duration_seconds": 38,
+      "title_or_container": "gif",
+      "scenario": "C",
+      "pi_status": "미명시",
+      "roles_ko": "Zenn의 둘째 GIF는 좌우 칸에서 워커의 DONE이 부모 입력으로 돌아온 뒤 워커 칸을 닫는 사례다.",
+      "verification": {
+        "level": "미디어 파일 형식·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "오른쪽 워커가 DONE과 결과를 반환하면 왼쪽 부모가 종료를 기록하게 해 줘.",
+      "observation_point_ko": "부모 수신과 오른쪽 칸 종료 시점을 구별한다."
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=Rjgxo1vLVUE",
+      "media_url": null,
+      "supporting_urls": [],
+      "duration_seconds": 376,
+      "title_or_container": "Aprenda Herdr em 6 minutos - YouTube",
+      "scenario": "관람",
+      "pi_status": "미확인",
+      "roles_ko": "Daniel Bergholz가 CourseShelf worktree에서 Claude 두 세션을 병렬 실행한다. 상호 지시는 미확인이다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "두 세션의 worktree 표시를 찾아본다.",
+      "observation_point_ko": "동시 실행만으로 상호 리뷰를 단정할 수 있는지 본다."
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=MVFwvr1MPqo",
+      "media_url": null,
+      "supporting_urls": [],
+      "duration_seconds": 564,
+      "title_or_container": "Herdr: Run Parallel AI Agents with Tidewave - YouTube",
+      "scenario": "B",
+      "pi_status": "미확인",
+      "roles_ko": "Tidewave 시연에서는 worktree와 서버 포트를 분리하고 브라우저 문맥을 Phoenix 앱의 OpenCode에 넘긴다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "페이지 상태 설명을 워커에게 전달해 수정안 하나를 받아 줘.",
+      "observation_point_ko": "작업별 포트와 수정 대상 화면을 구분한다."
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=a5uUuBYrTOQ",
+      "media_url": null,
+      "supporting_urls": [],
+      "duration_seconds": 1186,
+      "title_or_container": "Herdr: Managing Agents Like A Power User - YouTube",
+      "scenario": "관람",
+      "pi_status": "언급만",
+      "roles_ko": "NeuralNine 오프닝에서 Pi·Codex·OM·Claude가 함께 언급된다. 구체적인 Pi 지휘 경로는 미확인이다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "14분 31초 부근에서 지시 발신자와 수신자를 찾아본다.",
+      "observation_point_ko": "하네스 이름과 실제 작업 배정의 증거를 구별한다."
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=HhzrW5IsF_k",
+      "media_url": null,
+      "supporting_urls": [],
+      "duration_seconds": 1143,
+      "title_or_container": "一个人如何同时管理 5 个 AI Coding Agent？实测 Herdr 团队利器 ｜ Herdr 使用详细教程 - YouTube",
+      "scenario": "관람",
+      "pi_status": "미확인",
+      "roles_ko": "다섯 에이전트를 관리하는 Herdr 중국어 강좌다. 제목·게시물만으로는 Pi 팀 여부가 불명확하다.",
+      "verification": {
+        "level": "영상 페이지의 제목·길이 확인",
+        "role_basis": "Grok 최종 답변이 인용한 설명·자막·캡션",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "역할이 보이는 세션 하나를 찾아 이름을 적는다.",
+      "observation_point_ko": "동시 세션 수와 실제 인계 횟수를 구별한다."
+    },
+    {
+      "source_url": "https://www.reddit.com/r/PiCodingAgent/comments/1x1jrjq/pi_herdsman_update_from_async_subagents_to/",
+      "media_url": "https://v.redd.it/q147ohpwmfuh1/CMAF_1080.mp4?source=fallback",
+      "duration_seconds": 61,
+      "crossposts": [
+        {
+          "source_url": "https://www.reddit.com/r/PiCodingAgent/comments/1x1jrjq/pi_herdsman_update_from_async_subagents_to/",
+          "media_url": "https://v.redd.it/q147ohpwmfuh1/CMAF_1080.mp4?source=fallback",
+          "duration_seconds": 61
+        },
+        {
+          "source_url": "https://www.reddit.com/r/herdr/comments/1x2dot6/pi_herdsman_update_coordinating_multiple_pi/",
+          "media_url": "https://v.redd.it/gvkhtn2hrmuh1/CMAF_1080.mp4?source=fallback",
+          "duration_seconds": 61
+        },
+        {
+          "source_url": "https://www.reddit.com/r/OpenSourceAI/comments/1x2drh0/pi_herdsman_update_opensource_multiagent_coding/",
+          "media_url": "https://v.redd.it/joor7hm7smuh1/CMAF_1080.mp4?source=fallback",
+          "duration_seconds": 61
+        }
+      ],
+      "scenario": "B",
+      "pi_status": "지휘·워커 명시",
+      "roles_ko": "게시자 설명에 따르면 Pi Manager가 노트 앱 기능 두 개를 Lead에게 분배하고, 각 Lead가 자체 worktree에서 구현 에이전트를 지휘한다.",
+      "verification": {
+        "level": "Arctic Shift의 Reddit 영상 메타데이터 3건 대조",
+        "role_basis": "게시자가 같은 작업을 설명하고 세 영상 길이가 같아 한 시연으로 묶음. 파일 동일성 미검증.",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "노트 검색과 즐겨찾기를 각각 한 Lead에 맡기고, 별개 worktree에서 구현자 결과를 회수해 줘.",
+      "observation_point_ko": "기능별 Lead와 구현자를 구분하고 두 변경 결과가 어느 worktree에 있는지 본다."
+    },
+    {
+      "source_url": "https://github.com/user-attachments/assets/a063b266-9079-4e3a-adcf-8ca78711bba1",
+      "media_url": "https://github.com/user-attachments/assets/a063b266-9079-4e3a-adcf-8ca78711bba1",
+      "supporting_urls": [
+        "https://github.com/electric-dragon-80000v/pi-cowboy"
+      ],
+      "duration_seconds": 12.612604,
+      "duration_source": "ffprobe",
+      "sha256": "1b52373a49d2388e1b39635a77f027ba6fbae5093012e80f3d53a294185bebb8",
+      "title_or_container": "Pi Cowboy · MP4",
+      "scenario": "B",
+      "pi_status": "워커 명시",
+      "roles_ko": "Claude·Codex·Pi가 각 worktree에서 빈 Markdown 파일을 만드는 혼합 워커 시연이다.",
+      "verification": {
+        "level": "MP4 길이와 SHA-256 직접 확인",
+        "role_basis": "RIVER-DEMO.md의 표본 관찰 기록",
+        "secondhand_observations_ko": "약 7초에 Codex가 hello-from-codex.md 커밋을 보고하고 약 11초에 Pi가 hello-from-pi.md의 크기 0바이트와 커밋을 보고한다.",
+        "sampled_seconds": []
+      },
+      "replay_input_ko": "워커별 worktree에서 hello-from-<워커>.md를 빈 파일로 만들고 커밋한 뒤 보고해 줘.",
+      "observation_point_ko": "각 worktree에서 git log -1 --name-only로 파일명을, wc -c로 크기를 확인한다."
+    }
+  ]
+}

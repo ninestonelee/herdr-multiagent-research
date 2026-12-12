@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 52　세 AI를 한 터미널에 모아 여는 6분 소개
+end title
+start
+:Codex\n터미널에서 실행; <<#EAF1FC>>
+:Claude Code\n같은 환경에서 실행; <<#EAF1FC>>
+:Pi\n두 도구와 함께 실행; <<#EAF1FC>>
+:공개 시연\n동시 구동·상호 위임 미확인; <<#CEF1E4>>
+stop
+caption D58 · 시연 · 운영
+@enduml

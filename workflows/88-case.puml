@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 88　MediocreOchre · Namedrop 이름표와  멘션 협업
+end title
+start
+:사용자\n도구와 셸 칸에 이름 부여; <<#EAF1FC>>
+:에이전트\n역할·가용 상태로 상대 선택; <<#EAF1FC>>
+:Namedrop\n멘션으로 작업 전달; <<#EAF1FC>>
+:공개 코드\n역할 설정·전달 절차 확인; <<#CEF1E4>>
+stop
+caption D99 · 도구 · 개발 / 운영
+@enduml

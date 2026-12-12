@@ -1,0 +1,14 @@
+@startuml
+!include theme.iuml
+title
+사례 81　 Heeseon · 음성 지시로 Grok Bot이 Claude
+Code 제어
+end title
+start
+:Grok Bot\n메인 Mac에서 음성 지시 수신; <<#EAF1FC>>
+:Herdr\n명령으로 세션·탭 나누기; <<#EAF1FC>>
+:Grok Bot\nClaude Code에 작업 지시; <<#EAF1FC>>
+:공개 기록\n음성 작업 분배 환경 공개; <<#CEF1E4>>
+stop
+caption D90 · 실행 · 운영
+@enduml

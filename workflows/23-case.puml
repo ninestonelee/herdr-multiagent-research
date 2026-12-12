@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 23　대화하는 캡틴과 일하는 워커 계약
+end title
+start
+:캡틴\n사용자와 대화하며 작업 조율; <<#EAF1FC>>
+:Herdr 워커\n별도 세션에서 작업 수행; <<#EAF1FC>>
+:저장소\n캡틴·워커 운영 지침 공개; <<#CEF1E4>>
+stop
+caption D12 · 도구 · 운영 / 문서화
+@enduml

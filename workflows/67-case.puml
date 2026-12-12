@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 67　 antonioc_cl · Herdr 스킬로 checkout 맡기기
+end title
+start
+:사용자\nHerdr 스킬 설치; <<#EAF1FC>>
+:사용자\n코드 작업본 전환 관리 위임; <<#EAF1FC>>
+:공개 답변\n명명 규칙·결과 미기재; <<#CEF1E4>>
+stop
+caption D75 · 실행 · 개발
+@enduml

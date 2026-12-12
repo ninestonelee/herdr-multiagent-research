@@ -1,0 +1,14 @@
+@startuml
+!include theme.iuml
+title
+사례 94　muslihudindev · Pi 진입점과 Codex·Claude
+역할 분담
+end title
+start
+:Pi\n사용자 입력과 결과 전달; <<#EAF1FC>>
+:Codex\n계획 수립·작업 관리; <<#EAF1FC>>
+:별도 Claude Code\n구현과 독립 검증을 분담; <<#EAF1FC>>
+:공개 코드\n역할 배치·Pi 진입점 확인; <<#CEF1E4>>
+stop
+caption D114 · 구현 확인 · 개발 / 품질 검증
+@enduml

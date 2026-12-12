@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 35　홈 Claude가 티켓 만들고 휴대폰으로 제어
+end title
+start
+:홈 Claude\n프로젝트 문맥으로 명세·티켓 작성; <<#EAF1FC>>
+:로컬·클라우드 워커\n분리 폴더와 작업 갈래 배정받음; <<#EAF1FC>>
+:사용자\n휴대폰에서 홈 세션 제어; <<#CEF1E4>>
+stop
+caption D38 · 실행 · 개발 / 원격 협업 / 문서화
+@enduml

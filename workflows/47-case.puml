@@ -1,0 +1,17 @@
+@startuml
+!include theme.iuml
+title
+사례 47　작업 보드·브랜치 구현·별도 리뷰 병합
+end title
+start
+:코디네이터\n작업 보드 구성; <<#EAF1FC>>
+:Claude·Codex·Pi\n브랜치별 구현; <<#EAF1FC>>
+:별도 검수 담당\n리뷰 후 반려 또는 병합; <<#EAF1FC>>
+:공개 릴리스\n두 플러그인 릴리스 기록; <<#CEF1E4>>
+note right
+교육용 확인 단계
+기준이 어긋난 지점을 찾아 다시 확인합니다.
+end note
+stop
+caption D53 · 도구 · 개발 / 운영 / 품질 검증
+@enduml

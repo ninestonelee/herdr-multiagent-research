@@ -1,0 +1,102 @@
+{
+  "verified_at_utc": "2026-12-08T14:28:34.526954+00:00",
+  "run": "pi-river-j2fy028y",
+  "lead": {
+    "pane": "w1F:pQ",
+    "tab": "w1F:tK"
+  },
+  "space": 3,
+  "week_since": "2026-12-01",
+  "sources": [
+    {
+      "role": "github-hot",
+      "pane": {
+        "pane": "w1F:pS",
+        "tab": "w1F:tN"
+      },
+      "browser_tab": "p1",
+      "requested": 10,
+      "observed": 15,
+      "observed_urls": [
+        "https://github.com/VoltAgent/awesome-design-md",
+        "https://github.com/anthropics/formal-math",
+        "https://github.com/p-e-w/heretic",
+        "https://github.com/jesdga95/basalt",
+        "https://github.com/stablyai/orca",
+        "https://github.com/andrewyng/openworker",
+        "https://github.com/magnitudedev/magnitude",
+        "https://github.com/bitcoin/bitcoin",
+        "https://github.com/jundot/omlx",
+        "https://github.com/mvanhorn/last30days-skill",
+        "https://github.com/kunkundi/crossdesk",
+        "https://github.com/zhouxiaoka/autoclip",
+        "https://github.com/cursor/plugins",
+        "https://github.com/cathrynlavery/diagram-design",
+        "https://github.com/Infisical/infisical"
+      ],
+      "requested_url": "https://github.com/trending?since=weekly",
+      "landed_url": "https://github.com/trending?since=weekly",
+      "title": "Trending repositories on GitHub this week · GitHub",
+      "login_redirect": false
+    },
+    {
+      "role": "x-hot",
+      "pane": {
+        "pane": "w1F:pR",
+        "tab": "w1F:tM"
+      },
+      "browser_tab": "p2",
+      "requested": 10,
+      "observed": 0,
+      "observed_urls": [],
+      "requested_url": "https://x.com/search?q=%28%22AI+agent%22+OR+%22developer+tools%22%29+since%3A2026-12-01&src=typed_query&f=live",
+      "landed_url": "https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dlive%26q%3D%2528%2522AI%2Bagent%2522%2BOR%2B%2522developer%2Btools%2522%2529%2Bsince%253A2026-12-01&mode=login",
+      "title": "X - 모든 것이 가능한 하나의 앱 / X",
+      "login_redirect": true
+    }
+  ],
+  "validated_report": {
+    "github": [
+      "https://github.com/VoltAgent/awesome-design-md",
+      "https://github.com/jesdga95/basalt",
+      "https://github.com/stablyai/orca",
+      "https://github.com/magnitudedev/magnitude",
+      "https://github.com/jundot/omlx",
+      "https://github.com/mvanhorn/last30days-skill",
+      "https://github.com/cursor/plugins",
+      "https://github.com/cathrynlavery/diagram-design",
+      "https://github.com/zhouxiaoka/autoclip",
+      "https://github.com/andrewyng/openworker"
+    ],
+    "x": [],
+    "trends": [
+      {
+        "finding": "로컬·온디바이스 LLM 추론 엔진 급부상: Apple Silicon 및 일반 PC(RAM/SSD 오프로딩)와 NVIDIA Blackwell을 겨냥한 로컬 추론 스택이 이번 주 GitHub 트렌딩에 집중적으로 등장",
+        "urls": [
+          "https://github.com/jesdga95/basalt",
+          "https://github.com/magnitudedev/magnitude",
+          "https://github.com/jundot/omlx"
+        ]
+      },
+      {
+        "finding": "코딩 에이전트 생태계 확장: Cursor 플러그인 사양, 디자인 시스템 기반 DESIGN.md 컨벤션, 멀티 에이전트(Claude Code/Codex/Cursor 등) 다이어그램·오케스트레이션 도구가 동시에 부상",
+        "urls": [
+          "https://github.com/cursor/plugins",
+          "https://github.com/VoltAgent/awesome-design-md",
+          "https://github.com/cathrynlavery/diagram-design",
+          "https://github.com/stablyai/orca"
+        ]
+      },
+      {
+        "finding": "에이전틱 리서치·콘텐츠 자동화: Reddit·X·YouTube·HN 등 15+ 소스를 횡단 검색하는 에이전트 스킬, OpusClip 대체 오픈소스 영상 클리핑, 범용 오픈 워커 프레임워크 등 '에이전트가 결과물을 만들어내는' 워크플로우가 주목",
+        "urls": [
+          "https://github.com/mvanhorn/last30days-skill",
+          "https://github.com/zhouxiaoka/autoclip",
+          "https://github.com/andrewyng/openworker"
+        ]
+      }
+    ],
+    "limitations": "GitHub Trending(weekly) 워커는 15개 저장소를 정상 반환하여 그중 10개를 최종 선정했습니다(기존 선정에서 anthropics/formal-math, p-e-w/heretic을 제외하고 zhouxiaoka/autoclip, andrewyng/openworker를 포함하도록 교체하여, 모든 트렌드 근거 URL이 선정 10개 내부에 있도록 재구성). 반면 X 워커는 https://x.com/search?q=(%22AI+agent%22+OR+%22developer+tools%22)+since%3A2026-12-01&f=live 요청이 로그인 온보딩 페이지(https://x.com/i/jf/onboarding/web)로 리다이렉트되어 반환된 게시물 URL이 0개입니다. 접근 조건: X 실시간 검색은 비로그인 상태에서 차단되며, 워커 세션에 인증 쿠키가 없어 게시물 수집이 불가했습니다. 따라서 'x' 배열은 비어 있고, 세 가지 트렌드는 GitHub 증거만으로 도출되었습니다."
+  },
+  "review_corrections": 1
+}

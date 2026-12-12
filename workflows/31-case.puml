@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 31　Windows에서 역할별 권한 프리셋 쓰기
+end title
+start
+:부모 세션\nWindows에서 옆에 워커 표시; <<#EAF1FC>>
+:설정 담당\n탐색·스펙 점검·리뷰 권한 설정; <<#EAF1FC>>
+:공개 구성\n맞춤판과 워커 프리셋 공개; <<#CEF1E4>>
+stop
+caption D33 · 도구 · 개발 / 운영 / 품질 검증
+@enduml

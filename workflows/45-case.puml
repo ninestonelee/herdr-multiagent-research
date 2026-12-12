@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 45　두 기기 통신 비교 후 Rex 거쳐 Herdr 복귀
+end title
+start
+:운영자\n두 머신의 세션 통신 비교; <<#EAF1FC>>
+:운영자\nRex 시험 뒤 Herdr 복귀; <<#EAF1FC>>
+:비교 기록\n조율자·작업자 운영 경험; <<#CEF1E4>>
+stop
+caption D51 · 통신 · 운영 / 원격 협업
+@enduml

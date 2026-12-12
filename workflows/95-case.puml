@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 95　AndrewJacop · pi-herdr로 타 도구 워커 명시 호출
+end title
+start
+:부모 Pi\nPi 또는 다른 워커 지정; <<#EAF1FC>>
+:확장\n지정한 워커 기동·결과 회수; <<#EAF1FC>>
+:문서 예시\nClaude에 변경 사항 검토 위임; <<#CEF1E4>>
+stop
+caption D115 · 구현 확인 · 개발 / 품질 검증
+@enduml

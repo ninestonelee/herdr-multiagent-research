@@ -1,0 +1,35 @@
+@startuml
+!include theme.iuml
+' 조사 원장 번호 D17
+title <b>사례 17　위 칸에서 만들고 아래 칸에서 검토한다</b>\n<size:17><color:#465E78>Maeta　·　같은 작업 갈래에서 검토 최대 5회</color></size>
+
+start
+group 01　작성자 사용기　|　개인 작업 {
+  :위 칸 Claude가 변경 내용을 만들고\n아래 칸 Codex에 검토를 맡긴다; <<#EAF1FC>>
+  repeat
+    :아래 칸 Codex가 같은 작업 갈래에서\n변경 내용의 문제점을 찾는다; <<#EAF1FC>>
+    backward:Codex가 수정점을 위 칸으로 보낸다\nClaude가 고쳐 재검토를 요청한다; <<#EAF1FC>>
+  repeat while (수정이 남고 검토가 5회 미만인가?) is (예) not (종료)
+  :Codex가 위 칸에\n검토 종료를 알린다; <<#EAF1FC>>
+  note right
+    [[https://zenn.dev/pe_be_o/articles/maeta-187-articles_2008b3e6c0fc7d Zenn 사용기 · D17]]
+    공개 화면과 지시문 기준
+    실제 검토 횟수·성과는 미측정
+  end note
+}
+
+group 02　작성자 사용기　|　업무 배정과 환경 예외 {
+  :회사에서는 요구사항 저장소를 출발점으로\n앱·AWS 담당 AI에 구현과 검토를 맡긴다; <<#EAF1FC>>
+  :Warp에서 Herdr 기능이 멈춰\n작성자가 cmux로 바꿨다; <<#FFE9BD>>
+}
+
+group 03　연습안　|　작은 변경 하나로 검토 왕복 확인 {
+  :두 AI에 같은 작업 갈래를 지정하고\n수정 요청과 재검토 응답을 모은다; <<#EAF1FC>>
+  if (검토가 끝났을 때 남은 수정점이 있나?) then (있음)
+    :미해결 목록을 남겨\n사람에게 넘긴다; <<#FFE9BD>>
+  else (없음)
+    :마지막 변경 내용과\n검토 기록을 함께 남긴다; <<#CEF1E4>>
+  endif
+}
+stop
+@enduml

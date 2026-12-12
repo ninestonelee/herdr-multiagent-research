@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 40　스킬 하나로 Herdr와 Pi 조율하기
+end title
+start
+:사용자\nHerdr와 Pi 사용; <<#EAF1FC>>
+:스킬\n두 도구 사이 조율; <<#EAF1FC>>
+:공개 기록\n작업 종류·결과 미기재; <<#CEF1E4>>
+stop
+caption D45 · 실행 · 운영
+@enduml

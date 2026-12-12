@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 69　 cortesja · Neon에서 Pi·DeepSeek 워커 띄우기
+end title
+start
+:사용자\nNeon에 AI 기동 요청; <<#EAF1FC>>
+:Neon\nPi·DeepSeek를 띄움; <<#EAF1FC>>
+:사용자\nClaude Code에도 적용; <<#CEF1E4>>
+stop
+caption D77 · 실행 · 운영
+@enduml

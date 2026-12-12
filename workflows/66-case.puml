@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 66　 PreslavMihaylov · Herdr와 openchatter
+역할 분리
+end title
+start
+:Herdr\n에이전트 시작·수명 관리; <<#EAF1FC>>
+:openchatter\n메시지 전달; <<#EAF1FC>>
+:개별 지시문\n브랜치·작업 폴더 담당; <<#CEF1E4>>
+stop
+caption D74 · 도구 · 개발 / 운영
+@enduml

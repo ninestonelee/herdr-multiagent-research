@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 89　Parking_Aware · Throne 계층형 4역할 협업 구조
+end title
+start
+:Regent·Stager\n장애·소통 관리와 계획 등록; <<#EAF1FC>>
+:Alpha\n과제를 실행 항목으로 분해; <<#EAF1FC>>
+:Shadow\n항목별로 실행; <<#EAF1FC>>
+:작성자\n작업 간섭 뒤 계층 도입 기록; <<#CEF1E4>>
+stop
+caption D107 · 실행 · 개발 / 운영
+@enduml

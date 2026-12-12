@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 46　여러 모델 CLI가 서로 호출하게 운영
+end title
+start
+:운영자\n여러 모델의 CLI 사용; <<#EAF1FC>>
+:모델 CLI\n다른 모델 CLI 호출; <<#EAF1FC>>
+:공개 사용기\n상호 호출 방식 소개; <<#CEF1E4>>
+stop
+caption D52 · 통신 · 운영
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 97　tobi · /team으로 기존 워커까지 한 팀에 편입
+end title
+start
+:현재 Pi\n/team으로 지휘 시작; <<#EAF1FC>>
+:지휘자\n인접 칸에 Pi 워커 기동; <<#EAF1FC>>
+:지휘자\n이미 실행 중인 워커 편입; <<#EAF1FC>>
+:공개 코드\n팀 생성·분리·인계 확인; <<#CEF1E4>>
+stop
+caption D117 · 구현 확인 · 개발 / 운영
+@enduml

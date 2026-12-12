@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 90　YunosukeYoshino · pi-herdr 구현·검토 프로필
+분리
+end title
+start
+:부모 Pi\n옆 칸에 자식 Pi 기동; <<#EAF1FC>>
+:부모 Pi\n과제에 구현·검토 역할 명시; <<#EAF1FC>>
+:공개 코드\n기동·상태·추가 지시 확인; <<#CEF1E4>>
+stop
+caption D108 · 구현 확인 · 개발 / 품질 검증
+@enduml

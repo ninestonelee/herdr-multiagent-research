@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 83　 asbubam · Hunk 작업방과 서버 로그 칸 읽어 수정
+end title
+start
+:Herdr·Hunk\n분리된 작업 폴더 관리; <<#EAF1FC>>
+:담당 AI\n서버 로그 칸 확인; <<#EAF1FC>>
+:담당 AI\n로그 근거로 수정; <<#EAF1FC>>
+:공개 기록\n변경 커밋 미공개; <<#CEF1E4>>
+stop
+caption D93 · 실행 · 개발 / 운영
+@enduml

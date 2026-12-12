@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 51　가상 머신 만들어 SSH로 Herdr에 붙이기
+end title
+start
+:시연자\n가상 머신 만들기; <<#EAF1FC>>
+:시연자\nSSH 접속 설정; <<#EAF1FC>>
+:Herdr\n원격 머신 등록 절차 시연; <<#CEF1E4>>
+stop
+caption D57 · 시연 · 인프라 / 원격 협업
+@enduml

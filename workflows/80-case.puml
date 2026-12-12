@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 80　 leesy4231 · Herdr에서 Claude와 Codex 함께
+쓰기
+end title
+start
+:사용자\nHerdr 작업 환경 사용; <<#EAF1FC>>
+:Claude·Codex\nHerdr에서 함께 사용; <<#EAF1FC>>
+:공개 기록\n도구 조합 공개; <<#CEF1E4>>
+stop
+caption D89 · 병렬 · 운영
+@enduml

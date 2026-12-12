@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 22　새 작업방에 숨긴 설정 파일 자동 복사
+end title
+start
+:작업자\n분리 작업 폴더 생성; <<#EAF1FC>>
+:플러그인\n선택한 Git 제외 파일 복사; <<#EAF1FC>>
+:작업 폴더\n선택한 파일로 초기화; <<#CEF1E4>>
+stop
+caption D11 · 도구 · 개발
+@enduml

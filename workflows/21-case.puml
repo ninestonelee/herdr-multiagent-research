@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 21　화면 아래 상태바에서 여러 프로젝트 보기
+end title
+start
+:사용자\n프로젝트별 과제 배정; <<#EAF1FC>>
+:에이전트\n서로 다른 과제를 동시 실행; <<#EAF1FC>>
+:사용자\n화면 하단에서 상태 확인; <<#CEF1E4>>
+stop
+caption D09 · 병렬 · 운영
+@enduml

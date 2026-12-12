@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 85　 _orangepillkr · Claude Code를
+Herdr·Ovis와 유지
+end title
+start
+:작성자\nHerdr·Ovis 조합 선택; <<#EAF1FC>>
+:Claude Code\n선택한 환경에서 실행; <<#EAF1FC>>
+:공개 기록\n환경 선택만 확인; <<#CEF1E4>>
+stop
+caption D95 · 병렬 · 개발
+@enduml

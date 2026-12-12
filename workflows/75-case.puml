@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 75　 kazuph · Neon 지휘자와 GPT-6.2-Sol 호출
+end title
+start
+:사용자\nHerdr 또는 ikesu 선택; <<#EAF1FC>>
+:Neon\n조율하며 GPT-6.2-Sol 호출; <<#EAF1FC>>
+:공개 기록\n작업별 완료 환경 미기재; <<#CEF1E4>>
+stop
+caption D84 · 실행 · 운영
+@enduml

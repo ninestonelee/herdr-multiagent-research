@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 72　 RiverAi7z · 세 모델 초안·교차 리뷰·메인 종합
+end title
+start
+:Grok·Opus·Codex\n세 AI가 각자 대안 작성; <<#EAF1FC>>
+:세 AI\n서로의 안을 한 차례 검토; <<#EAF1FC>>
+:메인 AI\n대안과 검토를 종합; <<#EAF1FC>>
+:시연\n종합안 작성 절차 공개; <<#CEF1E4>>
+stop
+caption D81 · 실행 · 품질 검증
+@enduml

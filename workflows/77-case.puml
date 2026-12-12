@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 77　 seri_k · Linux는 Herdr, Mac은 cmux 병행
+운영
+end title
+start
+:Linux 환경\nHerdr 사용; <<#EAF1FC>>
+:Mac 환경\ncmux 사용; <<#EAF1FC>>
+:작성자\n별도 검증 세션은 희망 기능; <<#CEF1E4>>
+stop
+caption D86 · 병렬 · 운영
+@enduml

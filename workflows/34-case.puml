@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 34　네 도구 분업과 모델 간 교차 리뷰
+end title
+start
+:Claude·Antigravity\n설계·분산 시스템 담당; <<#EAF1FC>>
+:Codex·Hermes\n기술 총괄·로컬 지식 관리; <<#EAF1FC>>
+:검토 모델\n모델 간 교차 리뷰; <<#EAF1FC>>
+:작성자\n282개 테스트 6초 미만 통과 보고; <<#CEF1E4>>
+stop
+caption D36 · 실행 · 개발 / 품질 검증
+@enduml

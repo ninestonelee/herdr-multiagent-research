@@ -1,0 +1,14 @@
+@startuml
+!include theme.iuml
+title
+사례 79　 iannuttall · Amp에서 상시 Mac mini Codex
+호출
+end title
+start
+:Amp\n상시 Mac mini에 일 전달; <<#EAF1FC>>
+:Mac mini\n전용 Herdr 칸에 작업 배정; <<#EAF1FC>>
+:Codex\n전용 칸에서 컴퓨터 조작; <<#EAF1FC>>
+:작성자\nOAuth·DNS 작업 경험 공개; <<#CEF1E4>>
+stop
+caption D88 · 실행 · 원격 협업 / 인프라 / 운영
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 68　 WhinerVikram · 스킬로 임시 작업방 위임
+end title
+start
+:사용자\nHerdr 스킬 제공; <<#EAF1FC>>
+:사용자\n작업 폴더 처리 위임; <<#EAF1FC>>
+:공개 설명\n구체 작업 결과 미기재; <<#CEF1E4>>
+stop
+caption D76 · 실행 · 개발
+@enduml

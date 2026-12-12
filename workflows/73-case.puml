@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 73　 miyagawa · 상주 참모가 워커 6~8개 추적
+end title
+start
+:상주 참모\n회의 지시·이전 기록 확인; <<#EAF1FC>>
+:상주 참모\n작업별 인계 지시 작성; <<#EAF1FC>>
+:상주 참모\n2~3개 과제의 AI 6~8개 추적; <<#EAF1FC>>
+:상태 앱\n상태판·진행 이력 표시; <<#CEF1E4>>
+stop
+caption D82 · 실행 · 운영 / 문서화
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+!include theme.iuml
+title
+사례 93　Crush53 · 실패 기록까지 공개한 다중 하네스 관리
+end title
+start
+:부모 Pi\n자식 탭 시작·취소 관리; <<#EAF1FC>>
+:실기 기록\n초기 기동 실패를 기록; <<#EAF1FC>>
+:부모 Pi\nClaude 회신 뒤 추가 지시; <<#EAF1FC>>
+:실기 기록\n동일 세션 후속 회신 수신; <<#CEF1E4>>
+note right
+교육용 확인 단계
+기준이 어긋난 지점을 찾아 다시 확인합니다.
+end note
+stop
+caption D113 · 작성자 실기 기록 · 개발 / 운영
+@enduml

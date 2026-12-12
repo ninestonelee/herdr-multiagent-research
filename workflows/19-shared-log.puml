@@ -1,0 +1,30 @@
+@startuml
+!include theme.iuml
+title 사례 19　네 AI가 한 작업 기록을 본다\n<size:17><color:#456680>herdr-md  ·  D25 공유 지침과 담당 파일</color></size>
+
+start
+group 01　작성자 설명과 공개 구현 {
+  :<b>Herdr에서 공통 지침 저장</b>\n원본은 herdr.md; <<#EAF1FC>>
+  :<b>Python으로 네 도구에 지침 연결</b>\nClaude Code는 원본 참조, 나머지 세 도구는 지침 복사; <<#EAF1FC>>
+  :<b>담당 파일과 진행 상황 기록</b>\n시작(start) → 메모(note) → 완료(done); <<#EAF1FC>>
+  if (열어 둔 뒤 원본이 바뀌었나?) then (예)
+    :<b>오래된 내용으로 저장하지 않음</b>\n최신 기록 보존; <<#FFE9BD>>
+  else (아니요)
+    :<b>저장한 기록을 Herdr에 표시</b>\n누가 어느 파일을 맡았는지 확인; <<#CEF1E4>>
+  endif
+}
+note right #EAF1FC
+  [[https://github.com/Emrelushig/herdr-md 공개 코드]] · [[https://www.reddit.com/r/herdr/comments/1y91tkm/herdrmd_one_shared_context_file_for_claude_code/ 작성자 설명]]
+  중복 작업 감소량은 미측정
+end note
+
+group 02　연습안 · 같은 파일 요청해 보기 {
+  :<b>두 AI에 같은 연습 파일 요청</b>\n두 번째 AI가 시작 전에 담당 기록 확인; <<#EAF1FC>>
+  if (이미 담당자가 있나?) then (예)
+    :<b>파일 수정을 보류</b>\n담당자에게 검토로 도울지 확인; <<#FFE9BD>>
+  else (아니요)
+    :<b>담당 파일과 완료를 기록</b>\nHerdr에서 두 기록을 대조; <<#CEF1E4>>
+  endif
+}
+stop
+@enduml

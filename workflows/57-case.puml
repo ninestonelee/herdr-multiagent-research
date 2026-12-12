@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 57　밖의 노트북에서 집 Herdr에 SSH 접속
+end title
+start
+:외부 Mac\nSSH로 집 Mac에 연결; <<#EAF1FC>>
+:집 Mac\nHerdr 개발 환경 사용; <<#EAF1FC>>
+:외부 Mac\n외부 기기 USB 사용 시연; <<#CEF1E4>>
+stop
+caption D64 · 원격 · 원격 협업 / 개발
+@enduml

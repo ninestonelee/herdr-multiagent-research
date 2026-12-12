@@ -1,0 +1,16 @@
+@startuml
+!include theme.iuml
+title
+사례 64　 felipeval · Neovim 리뷰 전달과 10개 병렬 지연
+end title
+start
+:검토자\nNeovim에서 리뷰 작성; <<#EAF1FC>>
+:리뷰 플러그인\nHerdr 에이전트에 전달; <<#EAF1FC>>
+:작성자\n10개 동시 실행 지연 보고; <<#CEF1E4>>
+note right
+교육용 확인 단계
+기준이 어긋난 지점을 찾아 다시 확인합니다.
+end note
+stop
+caption D72 · 도구 · 개발 / 품질 검증
+@enduml

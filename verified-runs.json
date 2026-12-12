@@ -1,0 +1,317 @@
+[
+  {
+    "scenario": "A",
+    "mode": "herdr",
+    "source": "live",
+    "run": "pi-demo-A-86t8jo9i",
+    "summary": "RiverAi7z는 Pi Subagents 플러그인 없이 Herdr의 독립 백그라운드 탭에서 각 에이전트를 병렬로 실행하는 방식을 설명하며, 별도 프로젝트인 Pi Herdsman README는 AI 코딩 어시스턴트가 대화를 상호작용 상태로 유지하면서 백그라운드 에이전트에게 작업을 위임하도록 한다고 소개하되 RiverAi7z가 이를 사용한다는 점은 확인되지 않는다.",
+    "workers": [
+      {
+        "run": "pi-demo-A-86t8jo9i",
+        "role": "github",
+        "start": 1796739893.1230469,
+        "end": 1796739897.978059,
+        "output": {
+          "url": "https://github.com/boadij/pi-herdsman",
+          "quote": "Pi Herdsman lets your AI coding assistant delegate work to background Agents while your conversation stays interactive, or coordinate larger",
+          "finding": "위임을 가장 잘 설명하는 발췌로, Pi Herdsman이 백그라운드 에이전트에게 작업을 위임하면서 사용자 대화는 계속 상호작용 상태로 유지한다는 핵심 메커니즘을 직접 서술한다."
+        }
+      },
+      {
+        "run": "pi-demo-A-86t8jo9i",
+        "role": "x",
+        "start": 1796739893.02195,
+        "end": 1796739896.176231,
+        "output": {
+          "url": "https://x.com/RiverAi7z/status/2095423739253112901",
+          "quote": "也能让 Pi 并行调度多个 Agent 我的做法是用 Herdr：每个 Agent 都运行在独立的后台 Tab 中",
+          "finding": "Pi가 여러 에이전트를 독립 백그라운드 탭에서 병렬로 위임·실행하는 방식을 설명합니다."
+        }
+      }
+    ],
+    "herdr": {
+      "lead": {
+        "tab": "w1F:tD",
+        "pane": "w1F:pH"
+      },
+      "github": {
+        "tab": "w1F:tE",
+        "pane": "w1F:pJ"
+      },
+      "x": {
+        "tab": "w1F:tF",
+        "pane": "w1F:pK"
+      }
+    },
+    "overlap_seconds": 3.053
+  },
+  {
+    "scenario": "B",
+    "mode": "herdr",
+    "source": "fixture",
+    "run": "pi-demo-B-77t_it62",
+    "summary": "빌더가 중복을 제거하고 오름차순 정렬하는 SQL을 제시했고, 리뷰어는 네 건의 테스트 모두 통과로 PASS 판정을 내렸습니다.",
+    "workers": [
+      {
+        "run": "pi-demo-B-77t_it62",
+        "role": "builder",
+        "start": 1796739919.351437,
+        "end": 1796739922.1492019,
+        "output": {
+          "sql": "SELECT DISTINCT value FROM items ORDER BY value ASC;",
+          "inputs": [
+            [
+              4,
+              1,
+              4,
+              3
+            ],
+            [],
+            [
+              -2,
+              0,
+              -2,
+              4
+            ],
+            [
+              11,
+              2,
+              11
+            ]
+          ],
+          "outputs": [
+            [
+              1,
+              3,
+              4
+            ],
+            [],
+            [
+              -2,
+              0,
+              4
+            ],
+            [
+              2,
+              11
+            ]
+          ]
+        }
+      },
+      {
+        "run": "pi-demo-B-77t_it62",
+        "role": "reviewer",
+        "start": 1796739924.740642,
+        "end": 1796739926.866488,
+        "output": {
+          "verdict": "PASS",
+          "tests": 4,
+          "reason": "All outputs are sorted ascending with duplicates removed."
+        }
+      }
+    ],
+    "herdr": {
+      "lead": {
+        "tab": "w1F:tG",
+        "pane": "w1F:pM"
+      },
+      "builder": {
+        "tab": "w1F:tH",
+        "pane": "w1F:pN"
+      },
+      "reviewer": {
+        "tab": "w1F:tJ",
+        "pane": "w1F:pP"
+      }
+    }
+  },
+  {
+    "scenario": "C",
+    "mode": "herdr",
+    "source": "fixture",
+    "run": "pi-demo-C-i85l18z_",
+    "summary": "첫 번째 작업자는 repo와 post를 완료하고 thread와 release를 남겨둔 체크포인트를 넘겼으며, 후속 작업자가 동일한 체크포인트에서 thread와 release를 이어받아 처리했습니다.",
+    "workers": [
+      {
+        "run": "pi-demo-C-i85l18z_",
+        "role": "first",
+        "start": 1796739868.7289312,
+        "end": 1796739870.419169,
+        "output": {
+          "done": [
+            "repo",
+            "post"
+          ],
+          "remaining": [
+            "thread",
+            "release"
+          ],
+          "checkpoint_sha256": "b7f45bf80adf87b6a7380840ad4e0090ba2ac864abcca3f1ef50b88db51b12e0"
+        }
+      },
+      {
+        "run": "pi-demo-C-i85l18z_",
+        "role": "successor",
+        "start": 1796739872.4494772,
+        "end": 1796739878.025152,
+        "output": {
+          "processed": [
+            "thread",
+            "release"
+          ],
+          "checkpoint_sha256": "b7f45bf80adf87b6a7380840ad4e0090ba2ac864abcca3f1ef50b88db51b12e0"
+        }
+      }
+    ],
+    "herdr": {
+      "lead": {
+        "tab": "w1F:t9",
+        "pane": "w1F:pD"
+      },
+      "first": {
+        "tab": "w1F:tA",
+        "pane": "w1F:pE"
+      },
+      "successor": {
+        "tab": "w1F:tC",
+        "pane": "w1F:pG"
+      }
+    }
+  },
+  {
+    "scenario": "A",
+    "mode": "replay",
+    "source": "fixture",
+    "run": "pi-demo-A-a6skdo4r",
+    "summary": "두 소스의 URL과 원문 인용을 보존했다.",
+    "workers": [
+      {
+        "run": "pi-demo-A-a6skdo4r",
+        "role": "github",
+        "start": 1796739891.8599339,
+        "end": 1796739891.872144,
+        "output": {
+          "url": "https://github.com/boadij/pi-herdsman",
+          "quote": "Pi Herdsman lets your AI coding assistant delegate work to background Agents while your conversation stays interactive.",
+          "finding": "Pi Herdsman README · 2026-12-08 · 줄바꿈 정규화"
+        }
+      },
+      {
+        "run": "pi-demo-A-a6skdo4r",
+        "role": "x",
+        "start": 1796739891.860024,
+        "end": 1796739891.8720372,
+        "output": {
+          "url": "https://x.com/RiverAi7z/status/2095423739253112901",
+          "quote": "每个 Agent 都运行在独立的后台 Tab 中",
+          "finding": "RiverAi7z · 공개 게시물 발췌 · 2026-12-08"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "B",
+    "mode": "replay",
+    "source": "fixture",
+    "run": "pi-demo-B-k10qxbnw",
+    "summary": "구현 SQL의 네 테스트와 독립 리뷰를 완료했다.",
+    "workers": [
+      {
+        "run": "pi-demo-B-k10qxbnw",
+        "role": "builder",
+        "start": 1796739905.474091,
+        "end": 1796739905.47454,
+        "output": {
+          "sql": "SELECT DISTINCT value FROM items ORDER BY value",
+          "inputs": [
+            [
+              4,
+              1,
+              4,
+              3
+            ],
+            [],
+            [
+              -2,
+              0,
+              -2,
+              4
+            ],
+            [
+              11,
+              2,
+              11
+            ]
+          ],
+          "outputs": [
+            [
+              1,
+              3,
+              4
+            ],
+            [],
+            [
+              -2,
+              0,
+              4
+            ],
+            [
+              2,
+              11
+            ]
+          ]
+        }
+      },
+      {
+        "run": "pi-demo-B-k10qxbnw",
+        "role": "reviewer",
+        "start": 1796739905.474835,
+        "end": 1796739905.474883,
+        "output": {
+          "verdict": "PASS",
+          "tests": 4,
+          "reason": "네 입력의 결과가 기대값과 일치한다."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": "C",
+    "mode": "replay",
+    "source": "fixture",
+    "run": "pi-demo-C-e0qmw30k",
+    "summary": "첫 작업의 체크포인트를 검증하고 나머지 두 항목을 인계했다.",
+    "workers": [
+      {
+        "run": "pi-demo-C-e0qmw30k",
+        "role": "first",
+        "start": 1796739892.0976949,
+        "end": 1796739892.097794,
+        "output": {
+          "done": [
+            "repo",
+            "post"
+          ],
+          "remaining": [
+            "thread",
+            "release"
+          ],
+          "checkpoint_sha256": "b7f45bf80adf87b6a7380840ad4e0090ba2ac864abcca3f1ef50b88db51b12e0"
+        }
+      },
+      {
+        "run": "pi-demo-C-e0qmw30k",
+        "role": "successor",
+        "start": 1796739892.0985339,
+        "end": 1796739892.098593,
+        "output": {
+          "processed": [
+            "thread",
+            "release"
+          ],
+          "checkpoint_sha256": "b7f45bf80adf87b6a7380840ad4e0090ba2ac864abcca3f1ef50b88db51b12e0"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 59　macOS 설치부터 worktree·세션 인계 입문
+end title
+start
+:시연자\nmacOS 설치·상태 연동; <<#EAF1FC>>
+:시연자\n별도 작업 폴더 생성 확인; <<#EAF1FC>>
+:시연자\n설정 검증·세션 인계 설명; <<#EAF1FC>>
+:시연자\nClaude→Codex 리뷰 예고; <<#CEF1E4>>
+stop
+caption D67 · 시연 · 개발 / 운영 / 품질 검증
+@enduml

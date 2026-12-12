@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 26　사용량 한도 닿으면 남는 AI 칸에 넘기기
+end title
+start
+:현재 실행 도구\n사용량 한도에 도달; <<#EAF1FC>>
+:사용자\n적합한 모델과 잔여 한도 확인; <<#EAF1FC>>
+:다른 실행 도구\n남은 한도로 작업 인계받음; <<#CEF1E4>>
+stop
+caption D19 · 실행 · 운영
+@enduml

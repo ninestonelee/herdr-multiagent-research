@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 92　Damian Galarza · Opus 분배와 원격 DGX Pi 협업
+end title
+start
+:Claude Code\nOpus가 작업 분배; <<#EAF1FC>>
+:Herdr\nPi·Codex에 작업 인계; <<#EAF1FC>>
+:DGX Spark의 Pi\nQwen으로 일부 작업 수행; <<#EAF1FC>>
+:공개 근거\n운영 글·Rails 기능 영상; <<#CEF1E4>>
+stop
+caption D111 · 사용자 운영 · 개발 / 운영 / 원격 협업
+@enduml

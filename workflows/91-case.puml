@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 91　Consistent_Water_422 · pi-subagentura
+독립 접속
+end title
+start
+:부모 Pi\nHerdr 칸에 전문 워커 기동; <<#EAF1FC>>
+:사용자\n독립 터미널에서 질문 후 분리; <<#EAF1FC>>
+:작성자\n4.4.0 Core 지원 공개; <<#CEF1E4>>
+stop
+caption D110 · 구현 확인 · 개발 / 운영
+@enduml

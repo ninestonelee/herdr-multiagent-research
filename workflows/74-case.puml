@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 74　 kazuph · 개인 포크로 기획·구현·리뷰 탭 분리
+end title
+start
+:개인 개조판\n상위 세션이 여러 기기 제어; <<#EAF1FC>>
+:상위 세션\n하위 터미널의 브라우저 제어; <<#EAF1FC>>
+:작업 탭\n기획·구현·검토 분리; <<#EAF1FC>>
+:작성자\n11월 개발 중단 후 Go로 이전; <<#CEF1E4>>
+stop
+caption D83 · 도구 · 개발 / 원격 협업 / 운영
+@enduml

@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 87　fredastere · idle 착각 막는 디스크 파일 신호
+end title
+start
+:작성자\n대기 화면 뒤 작업이 남음; <<#EAF1FC>>
+:스크립트\n디스크 파일로 신호 교환; <<#EAF1FC>>
+:각 CLI\n다른 일을 막지 않고 대기; <<#EAF1FC>>
+:공개 근거\n반복 사용기·교착 시험 미공개; <<#CEF1E4>>
+stop
+caption D97 · 실행 · 개발 / 운영
+@enduml

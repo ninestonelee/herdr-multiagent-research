@@ -1,0 +1,16 @@
+@startuml
+!include theme.iuml
+title
+사례 32　리더 부담 줄이려 마일스톤만 조율하기
+end title
+start
+:조사 담당\n여러 AI로 사내 자료 조사; <<#EAF1FC>>
+:Deckcraft\n조사 내용을 기획서 초안에 연결; <<#EAF1FC>>
+:리더\n검토 부담으로 단계 조율만 담당; <<#CEF1E4>>
+note right
+교육용 확인 단계
+기준이 어긋난 지점을 찾아 다시 확인합니다.
+end note
+stop
+caption D34 · 실행 · 리서치 / 문서화 / 운영
+@enduml

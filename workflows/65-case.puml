@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 65　 ondrej_sh · 대화로 브랜치 정해 작업공간 생성
+end title
+start
+:사용자\n대화에서 브랜치명 지정; <<#EAF1FC>>
+:관리 스킬\n별도 작업 폴더 생성; <<#EAF1FC>>
+:관리 스킬\nHerdr 작업공간도 생성; <<#CEF1E4>>
+stop
+caption D73 · 도구 · 개발 / 운영
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 33　Claude가 Hermes에 묻고 27초 뒤 회수
+end title
+start
+:Claude\nHermes에 두 줄 요약 요청; <<#EAF1FC>>
+:Hermes\n약 27초 뒤 첫 답변; <<#EAF1FC>>
+:Claude\n응답을 읽고 검토; <<#CEF1E4>>
+stop
+caption D35 · 시험 · 운영 / 품질 검증
+@enduml

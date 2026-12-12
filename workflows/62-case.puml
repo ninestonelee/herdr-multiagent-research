@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 62　 smarzban · tsk 작업 보드와 워커 연동
+end title
+start
+:tsk 작업 보드\n티켓을 작업 목록에 표시; <<#EAF1FC>>
+:에이전트\n티켓을 가져가거나 실행; <<#EAF1FC>>
+:tsk 작업 보드\n별도 폴더 실행·닫기 지원; <<#CEF1E4>>
+stop
+caption D70 · 도구 · 개발 / 운영
+@enduml

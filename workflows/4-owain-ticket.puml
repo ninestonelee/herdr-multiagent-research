@@ -1,0 +1,36 @@
+@startuml
+!include theme.iuml
+hide footbox
+skinparam BoxPadding 8
+skinparam SequenceMessageAlign center
+skinparam ArrowColor #386798
+skinparam SequenceDividerBackgroundColor #DFEAF8
+skinparam SequenceDividerBorderColor #9BB5D0
+title 사례 04　티켓 하나에 작업방 하나\n<size:17><color:#456680>공개 /ticket 시연과 166번 로컬 연습</color></size>
+
+actor "요청자" as Person
+participant "작업 배정\n/ticket" as Ticket
+participant "전용 작업방" as Room
+participant "담당 AI" as Worker
+
+== 01　공개 시연 · 이슈별로 구현 맡기기 ==
+Person -> Ticket : 이슈 번호 전달
+Ticket -> Room : 이슈 전용 탭 열기\n작업 갈래와 폴더 분리
+Ticket -> Worker : 전용 작업방을 지정해\n해당 이슈 구현 맡기기
+note over Room, Worker #EAF1FC
+  E13 · 설명과 자막 발췌 기준
+  영상 직접 재생·검토 요청 결과 미확인
+end note
+
+== 02　로컬 연습 계획 · 166번 제목 공백 다듬기 ==
+Person -> Room : 166번 전용 방 만들기\n작업 갈래 ticket/166 선택
+Person -> Worker : 전용 방에서 166번 맡기기\n검토 요청은 초안까지만
+Worker -> Room : 제목 앞뒤 공백 지우기\n가운데 연속 공백은 한 칸으로
+Worker -> Room : 단어 사이 공백과 공백뿐인 제목\n두 경우 검사하기
+Worker -[#29766A]> Room : 변경 요약과 검사 결과 쓰기\nPR-body.md와 수정본 함께 저장
+Room -[#29766A]--> Person : 전용 방·검사 결과·초안 확인\n외부 연결이 비었는지 확인
+note over Room, Worker #FFF0D3
+  166번은 로컬 미실행 · 자동 처리 미검증
+  외부 검토 요청은 발행하지 않음
+end note
+@enduml

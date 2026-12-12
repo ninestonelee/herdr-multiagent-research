@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 42　Herdr 스킬 읽은 세션끼리 hc로 대화
+end title
+start
+:사용자\n세션에 Herdr 스킬 적용; <<#EAF1FC>>
+:에이전트 세션\nhc로 서로 대화; <<#EAF1FC>>
+:공개 답글\n세션 간 통신 확인; <<#CEF1E4>>
+stop
+caption D48 · 통신 · 운영
+@enduml

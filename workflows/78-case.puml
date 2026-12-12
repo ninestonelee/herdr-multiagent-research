@@ -1,0 +1,17 @@
+@startuml
+!include theme.iuml
+title
+사례 78　 nwiizo · Goal watch 알림과 인수 후 재검사
+end title
+start
+:Goal watch\n상태 변화 알림; <<#EAF1FC>>
+:매니저\n산출물 검토 후 재지시; <<#EAF1FC>>
+:사용자\n인수 후 검사 다시 실행; <<#EAF1FC>>
+:공개 기록\n수락·반려와 상태 기록; <<#CEF1E4>>
+note right
+교육용 확인 단계
+기준이 어긋난 지점을 찾아 다시 확인합니다.
+end note
+stop
+caption D87 · 도구 · 운영 / 품질 검증
+@enduml

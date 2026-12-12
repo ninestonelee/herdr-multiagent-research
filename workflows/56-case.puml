@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 56　네 AI 구독을 6개월 관리하다 Orca로 이전
+end title
+start
+:사용자\nAI 구독 4종 모아 관리; <<#EAF1FC>>
+:사용자\n6개월 이상 사용했다고 보고; <<#EAF1FC>>
+:사용자\nOrca로 이전 기록 공유; <<#CEF1E4>>
+stop
+caption D62 · 병렬 · 운영
+@enduml

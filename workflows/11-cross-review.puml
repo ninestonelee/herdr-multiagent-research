@@ -1,0 +1,37 @@
+@startuml
+!include theme.iuml
+scale 1050 width
+
+title
+<color:#245899><size:16><b>사례 11 · alexhooi · D03</b></size></color>
+<b>다른 모델이 검토한 뒤 코드를 합친다</b>
+<color:#465E78><size:17>작성자 공개 데모 · 무인 실행 26분을 50초로 편집</size></color>
+end title
+
+start
+group 01　작성자 데모와 README에 공개된 절차 {
+  :총괄이 별도 작업방에 일을 맡기고\n진행 상태를 장부에 기록; <<#EAF1FC>>
+  fork
+    :Sol이 서버 기능 구현; <<#EAF1FC>>
+  fork again
+    :Kimi가 화면 구현; <<#EAF1FC>>
+  end fork
+  note right
+    <b>도구 사용 범위</b>
+    Pi 전용 구성은 모든 담당자가 Pi를 쓴다.
+    일반 구성은 Claude Code·Codex CLI·Pi 혼용을 지원한다.
+  end note
+  repeat
+    :두 구현 보고를 받은 뒤 교차 검토\n다른 모델이 지적사항을 JSON으로 기록; <<#EAF1FC>>
+    backward:담당자에게 지적을 돌려보내 수정\nREADME에 명시된 예외 절차;
+  repeat while (병합을 막는 지적이 있나?) is (있음) not (통과)
+  :별도 검토자가 브라우저에서\n화면 폭 390·768·1440 px 확인; <<#EAF1FC>>
+  :검토 통과 후 두 작업 갈래를 합치고\n작업 환경을 정리한 뒤 보고; <<#CEF1E4>>
+}
+
+group 02　연습안 · 실행 전 {
+  :연습 저장소에 병합을 막는 결함을 하나 넣고\n수정·재검토 뒤에만 합쳐지는지 확인; <<#EAF1FC>>
+}
+stop
+caption 작성자 설명과 편집 영상 기준 · 독립 재현 시간 미측정\n[[https://github.com/alexhooi/herdr-orchestrate#readme README·시연]]　·　[[https://github.com/alexhooi/herdr-orchestrate/blob/HEAD/herdr-orchestrate-pi/SKILL.md Pi 전용 스킬]]
+@enduml

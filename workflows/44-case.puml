@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 44　GUI 협업에 Alma로 휴대폰 원격 접속
+end title
+start
+:사용자\nGUI에서 스킬 읽히기; <<#EAF1FC>>
+:에이전트\n스킬로 협업; <<#EAF1FC>>
+:Alma\n휴대폰에서 접속; <<#EAF1FC>>
+:공개 기록\n장기 사용·성과 미공개; <<#CEF1E4>>
+stop
+caption D50 · 원격 · 운영 / 원격 협업
+@enduml

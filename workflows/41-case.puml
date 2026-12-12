@@ -1,0 +1,16 @@
+@startuml
+!include theme.iuml
+title
+사례 41　Mac mini와 VPS에 AI 네 종류 같이 돌리기
+end title
+start
+:사용자\n두 머신에서 모델 4종 구동; <<#EAF1FC>>
+fork
+:Mac mini\n로컬 실행 환경 사용; <<#EAF1FC>>
+fork again
+:VPS\n원격 실행 환경 사용; <<#EAF1FC>>
+end fork
+:공개 기록\n인계 결과 미기재; <<#CEF1E4>>
+stop
+caption D46 · 병렬 · 인프라 / 원격 협업
+@enduml

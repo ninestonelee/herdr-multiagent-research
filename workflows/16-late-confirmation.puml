@@ -1,0 +1,39 @@
+@startuml
+!include theme.iuml
+scale 1020 width
+skinparam ArrowThickness 1.5
+skinparam ActivityPadding 13
+skinparam NoteFontSize 14
+
+title
+<color:#245899><size:16><b>사례 16 · shrooms</b></size></color>
+<size:29><b>방에 들어왔는데 시작 확인은 왜 실패했을까?</b></size>
+<color:#465E78><size:17>약 30초에 방 참가 · 60초에 시작 확인 시간 초과</size></color>
+end title
+
+start
+group 01　작성자가 공개한 실행 로그 · 2026-12-07 {
+  :<b>Antigravity 작업자 띄우기</b>\n작업 칸을 열고 시작 확인 요청; <<#EAF1FC>>
+  fork
+    :<b>방에서 참가 확인</b>\n칸 생성 약 30초 뒤 참가 기록; <<#DCF4EB>>
+  fork again
+    :<b>Herdr에서 시작 확인 대기</b>\n60초에 시간 초과 · 판정 불명(ambiguous); <<#FFF0D3>>
+  end fork
+  :<b>두 기록의 불일치 남기기</b>\n당시 채팅도 닫힌 상태로 남음; <<#FFF0D3>>
+  note right #EFF5FD
+    <b>D15 · 작성자 보고와 로그 발췌</b>
+    시작 확인 실패 원인 미확정
+    로컬 재현·실측 없음
+    [[https://github.com/mostlydev/shrooms/issues/507{shrooms 이슈 507} GitHub 이슈 #507]]
+  end note
+}
+
+group 02　연습안 · 시간 초과 때 참가 기록 대조 {
+  if (같은 작업자의 참가 기록이 있나?) then (있음)
+    :<b>참가 사실을 따로 기록하기</b>\n참가 시각과 시작 확인 오류를 함께 보존; <<#DCF4EB>>
+  else (없음)
+    :<b>미확인으로 두고 해당 칸 점검하기</b>\n실행 여부를 확인한 뒤 재시도 판단; <<#FFF0D3>>
+  endif
+}
+stop
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 71　 maxdotvue · herdr-core 에이전트 기동 영상
+end title
+start
+:사용자\nHerdr Core 사용; <<#EAF1FC>>
+:Herdr Core\n담당 AI 기동; <<#EAF1FC>>
+:첨부 영상\n대상 작업·명령 미기재; <<#CEF1E4>>
+stop
+caption D79 · 실행 · 운영
+@enduml

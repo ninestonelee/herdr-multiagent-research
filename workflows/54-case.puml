@@ -1,0 +1,17 @@
+@startuml
+!include theme.iuml
+title
+사례 54　옆 칸 작업 보면서 에이전트에게 조정 지시
+end title
+start
+:에이전트\n다른 칸에서 작업; <<#EAF1FC>>
+:사용자\n작업 중인 칸 확인; <<#EAF1FC>>
+:사용자\n작업 조정 지시; <<#EAF1FC>>
+:공개 기록\n세부 작업 미기재; <<#CEF1E4>>
+note right
+교육용 확인 단계
+기준이 어긋난 지점을 찾아 다시 확인합니다.
+end note
+stop
+caption D60 · 병렬 · 운영
+@enduml

@@ -1,0 +1,14 @@
+@startuml
+!include theme.iuml
+title
+사례 86　 danielbergholz · Phoenix 포트 분리와
+Tidewave 전달
+end title
+start
+:작성자\n작업 사본·포트 분리; <<#EAF1FC>>
+:Phoenix\n앱을 병렬로 실행; <<#EAF1FC>>
+:Tidewave\nOpenCode에 화면 문맥 전달; <<#EAF1FC>>
+:공개 근거\n작성자 글과 영상 링크 대조; <<#CEF1E4>>
+stop
+caption D96 · 시연 · 개발 / 인프라
+@enduml

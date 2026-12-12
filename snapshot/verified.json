@@ -1,0 +1,151 @@
+{
+  "verified_at": "2026-12-08T14:30:39.735271+00:00",
+  "offline": {
+    "status": "PASS",
+    "run": "river20-fzn1n_5w",
+    "mode": "offline",
+    "model_synthesis": false,
+    "input_count": 20,
+    "trend_count": 6,
+    "input_sha256": "94509f449d75fc032f61e29b5b5d56a1aff70834cc396ef546b060e85760780f"
+  },
+  "herdr": {
+    "status": "PASS",
+    "run": "river20-tmyyjgv2",
+    "mode": "herdr",
+    "input_sha256": "94509f449d75fc032f61e29b5b5d56a1aff70834cc396ef546b060e85760780f",
+    "model_synthesis": true,
+    "worker_overlap_seconds": 4.332,
+    "summary": "GitHub 샘플은 로컬 LLM 추론 엔진과 코딩 에이전트용 디자인·플러그인 도구 등 '제품/도구' 중심의 트렌드가 두드러진 반면, X 샘플은 Herdr 기반 부모-자식 에이전트 오케스트레이션과 교차 환경 협업 등 '다중 에이전트 워크플로' 중심의 담론이 주를 이룸. 두 표본 모두 편의 표본이므로 일반화에는 주의가 필요함.",
+    "input_count": 20,
+    "trend_count": 6,
+    "by_source": {
+      "github": [
+        {
+          "title": "로컬 LLM 추론 엔진 프로젝트가 다수 등장",
+          "evidence": [
+            {
+              "url": "https://github.com/jesdga95/basalt",
+              "excerpt": "Local inference engine optimized for NVIDIA Blackwell"
+            },
+            {
+              "url": "https://github.com/magnitudedev/magnitude",
+              "excerpt": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon,"
+            },
+            {
+              "url": "https://github.com/jundot/omlx",
+              "excerpt": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+            }
+          ]
+        },
+        {
+          "title": "코딩 에이전트(Claude Code, Cursor 등)를 위한 디자인/플러그인 도구 제공",
+          "evidence": [
+            {
+              "url": "https://github.com/VoltAgent/awesome-design-md",
+              "excerpt": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matchi"
+            },
+            {
+              "url": "https://github.com/cursor/plugins",
+              "excerpt": "Cursor plugin specification and official plugins"
+            },
+            {
+              "url": "https://github.com/cathrynlavery/diagram-design",
+              "excerpt": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML"
+            }
+          ]
+        },
+        {
+          "title": "여러 소스를 아우르는 에이전트형 콘텐츠 처리 도구",
+          "evidence": [
+            {
+              "url": "https://github.com/mvanhorn/last30days-skill",
+              "excerpt": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ source"
+            },
+            {
+              "url": "https://github.com/zhouxiaoka/autoclip",
+              "excerpt": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程"
+            },
+            {
+              "url": "https://github.com/stablyai/orca",
+              "excerpt": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote r"
+            }
+          ]
+        }
+      ],
+      "x": [
+        {
+          "title": "에이전트 간 상호 검토·감독 워크플로 선호",
+          "evidence": [
+            {
+              "url": "https://x.com/__uiux__/status/2128545550387540337",
+              "excerpt": "فيه ناس كثير يدورون طريقة يخلون فيها Claude يكلم Hermes أو أي وكيل ثاني، ويكون فيه وكيل مشرف يراجع شغل الباقين ويدقق وراهم 🫣"
+            },
+            {
+              "url": "https://x.com/vibecoderoliver/status/2129954084606140846",
+              "excerpt": "Claude Code + Herdr has been my latest game-changing stack. Here’s how I’ve been using it: - Having one agent review another’s work -"
+            }
+          ]
+        },
+        {
+          "title": "Herdr를 통한 부모-자식/다중 에이전트 오케스트레이션 활용",
+          "evidence": [
+            {
+              "url": "https://x.com/bytaesu/status/2128603373230592429",
+              "excerpt": "The way herdr-core deterministically manages parent-child agent relationships fits my workflow really well, making it easier to track and delegate tasks. I also prefer"
+            },
+            {
+              "url": "https://x.com/tortle1228/status/2128688471338549594",
+              "excerpt": "@coding_bot__ paseo는 기억이 잘 안 나는데 orca, herdr에는 오케스트레이션 스킬이 같이 있죠 셋 다 무료인데 직접 써보고 결정하셔도 될꺼 같아요. 저는 herdr + pi"
+            },
+            {
+              "url": "https://x.com/keitheis/status/2129760259875189126",
+              "excerpt": "Rex 就是美。但把日常工作流搬過去，十幾個子孫 agent 變成一排 tab，就有點難知道誰是誰生的。這也是我留在 Herdr＋Pi 的原因。 Herdr vs Rex https://yang.keitheis.org/blog/herdr-vs-rex-and-one-sentence-for-other-tools/"
+            }
+          ]
+        },
+        {
+          "title": "로컬·원격 환경을 잇는 교차 환경 에이전트 협업 구성",
+          "evidence": [
+            {
+              "url": "https://x.com/OldBigBuddha/status/2129452162644394085",
+              "excerpt": "Hyper-V で管理している VM 内で Pi Agent を好き放題させつつ、ホスト側から協力が必要な場合は Codex Desktop から ssh して herdr-core 経由で Codex と Pi Agent を会話させる、みたいなことをしているが快適"
+            },
+            {
+              "url": "https://x.com/0xAncientTwo/status/2129924980817457385",
+              "excerpt": "@mylifcc 我之前一直用来开发项目当项目经理，配置云端环境就好了。直到我被灰度到了新版本的Claude Projects～我只能说无敌～你感受一下 在本地机制开一个 Claude remote contral，接入herdr，它就可以调用所有其他agent做worker了"
+            },
+            {
+              "url": "https://x.com/i__t/status/2129930680650146215",
+              "excerpt": "@liris 作業が競合するから別スレッドにいるエージェントに声をかけてタイミング調整してとか、tmux/herdrのこのペインにいるエージェントに声かけて協力しながらやって、とかやってもらうことはままあります"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "tabs": {
+    "lead": {
+      "tab": "w1F:tQ",
+      "pane": "w1F:pV"
+    },
+    "github": {
+      "tab": "w1F:tS",
+      "pane": "w1F:pX"
+    },
+    "x": {
+      "tab": "w1F:tR",
+      "pane": "w1F:pW"
+    }
+  },
+  "workers_utc": {
+    "github": {
+      "start": "2026-12-08T14:30:16.283986+00:00",
+      "end": "2026-12-08T14:30:20.988879+00:00"
+    },
+    "x": {
+      "start": "2026-12-08T14:30:16.324721+00:00",
+      "end": "2026-12-08T14:30:20.656667+00:00"
+    }
+  }
+}

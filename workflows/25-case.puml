@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 25　SSH 진단 칸을 옆 칸 Pi가 도와주기
+end title
+start
+:사용자\n한 칸에서 SSH로 접속; <<#EAF1FC>>
+:옆 칸 Pi\n접속 화면을 읽고 입력; <<#EAF1FC>>
+:작성자\n대화형 진단 방식 공유; <<#CEF1E4>>
+stop
+caption D18 · 실행 · 원격 협업 / 인프라
+@enduml

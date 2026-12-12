@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 50　Herdr 데스크톱 안에서 3D로 에이전트 조작
+end title
+start
+:제작자\nFable로 화면 제작; <<#EAF1FC>>
+:Herdr 데스크톱\n3D 에이전트 조작 화면; <<#EAF1FC>>
+:공개 게시물\n조작 화면과 영상 공개; <<#CEF1E4>>
+stop
+caption D56 · 도구 · 개발
+@enduml

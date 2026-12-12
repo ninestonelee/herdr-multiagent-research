@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 53　에이전트 돌리는 동안 낯선 분야 학습하기
+end title
+start
+:사용자\nHerdr 에이전트 실행; <<#EAF1FC>>
+:사용자\n음성 설명으로 학습; <<#EAF1FC>>
+:사용자\n학습 자료 활용 경험 공유; <<#CEF1E4>>
+stop
+caption D59 · 병렬 · 리서치
+@enduml

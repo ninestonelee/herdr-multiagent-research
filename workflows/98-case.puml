@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 98　giuseppecrj · 사용자가 직접 역할을 짜는 비동기 Pi 팀
+end title
+start
+:사용자\n워커 역할을 직접 정의; <<#EAF1FC>>
+:부모 Pi\n칸·Core 터미널에 비동기 위임; <<#EAF1FC>>
+:공개 코드\nPi 자식 종료 처리 확인; <<#CEF1E4>>
+stop
+caption D118 · 구현 확인 · 개발 / 운영
+@enduml

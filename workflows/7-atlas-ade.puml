@@ -1,0 +1,45 @@
+@startuml
+!include theme.iuml
+hide footbox
+skinparam SequenceMessageAlign center
+skinparam SequenceDividerBackgroundColor #DFEAF8
+skinparam SequenceDividerBorderColor #9BB5D0
+
+title <b>사례 07　Atlas ADE가 지휘하고 Herdr가 보여준다</b>\n<size:17><color:#465E78>카드 1장 · 구현 → 독립 검수 → 검사 → 합치기</color></size>
+
+participant "Herdr\n탭·상태 표시" as Herdr #EAF1FC
+participant "Atlas ADE\n작업 지휘" as ADE #EAF1FC
+participant "구현 담당" as Builder
+participant "검수 담당" as Reviewer
+
+== 01　카드별 작업 시작 ==
+ADE -> ADE : 카드마다\n전용 작업 폴더 분리
+opt Herdr 표시 모드 사용 중
+  ADE -[#4377AC]--> Herdr : 카드별 탭 열기\n터미널·진행 상태 표시
+end
+ADE -[#4377AC]> Builder : 카드 구현 맡기기
+Builder --> ADE : 코드 변경분 전달
+
+== 02　검수와 검사 뒤 합치기 ==
+ADE -[#4377AC]> Reviewer : 변경분 독립 검수 맡기기
+Reviewer --> ADE : 검수 판정 전달
+alt 검수 통과
+  ADE -> ADE : 변경 파일 관련 검사 실행
+  alt 검사 통과
+    ADE -[#28816B]> ADE : 변경분 합치기\n결과와 근거를 카드에 기록
+  else 검사 실패
+    ADE -[#B87B22]> ADE : 합치기 보류
+  end
+else 수정 요청
+  ADE -[#B87B22]> Builder : 검수 의견과 함께\n수정 요청 돌려보내기
+end
+opt 사람 판단이 필요해 카드가 멈춤 · Herdr 표시 모드 사용 중
+  ADE -[#4377AC]--> Herdr : 대기 상태 표시
+end
+
+note over Herdr, Reviewer #FFF1D9
+  <b>근거 범위 · 사례 원장 D26</b>
+  작업 흐름은 공개 저장소 문서와 작성자 설명으로 확인
+  데모의 main 반영은 작성자 보고 · 로컬 재실행 없음
+end note
+@enduml

@@ -1,0 +1,69 @@
+@startuml
+!include theme.iuml
+
+title
+사례 3 · Pi Cowboy
+<size:15>5개 도구 · 작업방마다 빈 파일 1개와 로컬 변경 기록 1건</size>
+end title
+top to bottom direction
+scale 1100 width
+hide stereotype
+skinparam nodesep 18
+skinparam ranksep 30
+skinparam rectangle {
+  BackgroundColor #FFFFFF
+  BorderColor #9AB0C4
+  BackgroundColor<<status>> #EAF1FC
+  BorderColor<<status>> #6585B4
+  BackgroundColor<<passed>> #D9F3E9
+  BorderColor<<passed>> #3B8976
+  BackgroundColor<<exception>> #FFF0D3
+  BorderColor<<exception>> #BB7A25
+}
+skinparam package {
+  BackgroundColor #F0F5FB
+  BorderColor #A9BDD0
+  FontStyle bold
+}
+
+rectangle "조율 Pi에서 작업 나누기\n<size:13>cowboy_agent에 도구별 지시 전달</size>" as dispatch <<status>>
+note right of dispatch #EFF5FD
+  **공개 영상 · 12.61초**
+  다른 이름의 작업방 · Claude 빈 파일 생성
+  약 7초 Codex 커밋 표시
+  약 11초 Pi 0바이트·커밋 보고
+end note
+
+package "연습 계획 · 독립 작업방(worktree) 5개" as rooms {
+  rectangle "Claude · 만들고 기록\n<size:12>hello-from-claude.md</size>" as claude
+  rectangle "Codex · 만들고 기록\n<size:12>hello-from-codex.md</size>" as codex
+  rectangle "OpenCode · 만들고 기록\n<size:12>hello-from-opencode.md</size>" as opencode
+  rectangle "PiG · 만들고 기록\n<size:12>hello-from-pig.md</size>" as pig
+  rectangle "Pi · 만들고 기록\n<size:12>hello-from-pi.md</size>" as pi
+  claude -[hidden]right- codex
+  codex -[hidden]right- opencode
+  claude -[hidden]down- pig
+  codex -[hidden]down- pi
+  pig -[hidden]right- pi
+}
+
+rectangle "진행 상태 보기\n<size:13>/cowboy status</size>" as status <<status>>
+rectangle "방별 결과 대조하기\n<size:13>독립 경로 · 최신 커밋의 파일명 · 0바이트</size>" as verify
+rectangle "통과 기록 남기기\n<size:13>실행한 도구와 검수 결과</size>" as passed <<passed>>
+rectangle "문제 난 작업만 조정하기\n<size:13>미설치·인증 실패는 제외 · 내용은 비운 뒤 재커밋</size>" as retry <<exception>>
+
+dispatch -[hidden]down- codex
+pi -[hidden]down- status
+dispatch --> rooms
+rooms --> status : 로컬에만 기록
+status --> verify
+verify --> passed : 일치
+verify --> retry : 실행 불가·불일치
+
+note right of status
+  **공개 코드 대조 · 로컬 실습 미실행**
+  공개 코드에서 도구 5종과
+  호출·상태 조회 방식 확인
+  파일과 커밋 대조는 연습 단계
+end note
+@enduml

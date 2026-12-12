@@ -1,0 +1,45 @@
+@startuml
+!include theme.iuml
+hide footbox
+skinparam SequenceMessageAlign center
+skinparam SequenceDividerBackgroundColor #DFEAF8
+skinparam SequenceDividerBorderColor #9BB5D0
+
+title
+<color:#245899><size:16><b>사례 06 · 도쿄대 Itoh·Kadomoto</b></size></color>
+<b>보드에서 잰 성능으로 CPU 설계를 고치다</b>
+<color:#465E78><size:17>설계와 구현을 나눈 AI 2팀 · 과제와 검토 의견을 전달한 Herdr 0.9.3</size></color>
+end title
+
+actor "연구자" as Human
+participant "설계·검토 AI\nGPT 또는 Claude Opus 5.5" as Lead #EAF1FC
+participant "전달 통로\nHerdr 0.9.3" as Relay #EAF1FC
+participant "구현·평가 AI\nQwen3.8-Flash-Next" as Worker #EAF1FC
+participant "실험 보드\nArtix-7 FPGA" as Board #D9F3E9
+
+== 01　목표를 정하고 설계 후보 만들기 ==
+Human -> Lead : 단계 목표와\n설계 방향 제시
+Lead -> Relay : 바꿀 파일과\n통과 기준 전달
+Relay -> Worker : 구현 과제 전달
+Worker -> Worker : 별도 작업 폴더에서\n회로 설계 코드 수정
+Worker -> Board : 후보 회로를 올려\n성능 시험
+Board -[#28816B]> Worker : 실행 횟수와\n소요 클록 수 반환
+
+== 02　측정 결과로 다음 작업 정하기 ==
+Worker -> Relay : 후보별 측정 결과 보고
+Relay -> Lead : 평가 기록 전달
+alt 장기 시험에서 성능 저하 발견
+  Lead -[#AC782C]> Relay : 원인 분석과 수정 요청
+  Relay -[#AC782C]> Worker : 검토 의견 전달
+  Worker -> Worker : 원인을 찾아\n수정안 비교
+else 최종 후보가 통과 기준 충족
+  note over Worker, Board #D9F3E9
+    <b>최종 산출물 · RV32IM CPU 회로</b>
+    130 MHz에서 5.61 CoreMark/MHz
+  end note
+end
+note over Human, Lead #EAF1FC
+  <b>사람이 작업을 승인하고 중단 시점을 결정</b>
+end note
+caption 저자 기록 범위 · 역할·전달 §II-A　/　최종 보드 성능 표 II　/　수정 사례 §IV-C
+@enduml

@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 70　 theSpecialtyNew · SSH로 여러 기기 에이전트 통신
+end title
+start
+:사용자\n기기를 SSH로 연결; <<#EAF1FC>>
+:Claude Code·agy\n기기 사이에서 통신; <<#EAF1FC>>
+:공개 기록\n다중 기기 구성 공개; <<#CEF1E4>>
+stop
+caption D78 · 통신 · 원격 협업 / 인프라
+@enduml

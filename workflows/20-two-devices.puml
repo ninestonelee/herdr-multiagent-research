@@ -1,0 +1,27 @@
+@startuml
+!include theme.iuml
+title 사례 20　휴대폰에서 노트북 작업을 이어간다\n<size:17><color:#456680>thebird87  ·  D24 두 노트북과 Pixel</color></size>
+
+start
+group 01　작성자 사용기 · 원격 연결과 교차 검토 {
+  :<b>두 노트북을 Tailscale로 연결</b>\nMacBook Air와 Dell Linux를 절전 없이 유지; <<#EAF1FC>>
+  :<b>노트북의 Herdr에서 작업 유지</b>\n접속하는 기기가 바뀌어도 작업 세션은 노트북에 남음; <<#EAF1FC>>
+  :<b>Pixel에서 기존 작업 이어가기</b>\nHerdr 앱 또는 터미널 원격 접속(SSH); <<#EAF1FC>>
+  :<b>서로의 작업을 검토하게 맡기기</b>\nClaude Code · Codex · Antigravity 사용; <<#EAF1FC>>
+}
+note right #EAF1FC
+  [[https://www.reddit.com/r/herdr/comments/1ya9sv6/sharing_my_current_ai_agent_setup_across_desktop/ 작성자 사용기]]
+  리뷰 산출물 미공개
+  재접속 시간과 검토 효과는 미측정
+end note
+
+group 02　연습안 · 같은 작업인지 확인하기 {
+  :<b>노트북에 작업 이름과 짧은 메모 남기기</b>\nPixel에서 해당 노트북의 기존 작업 열기; <<#EAF1FC>>
+  if (같은 작업과 메모가 보이나?) then (예)
+    :<b>Pixel에서 한 줄 추가</b>\n노트북에서 기존 메모와 추가한 줄 대조; <<#CEF1E4>>
+  else (아니요)
+    :<b>새 작업을 만들기 전에 연결 점검</b>\n대상 노트북의 절전·Tailscale·Herdr 상태 확인; <<#FFE9BD>>
+  endif
+}
+stop
+@enduml

@@ -1,0 +1,37 @@
+@startuml
+!include theme.iuml
+
+title <b>사례 13　AI 작업의 메모리 사용량을 추적하다</b>\n<size:17><color:#465E78>MemMux의 관측 방식과 Claude Code 3개 비교 실측</color></size>
+caption [[https://arxiv.org/html/2610.07257v1 사례 원장 D05 · MemMux 논문 §3–5 · 표 4]]
+
+start
+group 01　논문이 설명한 MemMux 동작 {
+  :<b>작업별로 메모리 합산</b>\n1초마다 시작 프로세스와 하위 실행 단위 조회; <<#EAF1FC>>
+  if (기록된 하위 실행 단위가\n작업 밖에서 계속 실행 중인가?) then (예)
+    :<b>이탈 사건 표시</b>\n기존 기록과 현재 실행 목록을 대조; <<#FFE9BD>>
+  else (아니요)
+    :<b>작업별 사용량 갱신</b>\n공유 메모리는 나눠 계산; <<#EAF1FC>>
+  endif
+}
+
+group 02　논문 저자 실측 · macOS 표 4 {
+  :<b>도구마다 실제 Claude Code 3개를 같은 조건으로 실행</b>\nMemMux는 연구팀 구현 · Herdr는 비교용 실행 도구; <<#EAF1FC>>
+  fork
+    :<b>Herdr 0.8.0</b>\n안정 구간 전체 929.6 MiB · 관리자 18.2 MiB; <<#CEF1E4>>
+  fork again
+    :<b>MemMux 0.8.0</b>\n안정 구간 전체 843.5 MiB · 관리자 7.2 MiB; <<#CEF1E4>>
+  end fork
+  :<b>외부 측정기가 각 작업의 실행 묶음을 100% 연결</b>\n표 4의 실행 도구 모두 동일; <<#CEF1E4>>
+  note right
+    <b>실측 범위</b>
+    두 열은 도구별 실측값 비교
+    100%는 외부 측정 결과
+    Herdr는 Linux 주 실험에서 제외
+  end note
+}
+
+group 03　연습안 · 미실행 {
+  :<b>빈 연습 저장소에서 같은 작업 3개 비교</b>\n실행 도구 버전·전체 메모리·관리자 메모리 기록; <<#EAF1FC>>
+}
+stop
+@enduml

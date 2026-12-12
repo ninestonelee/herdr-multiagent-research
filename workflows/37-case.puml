@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 37　겹치는 작업 생기면 옆 칸과 시점 조율
+end title
+start
+:조율자\n겹치는 작업 발견; <<#EAF1FC>>
+:조율자\n스레드나 작업 칸 지정; <<#EAF1FC>>
+:담당 에이전트\n작업 시점 조율; <<#CEF1E4>>
+stop
+caption D41 · 실행 · 운영
+@enduml

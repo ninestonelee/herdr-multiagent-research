@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+title
+사례 100　didy-kpn · SQLite 사서함으로 돌리는 3역할 태스크포스
+end title
+start
+:대화용 Pi\n사용자와 결정 정리; <<#EAF1FC>>
+:리더\n작업 분배; <<#EAF1FC>>
+:역할별 워커\n조사·구현·검증 분담; <<#EAF1FC>>
+:공개 구현\nSQLite 사서함·역할 설정; <<#CEF1E4>>
+stop
+caption D120 · 구현 확인 · 리서치 / 개발 / 품질 검증
+@enduml

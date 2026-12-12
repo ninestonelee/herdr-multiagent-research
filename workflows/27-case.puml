@@ -1,0 +1,12 @@
+@startuml
+!include theme.iuml
+title
+사례 27　하위 에이전트까지 방과 칸에 펼쳐 보기
+end title
+start
+:사용자\n과제별 에이전트 동시 실행; <<#EAF1FC>>
+:Herdr 스킬\n하위 담당을 탭·칸에 표시; <<#EAF1FC>>
+:사용자\n칸이 과하게 늘 수 있다고 보고; <<#CEF1E4>>
+stop
+caption D20 · 병렬 · 운영
+@enduml

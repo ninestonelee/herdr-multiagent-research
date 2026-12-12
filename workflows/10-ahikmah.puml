@@ -1,0 +1,39 @@
+@startuml
+!include theme.iuml
+hide footbox
+skinparam BoxPadding 8
+skinparam SequenceMessageAlign center
+skinparam ArrowColor #386798
+skinparam SequenceDividerBackgroundColor #DFEAF8
+skinparam SequenceDividerBorderColor #9BB5D0
+title 사례 10　검토는 나눠 맡기고 승인은 사람이 한다\n<size:17><color:#456680>ahikmah/lab  ·  D02 공개 구현 설명</color></size>
+
+participant "작업 배정\n셸 컨트롤러" as Shell
+box "Herdr 실행 공간 · 탭과 칸에서 세션 유지" #EDF3FB
+participant "구현 담당" as Builder
+participant "검토 담당들" as Reviewers
+end box
+participant "기록 검사\nPython 런타임" as Runtime
+actor "승인자" as Human
+
+== 01　구현하고 여러 관점에서 검토하기 ==
+Shell -> Builder : 구현 맡기기
+Shell -> Reviewers : 여러 칸에 검토를\n동시에 맡기기
+Reviewers --> Shell : 검토 결과 남기기
+Shell -> Builder : 검증 맡기기
+Builder --> Shell : 검증 기록 남기기
+
+== 02　기록을 확인하고 다음 단계 정하기 ==
+Shell -> Runtime : 산출물과 재개 지점 검사하기
+note over Shell, Runtime #EAF1FC
+  workflow.json · 검토 결과 · 검증 기록
+  체크포인트에 다시 시작할 지점 기록
+end note
+alt 보완이 필요할 때
+  Shell -[#A56A18]> Builder : 수정 맡기기
+else 승인할 준비가 되면
+  Shell -[#29766A]> Human : 검토 결과와 검증 기록 전달하기
+  Human -[#29766A]> Human : 결과를 보고 승인 여부 정하기
+end
+caption D02에서 확인한 범위는 공개 구현 설명까지 · 실행 시간과 승인 결과는 미측정
+@enduml

@@ -1,0 +1,36 @@
+@startuml
+!include theme.iuml
+scale 1020 width
+skinparam ArrowThickness 1.5
+skinparam ActivityPadding 13
+skinparam NoteFontSize 14
+
+title
+<color:#245899><size:16><b>사례 15 · harmon-init</b></size></color>
+<size:29><b>라벨 정리를 5개 작업 칸에 나누다</b></size>
+<color:#465E78><size:17>Claude 리더 1개 · Sonnet 작업자 5개 · 완료 상태와 결과 회수</size></color>
+end title
+
+start
+group 01　작성자가 보고한 실행 · 2026-08-23 {
+  :<b>Claude 리더가 작업 칸 5개 열기</b>\n각 Sonnet 작업자에게 GitHub 라벨 정리 배정; <<#EAF1FC>>
+  :<b>작업이 끝날 때까지 기다리기</b>\n5개 모두 완료 상태(done)로 표시; <<#DCF4EB>>
+  :<b>작업 결과 읽기</b>\n대기(--wait)와 결과 읽기(read) 동작을 보고; <<#DCF4EB>>
+  note right #EFF5FD
+    <b>D14 · 작성자 관찰 기록</b>
+    Sonnet 5개 실행 보고 · 로컬 실측 없음
+    [[https://github.com/evanharmon1/harmon-init/issues/1041{harmon-init 이슈 1041} GitHub 이슈 #1041]]
+  end note
+}
+
+group 02　연습안 · 이슈에서 제안한 후속 시험 {
+  :<b>다른 도구로 가벼운 작업 맡기기</b>\nCodex · Antigravity(agy) · OpenCode; <<#EAF1FC>>
+  if (대기와 화면 읽기로 결과를 받았나?) then (받음)
+    :<b>화면 결과 확인하기</b>\n완료 표시와 결과 내용 대조; <<#DCF4EB>>
+  else (멈춤·누락)
+    :<b>결과 파일 확인하기</b>\n상태 불명 또는 화면 누락 기록; <<#FFF0D3>>
+  endif
+  :<b>도구별 확인표에 남기기</b>\n시작 · 대기 · 결과 회수 방식 기록; <<#EAF1FC>>
+}
+stop
+@enduml
