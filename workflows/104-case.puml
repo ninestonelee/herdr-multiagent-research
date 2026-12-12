@@ -1,0 +1,18 @@
+@startuml
+!include theme.iuml
+title
+사례 104　 zezenta0x128 · WhatsApp으로 Herdr 책상
+조작
+end title
+start
+:사람(휴대폰)\n글·음성 메모로 지시; <<#EAF1FC>>
+:Shephrd 봇\nHerdr 책상에 입력; <<#EAF1FC>>
+:Claude Code\n책상에서 코딩·테스트; <<#EAF1FC>>
+:Shephrd 봇\n답과 번호 보기 회신; <<#CEF1E4>>
+note right
+교육용 확인 단계
+기준이 어긋난 지점을 찾아 다시 확인합니다.
+end note
+stop
+caption D65 · 원격 · 원격 협업 / 개발
+@enduml

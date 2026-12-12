@@ -3456,5 +3456,149 @@ window.seriesCases = [
     ],
     "uml": "../../workflows/100-case",
     "image": "extension/100-infographic.svg"
+  },
+  {
+    "sourceId": "D124",
+    "kind": "환경 사용기",
+    "name": "@paulmanley · 2026-10-12",
+    "flow": "Omarchy 리눅스에서 돌리는 Grok Bot을 비서실장으로 두고, 그 아래층의 pi·Herdr·공장용 VM으로 된 로컬 에이전트 공장을 화면 캡처와 검은 창 읽기로 간접 연결해 운영한다.",
+    "evidence": "설치 구성과 일주일 운영은 화면 없이 본인이 말한 것뿐입니다. 봇이 작업 흐름·모델·예산을 골라 공장 작업을 시작하는 기능과, Omarchy 셸이나 Herdr 연결 고리로 봇을 바로 잇는 기능은 아직 희망 사항입니다.",
+    "sources": [
+      [
+        "X 본문",
+        "https://x.com/paulmanley/status/2109687046709117266"
+      ]
+    ],
+    "id": 101,
+    "title": "@paulmanley · Grok Bot이 위층에서 총괄하는 로컬 공장",
+    "intro": "리눅스 컴퓨터의 Grok Bot을 비서실장으로 두고, 그 아래층에서 pi·Herdr·가상 머신으로 된 로컬 에이전트 공장을 일주일 동안 운영해 본 사용기입니다. 글의 본론은 일주일 써 보고 바라는 점 다섯 가지예요.",
+    "demo": "위층에 Grok Bot 카드를 놓고, 아래층에 pi·Herdr·공장용 가상 머신 카드 세 장을 나란히 놓아 보세요. 두 층 사이는 지금 방식인 '화면 캡처·검은 창 읽기' 메모로만 잇고, 작성자가 바라는 직접 연결(Herdr 연결 고리, 봇이 공장 작업 시작)은 점선으로 그려 보세요.",
+    "check": "봇(위층)과 Herdr 공장(아래층)의 층 구분, 지금은 간접 연결이라는 점, 봇이 작업을 직접 시작하는 기능은 희망 사항이고 화면과 결과물은 미확인이라는 점을 함께 말할 수 있으면 됩니다.",
+    "question": "Herdr 위에 봇을 한 층 더 두면 Herdr 안의 에이전트를 바로 부릴 수 있나요?",
+    "answer": "이 사례에서는 아직 아니에요. 지금 봇은 검은 창을 읽어서 상황을 보고, 화면 캡처를 주고받는 식으로 간접 연결돼 있어요. 봇이 작업 흐름·모델·예산을 골라 공장 일을 직접 시작하게 하는 건 작성자가 바라는 기능으로 적어 둔 거예요.",
+    "fields": [
+      "운영",
+      "인프라"
+    ],
+    "difficulty": 3.5,
+    "difficultyReason": "리눅스 위의 봇, Herdr·pi, 공장용 가상 머신까지 여러 층을 직접 꾸려야 하고, 층 사이 연결이 아직 화면 캡처와 검은 창 읽기 같은 간접 방식이다.",
+    "steps": [
+      "Grok Bot · 비서실장으로 위층에서 총괄",
+      "간접 연결 · 캡처·검은 창 읽기로 전달",
+      "Herdr·pi·VM · 아래층 로컬 공장에서 작업",
+      "공개 기록 · 바라는 점 5개·화면 없음"
+    ],
+    "uml": "../../workflows/101-case",
+    "image": "extension/101-infographic.svg"
+  },
+  {
+    "sourceId": "D63",
+    "kind": "원격",
+    "name": "@logantucker · 2026-12-07",
+    "flow": "Muse charm으로 Mac mini의 Herdr 안에서 돌아가는 Claude Code에 접속할 수 있다고 말함",
+    "evidence": "남의 글에 단 답글 속 한 문장의 주장입니다. 화면·영상·설정 설명이 없고, 개인 에이전트에서 넘어오는 많은 일을 Claude Code가 받아 처리해야 한다는 부분은 필요하다고 적은 것이라 실제로 돌아가는지는 확인되지 않았습니다.",
+    "sources": [
+      [
+        "X 본문",
+        "https://x.com/logantucker/status/2130032856512803310"
+      ]
+    ],
+    "id": 102,
+    "title": "@logantucker · Muse charm으로 Herdr 속 Claude 접속",
+    "intro": "Mac mini의 Herdr 사무실 안 책상에서 Claude Code를 돌리고, Muse charm으로 거기에 접속할 수 있다고 말한 짧은 답글입니다. Muse charm이 어떤 도구인지, 어떻게 연결하는지는 적혀 있지 않고 화면이나 시연도 없습니다.",
+    "demo": "맨 위에 'Muse charm' 카드, 가운데 'Mac mini의 Herdr 사무실' 카드, 맨 아래 'Claude Code 책상' 카드를 쌓고, 위 카드와 가운데 카드 사이 연결선에는 '방식 미확인' 메모를 붙여 보세요.",
+    "check": "밖에서 접속하는 Muse charm과 Mac mini의 Herdr 안에서 일하는 Claude Code를 나눠 말할 수 있고, 이 사례가 시연 없는 한 문장 주장이라는 점을 짚으면 됩니다.",
+    "question": "개인 에이전트만으로 많은 일을 다 처리할 수 있다고 작성자는 보나요?",
+    "answer": "아니요. 작성자는 개인 에이전트에서 넘어오는 많은 일을 맡기려면 Claude Code의 힘이 꼭 필요하다고 적었어요.",
+    "fields": [
+      "원격 협업",
+      "운영"
+    ],
+    "difficulty": 3.0,
+    "difficultyReason": "Mac mini의 Herdr 안에서 Claude Code를 돌리고, 밖에서 Muse charm으로 거기에 닿는 두 층 구조가 필요하다. Muse charm이 어떤 도구인지와 연결 방식은 원문에 나오지 않는다.",
+    "steps": [
+      "Muse charm · 밖에서 접속(방식 미확인)",
+      "Mac mini Herdr · Herdr 사무실을 띄움",
+      "Claude Code · Herdr 책상에서 일 처리",
+      "공개 기록 · 답글 속 주장·시연 없음"
+    ],
+    "uml": "../../workflows/102-case",
+    "image": "extension/102-infographic.svg"
+  },
+  {
+    "sourceId": "D39",
+    "kind": "원격",
+    "name": "@0xAncientTwo · 2026-12-07",
+    "flow": "로컬 컴퓨터에서 켠 Claude 원격 제어(Remote Control) 세션을 Herdr에 연결해 다른 에이전트를 일꾼으로 부르고, 그 위층인 클라우드 Claude Projects에는 휴대폰 음성으로 지시한다고 작성자가 설명합니다.",
+    "evidence": "다른 사람 글에 단 답글 세 개(12/7 한 건, 12/8 두 건)입니다. Claude Projects 화면을 찍은 사진 1장에는 한 프로젝트의 작업 현황(검토 대기 작업 3건, 병합된 PR 52개, 닫힌 PR 4개)이 나옵니다. 하지만 Herdr 화면과 음성 지시 장면은 없어서 'Herdr로 로컬 일꾼을 병렬로 부른다'는 부분은 작성자 주장으로만 남아 있습니다(미확인).",
+    "sources": [
+      [
+        "X 본문",
+        "https://x.com/0xAncientTwo/status/2129924980817457385"
+      ],
+      [
+        "후속 1",
+        "https://x.com/0xAncientTwo/status/2130186706813174000"
+      ],
+      [
+        "후속 2",
+        "https://x.com/0xAncientTwo/status/2130295271179653618"
+      ]
+    ],
+    "id": 103,
+    "title": "@0xAncientTwo · 클라우드 Claude가 Herdr 일꾼 지휘",
+    "intro": "작성자가 답글 세 개에 나눠 적은 설명을 이어 보면, 맨 위는 클라우드 Claude Projects, 가운데는 로컬 컴퓨터에서 켜 둔 Claude 원격 제어 세션, 맨 아래는 Herdr 사무실 책상의 코딩 에이전트라는 세 층 구조입니다. 첨부 사진에는 Claude Projects 쪽 작업 현황만 나오고 Herdr 화면은 나오지 않습니다.",
+    "demo": "'휴대폰 음성' 메모를 '클라우드 Projects' 카드, '로컬 원격 Claude' 카드, 'Herdr 책상' 카드 순서로 내려보내고, 중간에 '권한 시험: 사람이 컴퓨터 앞에서' 메모를 붙여 흐름이 멈추는 지점도 표시해 보세요.",
+    "check": "세 층이 어떤 순서로 지시를 넘기는지 설명할 수 있고, Herdr 일꾼 병렬 호출과 음성 지시는 화면으로 확인되지 않은 작성자 주장이라는 한계까지 함께 짚으면 됩니다.",
+    "question": "밖에서 휴대폰으로 말만 하면 로컬 컴퓨터 일은 전부 알아서 끝나나요?",
+    "answer": "아니요. 이 사례 사진 속 대화에도 파일 수정 허용 요청은 원격 대화창에서 눌러도 되지만, macOS 개인정보 권한 시험은 사람이 그 컴퓨터 앞에서 해야 한다는 안내가 나와요. 원격으로 지시하더라도 이런 단계에서는 사람이 직접 컴퓨터 앞에 가야 합니다.",
+    "fields": [
+      "원격 협업",
+      "개발"
+    ],
+    "difficulty": 3.5,
+    "difficultyReason": "클라우드 Claude Projects, 로컬 원격 제어 세션, Herdr 사무실이라는 세 층을 이어야 하고, 운영체제 개인정보 권한 시험 같은 단계는 사람이 컴퓨터 앞에서 직접 해야 한다.",
+    "steps": [
+      "클라우드 Projects · 휴대폰 음성으로 지시",
+      "로컬 원격 Claude · 받은 지시를 Herdr로",
+      "Herdr 책상 일꾼 · 에이전트 병렬 호출(미확인)",
+      "공개 기록 · PR 현황 사진만 공개"
+    ],
+    "uml": "../../workflows/103-case",
+    "image": "extension/103-infographic.svg"
+  },
+  {
+    "sourceId": "D65",
+    "kind": "원격",
+    "name": "@zezenta0x128 · 2026-12-08",
+    "flow": "직접 만든 공개 도구 Shephrd로 WhatsApp 그룹마다 Herdr 책상 하나를 붙여, 휴대폰에서 글이나 음성 메모로 지시하고 에이전트의 답과 질문을 휴대폰으로 받음",
+    "evidence": "56초 홍보용 편집 영상에서 시연용 예제 프로젝트로 지시 전달, 음성 메모 지시, 테스트 실패 수정, 번호 답으로 보기 선택까지 확인됨. 본문은 데스크톱용과 회사 VPS용을 하나씩 쓴다고 밝혔지만 영상에는 VPS 쪽이 나오지 않고, 몇 주간 사용 효과도 미확인",
+    "sources": [
+      [
+        "X 본문",
+        "https://x.com/zezenta0x128/status/2130173498169737284"
+      ]
+    ],
+    "id": 104,
+    "title": "@zezenta0x128 · WhatsApp으로 Herdr 책상 조작",
+    "intro": "직접 만든 공개 도구 Shephrd가 WhatsApp 그룹 하나에 Herdr 책상 하나를 붙여 줍니다. 휴대폰으로 보낸 글은 책상의 Claude Code 입력칸에 그대로 들어가고, 음성 메모는 글로 바뀌어 들어가요. 답은 다시 휴대폰으로 돌아옵니다.",
+    "demo": "'WhatsApp 그룹' 카드 두 장과 'Herdr 책상' 카드 두 장을 짝지어 놓아요. 지시 메모를 봇 카드를 거쳐 책상으로 넘긴 뒤, '보기 1~5' 질문 메모를 휴대폰으로 돌려보내 '2'로 답하는 왕복을 해 봐요.",
+    "check": "휴대폰(사람), 중계 봇, Herdr 책상(Claude Code)의 세 층과 왕복 흐름을 설명할 수 있으면 됩니다. 영상은 시연용 예제라서 회사 VPS 사용과 몇 주간의 효과는 미확인이라는 점도 알아 두세요.",
+    "question": "밖에서 휴대폰으로 지시할 때 Claude Code가 보기를 내고 물어보면 어떻게 답하나요?",
+    "answer": "봇이 그 질문을 번호 목록으로 휴대폰에 보내 주고, '2'처럼 번호만 답하면 Herdr 책상에서 그 보기가 선택돼요.",
+    "fields": [
+      "원격 협업",
+      "개발"
+    ],
+    "difficulty": 3.0,
+    "difficultyReason": "공개 도구를 쓰더라도 봇 전용 두 번째 WhatsApp 번호를 연결하고, Linux 서버에 설치 안내를 따라 직접 갖춰야 한다.",
+    "steps": [
+      "사람(휴대폰) · 글·음성 메모로 지시",
+      "Shephrd 봇 · Herdr 책상에 입력",
+      "Claude Code · 책상에서 코딩·테스트",
+      "Shephrd 봇 · 답과 번호 보기 회신"
+    ],
+    "uml": "../../workflows/104-case",
+    "image": "extension/104-infographic.svg"
   }
 ];

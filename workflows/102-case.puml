@@ -1,0 +1,14 @@
+@startuml
+!include theme.iuml
+title
+사례 102　 logantucker · Muse charm으로 Herdr 속
+Claude 접속
+end title
+start
+:Muse charm\n밖에서 접속(방식 미확인); <<#EAF1FC>>
+:Mac mini Herdr\nHerdr 사무실을 띄움; <<#EAF1FC>>
+:Claude Code\nHerdr 책상에서 일 처리; <<#EAF1FC>>
+:공개 기록\n답글 속 주장·시연 없음; <<#CEF1E4>>
+stop
+caption D63 · 원격 · 원격 협업 / 운영
+@enduml

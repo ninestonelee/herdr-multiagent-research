@@ -1,0 +1,14 @@
+@startuml
+!include theme.iuml
+title
+사례 101　 paulmanley · Grok Bot이 위층에서 총괄하는 로컬
+공장
+end title
+start
+:Grok Bot\n비서실장으로 위층에서 총괄; <<#EAF1FC>>
+:간접 연결\n캡처·검은 창 읽기로 전달; <<#EAF1FC>>
+:Herdr·pi·VM\n아래층 로컬 공장에서 작업; <<#EAF1FC>>
+:공개 기록\n바라는 점 5개·화면 없음; <<#CEF1E4>>
+stop
+caption D124 · 환경 사용기 · 운영 / 인프라
+@enduml
