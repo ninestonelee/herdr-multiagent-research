@@ -1,18 +1,71 @@
 @startuml
 !include theme.iuml
+
 title
-사례 104　 zezenta0x128 · WhatsApp으로 Herdr 책상
-조작
+사례 104 · @zezenta0x128
+<size:15>WhatsApp 그룹 하나에 Herdr 책상 하나 · 휴대폰으로 지시하고 답을 받는 왕복</size>
 end title
-start
-:사람(휴대폰)\n글·음성 메모로 지시; <<#EAF1FC>>
-:Shephrd 봇\nHerdr 책상에 입력; <<#EAF1FC>>
-:Claude Code\n책상에서 코딩·테스트; <<#EAF1FC>>
-:Shephrd 봇\n답과 번호 보기 회신; <<#CEF1E4>>
-note right
-교육용 확인 단계
-기준이 어긋난 지점을 찾아 다시 확인합니다.
+top to bottom direction
+scale 1100 width
+hide stereotype
+skinparam nodesep 22
+skinparam ranksep 34
+skinparam rectangle {
+  BackgroundColor #FFFFFF
+  BorderColor #9AB0C4
+  BackgroundColor<<status>> #EAF1FC
+  BorderColor<<status>> #6585B4
+  BackgroundColor<<passed>> #D9F3E9
+  BorderColor<<passed>> #3B8976
+  BackgroundColor<<exception>> #FFF0D3
+  BorderColor<<exception>> #BB7A25
+}
+skinparam package {
+  BackgroundColor #F0F5FB
+  BorderColor #A9BDD0
+  FontStyle bold
+}
+
+package "위층 · 봇 (사람이 든 휴대폰과 중계 봇)" as top {
+  rectangle "사람 · 휴대폰 WhatsApp\n<size:13>그룹에 글을 쓰거나 음성 메모를 보냄</size>" as phone <<status>>
+  rectangle "Shephrd 봇 (작성자가 만든 공개 도구)\n<size:13>에이전트마다 WhatsApp 그룹 1개 · 음성 메모는 글로 바꿈</size>" as bot <<status>>
+  phone -[hidden]right- bot
+}
+
+package "아래층 · Herdr 사무실 (시연용 예제 company-demo)" as office {
+  rectangle "company-backend 책상\n<size:13>Claude Code · 기능 추가 → 테스트 실행</size>" as be
+  rectangle "company-frontend 책상\n<size:13>Claude Code · 음성 지시 → 보기 1~5 질문</size>" as fe
+  be -[hidden]right- fe
+}
+
+rectangle "답과 질문이 휴대폰으로 돌아옴\n<size:13>질문은 번호 목록 · '2'라고 답하면 Herdr에서 2번 선택</size>" as reply <<passed>>
+rectangle "회사 VPS의 두 번째 Herdr\n<size:13>본문에만 있는 주장 · 영상에는 안 나옴</size>" as vps <<exception>>
+rectangle "몇 주간의 사용 효과 · Telegram·Discord 연결\n<size:13>미확인 · 저장소 안내에는 두 메신저가 시험판</size>" as unk <<exception>>
+
+phone --> bot : 지시
+bot --> office : 책상 입력칸에 직접 친 것처럼
+be --> reply : 결과 보고
+fe --> reply : 보기 질문
+reply -[hidden]down- vps
+vps -[hidden]right- unk
+
+note right of bot #EFF5FD
+  **X 본문 · 2026-12-08**
+  지난 몇 주 출퇴근길과 길에서 사용
+  데스크톱용 1벌 · 회사 VPS용 1벌
 end note
-stop
-caption D65 · 원격 · 원격 협업 / 개발
+
+note bottom of be #EFF5FD
+  **56초 홍보용 편집 영상 · 앞부분**
+  첫 지시는 컴퓨터에서 입력 → 그룹에 [PROMPT]로 표시
+  휴대폰에서 'Run the tests' → 14개 중 13개 통과
+  이어서 'Fix it' → 한 줄 고친 뒤 14개 모두 통과
+end note
+
+note bottom of fe #EFF5FD
+  **같은 영상 · 뒷부분**
+  음성 메모가 글 지시로 바뀌어 입력
+  Claude Code가 보기 1~5를 냄
+  휴대폰에서 '2' → 2번(배지) 선택
+end note
 @enduml

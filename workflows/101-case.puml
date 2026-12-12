@@ -1,14 +1,65 @@
 @startuml
 !include theme.iuml
+
 title
-사례 101　 paulmanley · Grok Bot이 위층에서 총괄하는 로컬
-공장
+사례 101 · @paulmanley
+<size:15>Grok Bot이 위층에서 총괄 · 아래 공장과는 아직 캡처와 검은 창 읽기로 연결</size>
 end title
-start
-:Grok Bot\n비서실장으로 위층에서 총괄; <<#EAF1FC>>
-:간접 연결\n캡처·검은 창 읽기로 전달; <<#EAF1FC>>
-:Herdr·pi·VM\n아래층 로컬 공장에서 작업; <<#EAF1FC>>
-:공개 기록\n바라는 점 5개·화면 없음; <<#CEF1E4>>
-stop
-caption D124 · 환경 사용기 · 운영 / 인프라
+top to bottom direction
+scale 1100 width
+hide stereotype
+skinparam nodesep 22
+skinparam ranksep 34
+skinparam rectangle {
+  BackgroundColor #FFFFFF
+  BorderColor #9AB0C4
+  BackgroundColor<<status>> #EAF1FC
+  BorderColor<<status>> #6585B4
+  BackgroundColor<<passed>> #D9F3E9
+  BorderColor<<passed>> #3B8976
+  BackgroundColor<<exception>> #FFF0D3
+  BorderColor<<exception>> #BB7A25
+}
+skinparam package {
+  BackgroundColor #F0F5FB
+  BorderColor #A9BDD0
+  FontStyle bold
+}
+
+package "위층 · 봇" as top {
+  rectangle "Grok Bot · 비서실장\n<size:13>Omarchy 리눅스에서 실행</size>\n<size:13>아래 로컬 공장을 총괄하는 역할</size>" as bot <<status>>
+  rectangle "My Machine 작업자\n<size:13>도구 실행을 매번 묻지 않고 바로 함</size>\n<size:13>승인 기능이 있어야 실제 컴퓨터에 믿고 맡기겠다고 함</size>" as worker
+  bot -[hidden]right- worker
+}
+note right of top #EFF5FD
+  **X 답글 · 2026-10-12**
+  Grok Bot에 무엇을 고치거나 더할지
+  묻는 글에 단 답글
+  일주일 써 본 뒤 바라는 점 5개
+  글만 있음 · 사진과 영상 없음
+end note
+
+rectangle "지금의 연결 · 간접 방식\n<size:13>화면 캡처를 주고받고, 검은 창 내용을 읽어 옴</size>" as link <<status>>
+
+package "아래층 · 로컬 에이전트 공장" as factory {
+  rectangle "Herdr\n<size:13>에이전트 사무실</size>" as herdr
+  rectangle "pi\n<size:13>이름만 나옴</size>" as pi
+  rectangle "공장용 VM\n<size:13>가상 머신</size>" as vm
+  herdr -[hidden]right- pi
+  pi -[hidden]right- vm
+}
+note right of factory #FFF0D3
+  **원문 미기재**
+  세 이름을 나란히 적었을 뿐
+  어느 책상에 누가 앉는지,
+  무엇을 만들었는지는 없음
+end note
+
+rectangle "바라는 점 · 아직 없는 기능\n<size:13>1 리눅스용 Grok Bot 명령줄 도구 → 캡처 없이 바로 대화</size>\n<size:13>2 봇이 작업 흐름·모델·예산을 골라 공장 실행 · 반영은 내 코드가 결정</size>\n<size:13>3 My Machine 작업자에 도구 실행마다 승인 또는 허용 목록</size>\n<size:13>4 읽기 전용 명령 저장 · 쓰기는 계속 허락받기</size>\n<size:13>5 Omarchy 셸이나 herdr 연결 고리 → 봇이 작업판을 직접 봄</size>" as wish <<exception>>
+
+bot -[hidden]down- link
+top --> link : 지금
+link --> factory : 상황 파악
+factory .[#BB7A25].> wish : 일주일 써 본 뒤 적은 목록
+bot .[#BB7A25].> factory : 바라는 점 2·5 · 직접 시작과 연결 고리
 @enduml

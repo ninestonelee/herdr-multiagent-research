@@ -1,0 +1,79 @@
+@startuml
+!include theme.iuml
+
+title
+사례 105 · kisuke_dev · PeerBand
+<size:15>컴퓨터마다 Herdr에 중계 방 하나 · 위층 Concierge가 일을 나누고 질문은 텔레그램으로</size>
+end title
+top to bottom direction
+scale 1100 width
+hide stereotype
+skinparam nodesep 22
+skinparam ranksep 34
+skinparam rectangle {
+  BackgroundColor #FFFFFF
+  BorderColor #9AB0C4
+  BackgroundColor<<status>> #EAF1FC
+  BorderColor<<status>> #6585B4
+  BackgroundColor<<passed>> #D9F3E9
+  BorderColor<<passed>> #3B8976
+  BackgroundColor<<exception>> #FFF0D3
+  BorderColor<<exception>> #BB7A25
+}
+skinparam package {
+  BackgroundColor #F0F5FB
+  BorderColor #A9BDD0
+  FontStyle bold
+}
+
+package "위층 · 봇 (사람과 지휘자)" as top {
+  rectangle "사람 · 텔레그램 @PeerBandBot\n<size:13>에이전트마다 주제방 1개 · 무료 요금제 포함</size>" as tg <<status>>
+  rectangle "AI Concierge (유료 Premium)\n<size:13>목표 하나를 받아 여러 컴퓨터의 에이전트에게 나눔</size>" as con <<status>>
+  tg -[hidden]right- con
+}
+
+rectangle "PeerBand 중계 서버\n<size:13>컴퓨터가 먼저 바깥으로 연결 · 들어오는 포트 없음</size>" as relay
+
+package "아래층 · Herdr 사무실 (컴퓨터마다 · 기계 이름은 예시)" as office {
+  rectangle "PeerBand Relay 방(탭)\n<size:13>상태 변화를 이벤트로 받아 위로 올림</size>" as room <<status>>
+  rectangle "office-mac 책상\n<size:13>claude</size>" as d1
+  rectangle "build-box 책상\n<size:13>codex</size>" as d2
+  rectangle "laptop 책상\n<size:13>gemini</size>" as d3
+  d1 -[hidden]right- d2
+  d2 -[hidden]right- d3
+}
+
+rectangle "쪽지가 주제방에 도착 → 답장은 보낸 에이전트에게만\n<size:13>peerband notify · 막힘·컴퓨터 꺼짐 알림은 골라서 받음(README)</size>" as loop <<passed>>
+rectangle "Reddit 원문 글과 시연 영상\n<size:13>이번 조사에서 열리지 않음 · 실제 사용 결과 미확인</size>" as unk1 <<exception>>
+rectangle "테스트 실패 → 데스크톱 수정 → 노트북 PR 검토\n<size:13>작성자가 든 설명용 예시로 기록됨 · 원문 재확인 못 함</size>" as unk2 <<exception>>
+
+con --> relay : 작업 지시
+tg --> relay : 답장·직접 지시
+relay --> room : 지시 전달
+room --> d1
+room --> d2 : 검은 창에 대신 입력\n(첫 줄에 보낸 사람 표시)
+room --> d3
+d1 --> loop
+d2 --> loop : 끝남·결정 필요
+d3 --> loop
+loop ..> tg : 쪽지·알림
+loop -[hidden]down- unk1
+unk1 -[hidden]right- unk2
+
+note right of con #EFF5FD
+  **홈페이지 소개 문구 · 2026-12-12 열람**
+  일손이 모자라면 Herdr에 방·책상을 열고
+  Claude·Codex·Gemini를 새로 띄움
+  배포·삭제 같은 위험한 단계 전엔 사람에게 물음
+  월 5.99달러 Premium · 실제 사용 결과 아님
+  화면은 '예시 기계로 보여 줌' 표시
+end note
+
+note right of room #EFF5FD
+  **공개 저장소 README**
+  npm install -g peerband → peerband setup
+  Node.js 22.13 이상 · Herdr 0.9.3 이상
+  컴퓨터가 켜져 있고 Relay 방이 연결돼 있어야 함
+  무료 요금제는 동시에 3대까지
+end note
+@enduml

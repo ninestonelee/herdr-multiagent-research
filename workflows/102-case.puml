@@ -1,14 +1,72 @@
 @startuml
 !include theme.iuml
+
 title
-사례 102　 logantucker · Muse charm으로 Herdr 속
-Claude 접속
+사례 102 · @logantucker
+<size:15>Muse charm으로 Mac mini의 Herdr 안 Claude Code에 접속한다는 답글 속 한 문장</size>
 end title
-start
-:Muse charm\n밖에서 접속(방식 미확인); <<#EAF1FC>>
-:Mac mini Herdr\nHerdr 사무실을 띄움; <<#EAF1FC>>
-:Claude Code\nHerdr 책상에서 일 처리; <<#EAF1FC>>
-:공개 기록\n답글 속 주장·시연 없음; <<#CEF1E4>>
-stop
-caption D63 · 원격 · 원격 협업 / 운영
+top to bottom direction
+scale 1100 width
+hide stereotype
+skinparam nodesep 22
+skinparam ranksep 34
+skinparam rectangle {
+  BackgroundColor #FFFFFF
+  BorderColor #9AB0C4
+  BackgroundColor<<status>> #EAF1FC
+  BorderColor<<status>> #6585B4
+  BackgroundColor<<passed>> #D9F3E9
+  BorderColor<<passed>> #3B8976
+  BackgroundColor<<exception>> #FFF0D3
+  BorderColor<<exception>> #BB7A25
+}
+skinparam package {
+  BackgroundColor #F0F5FB
+  BorderColor #A9BDD0
+  FontStyle bold
+}
+
+package "위층 · Herdr에 닿는 입구 쪽" as top {
+  rectangle "Muse charm\n<size:13>작성자가 접속에 쓴다는 입구</size>\n<size:13>어떤 도구인지 원문에 없음</size>" as charm <<status>>
+  rectangle "개인 에이전트들\n<size:13>많은 일을 넘기는 쪽</size>\n<size:13>실제로 넘기는지는 미확인</size>" as personal <<exception>>
+  charm -[hidden]right- personal
+}
+
+package "아래층 · Herdr 사무실" as office {
+  rectangle "<color:transparent>____________________</color>" as pad #transparent;line:transparent
+  rectangle "Herdr 사무실\n<size:13>작성자의 Mac mini에서 실행</size>\n<size:13>방·책상 수는 원문에 없음</size>" as herdr <<status>>
+  rectangle "책상의 Claude Code\n<size:13>Herdr 안에서 돌아감</size>\n<size:13>맡긴 일과 결과는 원문에 없음</size>" as cc <<status>>
+  pad -[hidden]right- herdr
+  herdr -right-> cc : 책상에서 실행
+}
+
+rectangle "공개 기록의 범위\n<size:13>남의 글에 단 답글 한 개 · 사진·영상·설정 설명 없음</size>" as record <<exception>>
+
+charm -down-> herdr : 접속할 수 있다고 말함\n(방식 미확인)
+personal .down.> cc : 많은 일을 넘겨받아야 함\n(필요 · 운영 여부 미확인)
+cc -[hidden]down- record
+
+note right of top #EFF5FD
+  **X 답글 원문 · 2026-12-07 20:13 UTC**
+  "I can use Muse charm to access
+  Claude Code running in herdr on my Mac mini"
+  "definitely need the power of clause code
+  to hand off many tasks from personal agents"
+  (clause code는 Claude Code의 오타로 봄)
+end note
+
+note right of office #FFF0D3
+  **원문에 없는 것 (미확인)**
+  Muse charm의 정체와 접속 방식
+  집 밖에서 접속하는지 여부
+  Herdr 안 방·책상 수, 함께 쓰는 에이전트
+  실제로 맡긴 일과 그 결과
+end note
+
+note right of record #EFF5FD
+  **답한 대상 글 · @WhittingtonCJ**
+  개인 에이전트보다 MD 파일 묶음에
+  연결한 Claude Code가 낫다는 주장
+  작성자는 "틀린 말은 아니다"로 답함
+end note
 @enduml

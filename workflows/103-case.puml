@@ -1,14 +1,87 @@
 @startuml
 !include theme.iuml
+
 title
-사례 103　 0xAncientTwo · 클라우드 Claude가 Herdr 일꾼
-지휘
+사례 103 · @0xAncientTwo
+<size:15>휴대폰 음성 → 클라우드 Claude Projects → 로컬 원격 Claude → Herdr 책상 일꾼</size>
 end title
-start
-:클라우드 Projects\n휴대폰 음성으로 지시; <<#EAF1FC>>
-:로컬 원격 Claude\n받은 지시를 Herdr로; <<#EAF1FC>>
-:Herdr 책상 일꾼\n에이전트 병렬 호출(미확인); <<#EAF1FC>>
-:공개 기록\nPR 현황 사진만 공개; <<#CEF1E4>>
-stop
-caption D39 · 원격 · 원격 협업 / 개발
+top to bottom direction
+scale 1100 width
+hide stereotype
+skinparam nodesep 22
+skinparam ranksep 34
+skinparam rectangle {
+  BackgroundColor #FFFFFF
+  BorderColor #9AB0C4
+  BackgroundColor<<status>> #EAF1FC
+  BorderColor<<status>> #6585B4
+  BackgroundColor<<passed>> #D9F3E9
+  BorderColor<<passed>> #3B8976
+  BackgroundColor<<exception>> #FFF0D3
+  BorderColor<<exception>> #BB7A25
+}
+skinparam package {
+  BackgroundColor #F0F5FB
+  BorderColor #A9BDD0
+  FontStyle bold
+}
+
+rectangle "작성자 · 밖에서 휴대폰 음성\n<size:13>여러 프로젝트를 말로 지시</size>" as phone <<exception>>
+note right of phone
+  **후속 1 · 2026-12-08**
+  "휴대폰 음성만으로 여러 프로젝트를 동시에"
+  **후속 2 · 2026-12-08**
+  "Claude RC + Herdr를 붙이니 아주 강하다"
+  음성 지시 장면은 공개되지 않음
+end note
+
+package "위층 · 봇 (클라우드 Claude Projects)" as top {
+  rectangle "프로젝트 여러 개를 고정해 두고\n<size:13>프로젝트마다 작업 스레드를 엶</size>" as projects <<status>>
+  rectangle "작업 스레드 현황판\n<size:13>검토 대기 3 · 응답 대기 1 · 진행 중 1</size>" as threads <<passed>>
+  projects -[hidden]right- threads
+}
+note right of threads
+  **X 본문 첨부 사진 · 2026-12-07**
+  응답 대기 스레드 아래 PR 52개 병합 · 4개 닫힘
+  파일 수정 허용 요청은
+  이 작업 대화창에서도 누를 수 있다는 안내
+end note
+
+package "가운데 · 작성자의 로컬 컴퓨터" as local {
+  rectangle "Claude 원격 제어 세션 하나를 켜 둠\n<size:13>작성자 표기 'Claude RC' · Herdr에 연결</size>" as rc <<exception>>
+}
+
+package "아래층 · Herdr 사무실" as office {
+  rectangle "책상 A\n<size:13>다른 코딩 에이전트</size>" as d1 <<exception>>
+  rectangle "책상 B\n<size:13>다른 코딩 에이전트</size>" as d2 <<exception>>
+  rectangle "책상 C\n<size:13>다른 코딩 에이전트</size>" as d3 <<exception>>
+  d1 -[hidden]right- d2
+  d2 -[hidden]right- d3
+}
+note right of office
+  **원문에 없는 것**
+  어떤 에이전트가 몇 명 앉는지
+  Herdr 방·책상 화면
+  일꾼이 만든 결과물
+end note
+
+rectangle "사람이 컴퓨터 앞에서 직접\n<size:13>macOS 개인정보 권한 시험</size>" as human <<status>>
+
+phone --> projects : 음성으로 지시
+projects --> rc : 지시를 아래로 넘김
+rc --> d2 : 일꾼을 병렬로 부름
+d3 -[dashed,norank]-> threads : 결과가 위로 오는지 미확인
+d2 -[hidden]down- human
+threads -[norank]-> human : 응답 대기 1건
+
+note right of human
+  **사진 속 대화**
+  "그 컴퓨터 앞에 있을 때
+  권한 시험을 시작하라고 알려 달라"
+  원격으로 끝나지 않는 단계
+end note
+
+legend bottom
+  초록 = 사진으로 확인 · 파랑 = 작성자 설명 · 주황 = 화면으로 미확인
+endlegend
 @enduml
