@@ -1,9 +1,8 @@
-# 공개하지 않는 파일 (영상 내려받기 도구, 제작 중간 산출물, 다시 만들 PDF)
+# 공개하지 않는 파일 (영상 내려받기 도구, 제작 중간 산출물)
 media/
 runs/
 fetch_video.py
 restore_media.py
-research-brief.pdf
 briefing/series/build-extension.py
 briefing/series/first.json
 briefing/series/second.json
